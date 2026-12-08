@@ -1,0 +1,689 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Creating complementary expert 0
+Creating complementary expert 1
+Creating complementary expert 2
+Creating complementary expert 3
+Creating complementary expert 4
+Creating complementary expert 5
+Creating complementary expert 6
+Creating complementary expert 7
+Creating complementary expert 8
+Creating complementary expert 9
+Creating complementary expert 10
+Creating complementary expert 11
+Experts: dict_keys(['mean', 'naive', '1/4', '1/6', '1/7', '1/8', '1/12', '1/14', '1/16', '1/21', '1/24', '1/28', '1/30', '1/32', '1/36', '1/42', '1/48', '1/52', '1/56', '1/60', '1/72', '1/84', '1/90', '1/96', '1/120', '1/144', '1/168', '1/180', '1/224', '1/252', '1/288', '1/336', '1/365', '1/504', '1/672', '1/1008', '1/1440', '1/2016', '1/3600', 'comp_0', 'comp_1', 'comp_2', 'comp_3', 'comp_4', 'comp_5', 'comp_6', 'comp_7', 'comp_8', 'comp_9', 'comp_10', 'comp_11'])
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 18128.12it/s]
+superlinear finverse_monthly Activity__Monthly: done, 743 new windows
+superlinear finverse_monthly Balance Sheet__Quarterly: 2061 windows, 18056/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 4131 windows, 18057/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 6181 windows, 21484/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 8240 windows, 22172/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 10304 windows, 22807/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 12365 windows, 22590/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 14436 windows, 22906/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 16487 windows, 22754/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 18541 windows, 23102/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 20599 windows, 22669/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 22666 windows, 22632/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 24719 windows, 22808/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 26778 windows, 23809/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 28849 windows, 23703/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 30908 windows, 23586/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 32964 windows, 22738/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 35018 windows, 23393/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 37085 windows, 23312/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 39140 windows, 23662/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 41204 windows, 23079/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 43263 windows, 23165/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 45312 windows, 17896/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 47374 windows, 22979/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 49423 windows, 23399/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 51477 windows, 22431/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 53546 windows, 23386/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 55612 windows, 23147/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 57661 windows, 23574/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 59709 windows, 27249/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 61763 windows, 23373/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 63834 windows, 24262/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 65900 windows, 23825/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 67953 windows, 22642/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 70004 windows, 23560/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 72057 windows, 23069/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 74122 windows, 24427/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 76189 windows, 24610/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 78244 windows, 24655/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 80302 windows, 23533/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 82355 windows, 24289/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 84409 windows, 24609/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 86477 windows, 24068/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 88543 windows, 24861/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 90595 windows, 23247/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 92644 windows, 24290/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 94705 windows, 23504/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 96773 windows, 24008/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 98837 windows, 24529/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 100890 windows, 24240/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 102948 windows, 24208/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 105011 windows, 25000/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 107063 windows, 23957/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 109111 windows, 29143/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 111178 windows, 24239/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 113227 windows, 24169/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 115286 windows, 24096/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 117354 windows, 25167/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 119402 windows, 28882/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 121450 windows, 28529/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 123511 windows, 24342/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 125574 windows, 24608/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 127629 windows, 23801/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 129696 windows, 24405/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 131749 windows, 24380/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 133808 windows, 23721/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 135877 windows, 24579/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 137944 windows, 24295/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 139996 windows, 24277/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 142046 windows, 24587/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 144101 windows, 24439/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 146153 windows, 24210/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 148220 windows, 24391/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 150275 windows, 24687/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 152332 windows, 24027/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 154383 windows, 24510/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 156441 windows, 24485/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 158504 windows, 19078/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 160556 windows, 23649/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 162604 windows, 28482/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 164668 windows, 24434/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 166734 windows, 24192/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 168791 windows, 24696/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 170839 windows, 28950/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 172902 windows, 23518/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 174972 windows, 24587/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 177028 windows, 24817/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 179080 windows, 23927/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 181139 windows, 24307/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 183199 windows, 24462/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 185248 windows, 24431/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 187315 windows, 24206/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 189374 windows, 24145/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 191443 windows, 24410/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 193502 windows, 24836/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 195557 windows, 24350/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 197614 windows, 24297/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 199685 windows, 24421/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 201748 windows, 24551/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 203806 windows, 24562/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 205861 windows, 24174/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 207916 windows, 23898/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 209968 windows, 24156/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 212026 windows, 23933/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 214088 windows, 23620/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 216145 windows, 24494/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 218195 windows, 24537/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 220244 windows, 24128/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 222307 windows, 24426/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 224374 windows, 24279/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 226434 windows, 23805/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 228504 windows, 24513/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 230565 windows, 24142/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 232632 windows, 24095/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 234689 windows, 24951/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 236747 windows, 24317/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 238802 windows, 24066/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 240868 windows, 24334/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 242927 windows, 24026/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 244988 windows, 24594/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 247060 windows, 23976/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 249132 windows, 23926/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 251188 windows, 23781/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 253249 windows, 24508/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 255308 windows, 23724/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 257367 windows, 24125/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 259427 windows, 24855/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 261488 windows, 24030/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 263550 windows, 23973/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 265618 windows, 24398/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 267683 windows, 24304/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 269740 windows, 23618/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 271799 windows, 24522/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 273860 windows, 24226/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 275919 windows, 23919/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 277979 windows, 24514/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 280040 windows, 24274/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 282102 windows, 24649/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 284163 windows, 24203/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 286232 windows, 23993/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 288287 windows, 24144/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 290355 windows, 24145/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 292412 windows, 24472/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 294483 windows, 24689/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 296537 windows, 24406/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 298597 windows, 24492/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 300651 windows, 23935/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 302708 windows, 24592/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 304768 windows, 24227/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 306832 windows, 24848/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 308897 windows, 24953/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 310956 windows, 23939/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 313024 windows, 24906/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 315078 windows, 24372/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 317144 windows, 25093/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 319209 windows, 22827/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 321259 windows, 24010/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 323309 windows, 23337/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 325361 windows, 23891/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 327419 windows, 23441/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 329483 windows, 23888/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 331537 windows, 23073/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 333602 windows, 23972/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 335667 windows, 23982/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 337720 windows, 23664/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 339777 windows, 23642/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 341829 windows, 23803/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 343886 windows, 24231/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 345955 windows, 24777/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 348026 windows, 24327/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 350074 windows, 28911/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 352122 windows, 27581/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 354174 windows, 24812/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 356231 windows, 24840/s
+superlinear finverse_monthly Balance Sheet__Quarterly: 358280 windows, 24823/s
+superlinear finverse_monthly Balance Sheet__Quarterly: done, 359827 new windows
+superlinear finverse_monthly Banking__Monthly: done, 150 new windows
+superlinear finverse_monthly Bond Total Return Index__Business-daily: done, 230 new windows
+superlinear finverse_monthly Breakeven__Business-daily: done, 150 new windows
+superlinear finverse_monthly Breakeven__Monthly: done, 150 new windows
+superlinear finverse_monthly Capacity Utilization by Industry__Monthly: done, 825 new windows
+superlinear finverse_monthly Cash Flow__Quarterly: 2050 windows, 20137/s
+superlinear finverse_monthly Cash Flow__Quarterly: 4100 windows, 20129/s
+superlinear finverse_monthly Cash Flow__Quarterly: 6152 windows, 20306/s
+superlinear finverse_monthly Cash Flow__Quarterly: 8203 windows, 19953/s
+superlinear finverse_monthly Cash Flow__Quarterly: 10254 windows, 20381/s
+superlinear finverse_monthly Cash Flow__Quarterly: 12315 windows, 20570/s
+superlinear finverse_monthly Cash Flow__Quarterly: 14378 windows, 20300/s
+superlinear finverse_monthly Cash Flow__Quarterly: 16436 windows, 20717/s
+superlinear finverse_monthly Cash Flow__Quarterly: 18488 windows, 20368/s
+superlinear finverse_monthly Cash Flow__Quarterly: 20553 windows, 20026/s
+superlinear finverse_monthly Cash Flow__Quarterly: 22613 windows, 20575/s
+superlinear finverse_monthly Cash Flow__Quarterly: 24671 windows, 20704/s
+superlinear finverse_monthly Cash Flow__Quarterly: 26730 windows, 20492/s
+superlinear finverse_monthly Cash Flow__Quarterly: 28781 windows, 20392/s
+superlinear finverse_monthly Cash Flow__Quarterly: 30834 windows, 20213/s
+superlinear finverse_monthly Cash Flow__Quarterly: 32898 windows, 20373/s
+superlinear finverse_monthly Cash Flow__Quarterly: 34946 windows, 23011/s
+superlinear finverse_monthly Cash Flow__Quarterly: 36997 windows, 20471/s
+superlinear finverse_monthly Cash Flow__Quarterly: 39057 windows, 20284/s
+superlinear finverse_monthly Cash Flow__Quarterly: 41111 windows, 20512/s
+superlinear finverse_monthly Cash Flow__Quarterly: 43160 windows, 20505/s
+superlinear finverse_monthly Cash Flow__Quarterly: 45217 windows, 20582/s
+superlinear finverse_monthly Cash Flow__Quarterly: 47268 windows, 20351/s
+superlinear finverse_monthly Cash Flow__Quarterly: 49319 windows, 20435/s
+superlinear finverse_monthly Cash Flow__Quarterly: 51374 windows, 20232/s
+superlinear finverse_monthly Cash Flow__Quarterly: 53435 windows, 19945/s
+superlinear finverse_monthly Cash Flow__Quarterly: 55488 windows, 20508/s
+superlinear finverse_monthly Cash Flow__Quarterly: 57536 windows, 22745/s
+superlinear finverse_monthly Cash Flow__Quarterly: 59586 windows, 20195/s
+superlinear finverse_monthly Cash Flow__Quarterly: 61644 windows, 20271/s
+superlinear finverse_monthly Cash Flow__Quarterly: 63705 windows, 14945/s
+superlinear finverse_monthly Cash Flow__Quarterly: 65768 windows, 20076/s
+superlinear finverse_monthly Cash Flow__Quarterly: 67825 windows, 20041/s
+superlinear finverse_monthly Cash Flow__Quarterly: 69875 windows, 20708/s
+superlinear finverse_monthly Cash Flow__Quarterly: 71933 windows, 19849/s
+superlinear finverse_monthly Cash Flow__Quarterly: 73983 windows, 20060/s
+superlinear finverse_monthly Cash Flow__Quarterly: 76042 windows, 20522/s
+superlinear finverse_monthly Cash Flow__Quarterly: 78095 windows, 20342/s
+superlinear finverse_monthly Cash Flow__Quarterly: 80144 windows, 20421/s
+superlinear finverse_monthly Cash Flow__Quarterly: 82197 windows, 20679/s
+superlinear finverse_monthly Cash Flow__Quarterly: 84260 windows, 20275/s
+superlinear finverse_monthly Cash Flow__Quarterly: 86320 windows, 20644/s
+superlinear finverse_monthly Cash Flow__Quarterly: 88377 windows, 20169/s
+superlinear finverse_monthly Cash Flow__Quarterly: 90434 windows, 20128/s
+superlinear finverse_monthly Cash Flow__Quarterly: 92498 windows, 20143/s
+superlinear finverse_monthly Cash Flow__Quarterly: 94547 windows, 20122/s
+superlinear finverse_monthly Cash Flow__Quarterly: 96601 windows, 18809/s
+superlinear finverse_monthly Cash Flow__Quarterly: 98649 windows, 23456/s
+superlinear finverse_monthly Cash Flow__Quarterly: 100699 windows, 19606/s
+superlinear finverse_monthly Cash Flow__Quarterly: 102762 windows, 20036/s
+superlinear finverse_monthly Cash Flow__Quarterly: done, 104051 new windows
+superlinear finverse_monthly Commodity ETF Broad__Business-daily: done, 146 new windows
+superlinear finverse_monthly Commodity ETF Single__Business-daily: done, 365 new windows
+superlinear finverse_monthly Commodity ETF Thematic__Business-daily: done, 146 new windows
+superlinear finverse_monthly Commodity Spot Bdaily__Business-daily: done, 219 new windows
+superlinear finverse_monthly Commodity Spot Monthly__Monthly: done, 975 new windows
+superlinear finverse_monthly Corporate Yield__Business-daily: done, 144 new windows
+superlinear finverse_monthly Corporate Yield__Monthly: done, 150 new windows
+superlinear finverse_monthly Country Index__Business-daily: done, 1342 new windows
+superlinear finverse_monthly Credit Spread__Business-daily: done, 230 new windows
+superlinear finverse_monthly Credit__Monthly: done, 148 new windows
+superlinear finverse_monthly Crypto Pair Close (Top 100)__Daily: 2080 windows, 7650/s
+superlinear finverse_monthly Crypto Pair Close (Top 100)__Daily: done, 3989 new windows
+superlinear finverse_monthly Current Account__Quarterly: done, 48 new windows
+superlinear finverse_monthly EPS Basic__Quarterly: 2055 windows, 19951/s
+superlinear finverse_monthly EPS Basic__Quarterly: 4103 windows, 23244/s
+superlinear finverse_monthly EPS Basic__Quarterly: 6159 windows, 19608/s
+superlinear finverse_monthly EPS Basic__Quarterly: 8216 windows, 19768/s
+superlinear finverse_monthly EPS Basic__Quarterly: 10268 windows, 19978/s
+superlinear finverse_monthly EPS Basic__Quarterly: 12320 windows, 19906/s
+superlinear finverse_monthly EPS Basic__Quarterly: 14371 windows, 19861/s
+superlinear finverse_monthly EPS Basic__Quarterly: 16431 windows, 20348/s
+superlinear finverse_monthly EPS Basic__Quarterly: 18488 windows, 20022/s
+superlinear finverse_monthly EPS Basic__Quarterly: 20541 windows, 20128/s
+superlinear finverse_monthly EPS Basic__Quarterly: 22589 windows, 22839/s
+superlinear finverse_monthly EPS Basic__Quarterly: 24637 windows, 23129/s
+superlinear finverse_monthly EPS Basic__Quarterly: 26700 windows, 19913/s
+superlinear finverse_monthly EPS Basic__Quarterly: 28755 windows, 20041/s
+superlinear finverse_monthly EPS Basic__Quarterly: 30817 windows, 19714/s
+superlinear finverse_monthly EPS Basic__Quarterly: 32877 windows, 20016/s
+superlinear finverse_monthly EPS Basic__Quarterly: 34939 windows, 20181/s
+superlinear finverse_monthly EPS Basic__Quarterly: 36995 windows, 20061/s
+superlinear finverse_monthly EPS Basic__Quarterly: 39053 windows, 20564/s
+superlinear finverse_monthly EPS Basic__Quarterly: 41107 windows, 20272/s
+superlinear finverse_monthly EPS Basic__Quarterly: 43165 windows, 20337/s
+superlinear finverse_monthly EPS Basic__Quarterly: 45220 windows, 19704/s
+superlinear finverse_monthly EPS Basic__Quarterly: 47271 windows, 20327/s
+superlinear finverse_monthly EPS Basic__Quarterly: 49325 windows, 20002/s
+superlinear finverse_monthly EPS Basic__Quarterly: 51374 windows, 20101/s
+superlinear finverse_monthly EPS Basic__Quarterly: 53426 windows, 19873/s
+superlinear finverse_monthly EPS Basic__Quarterly: done, 54614 new windows
+superlinear finverse_monthly EPS Diluted__Quarterly: 2051 windows, 19462/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 4101 windows, 19683/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 6152 windows, 19880/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 8208 windows, 20336/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 10265 windows, 20338/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 12316 windows, 20705/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 14369 windows, 19858/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 16426 windows, 19917/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 18474 windows, 22808/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 20526 windows, 19710/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 22580 windows, 19398/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 24643 windows, 19820/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 26695 windows, 20158/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 28758 windows, 19375/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 30811 windows, 20115/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 32870 windows, 19992/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 34920 windows, 19853/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 36975 windows, 19791/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 39029 windows, 19522/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 41080 windows, 19220/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 43139 windows, 20111/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 45195 windows, 20285/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 47244 windows, 20099/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 49309 windows, 20173/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 51373 windows, 19806/s
+superlinear finverse_monthly EPS Diluted__Quarterly: 53428 windows, 19054/s
+superlinear finverse_monthly EPS Diluted__Quarterly: done, 53428 new windows
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 2093 windows, 9292/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 4196 windows, 9565/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 6264 windows, 9588/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 8314 windows, 9753/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 10362 windows, 10197/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 12454 windows, 9671/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 14532 windows, 9533/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 16642 windows, 9524/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 18721 windows, 9531/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 20810 windows, 9317/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 22859 windows, 9399/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 24921 windows, 9626/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 26976 windows, 9742/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 29083 windows, 9583/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 31137 windows, 9682/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 33220 windows, 9567/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 35269 windows, 9717/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 37334 windows, 9716/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 39405 windows, 9254/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 41501 windows, 8995/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 43602 windows, 9670/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 45658 windows, 9149/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 47709 windows, 9595/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 49757 windows, 10350/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 51833 windows, 9380/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 53916 windows, 9913/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 55969 windows, 9566/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 58041 windows, 9612/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 60143 windows, 9514/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 62255 windows, 9749/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 64372 windows, 9829/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 66490 windows, 9631/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 68579 windows, 9657/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 70656 windows, 9640/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 72744 windows, 9512/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 74796 windows, 9296/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 76887 windows, 9482/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 78986 windows, 9659/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 81078 windows, 9315/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 83141 windows, 9586/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 85200 windows, 9518/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 87307 windows, 9897/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 89357 windows, 9870/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 91435 windows, 9347/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 93515 windows, 9336/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 95596 windows, 9325/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 97664 windows, 9523/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 99744 windows, 9488/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 101831 windows, 10056/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 103891 windows, 9705/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 106002 windows, 9564/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 108052 windows, 9118/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 110162 windows, 9642/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 112275 windows, 9689/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 114324 windows, 9288/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 116406 windows, 9435/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 118524 windows, 9969/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 120644 windows, 9392/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 122724 windows, 9769/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 124784 windows, 9814/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 126838 windows, 9698/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 128921 windows, 9570/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 130980 windows, 9633/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 133094 windows, 9709/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 135193 windows, 9640/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 137256 windows, 9714/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 139323 windows, 9820/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 141397 windows, 9494/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 143514 windows, 9579/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 145566 windows, 9700/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 147614 windows, 10592/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 149708 windows, 9650/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 151821 windows, 9635/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 153904 windows, 9217/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 155992 windows, 9852/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 158067 windows, 9383/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 160125 windows, 9615/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 162181 windows, 9422/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 164248 windows, 9836/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 166305 windows, 9428/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 168383 windows, 9783/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 170447 windows, 9824/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 172551 windows, 9688/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 174627 windows, 9622/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: 176683 windows, 9734/s
+superlinear finverse_monthly ETF OHLCV Close__Business-daily: done, 177024 new windows
+superlinear finverse_monthly Energy Activity__Monthly: done, 397 new windows
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 2089 windows, 9832/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 4151 windows, 9808/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 6224 windows, 9594/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 8274 windows, 9878/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 10344 windows, 9838/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 12464 windows, 10013/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 14580 windows, 9971/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 16629 windows, 9828/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 18746 windows, 9553/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 20814 windows, 9951/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 22873 windows, 9812/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 24922 windows, 9921/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 27022 windows, 9925/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 29127 windows, 9918/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 31236 windows, 10017/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 33351 windows, 8633/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 35437 windows, 9950/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 37494 windows, 10048/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 39551 windows, 9895/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 41651 windows, 10012/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 43763 windows, 9891/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 45825 windows, 10019/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 47942 windows, 9989/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 49995 windows, 9753/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 52108 windows, 10010/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 54157 windows, 9971/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 56220 windows, 10038/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 58276 windows, 9945/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 60368 windows, 10067/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 62436 windows, 9871/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 64531 windows, 9792/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 66584 windows, 10075/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 68686 windows, 9956/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 70805 windows, 10178/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 72922 windows, 10178/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 75001 windows, 9978/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 77089 windows, 10103/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 79198 windows, 9404/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 81301 windows, 9812/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 83385 windows, 9685/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 85447 windows, 9949/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 87548 windows, 9945/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 89604 windows, 9766/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 91691 windows, 10022/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 93741 windows, 9899/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 95859 windows, 10024/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 97925 windows, 9993/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 99987 windows, 9907/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 102071 windows, 10039/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 104147 windows, 9994/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 106209 windows, 9926/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 108285 windows, 8547/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 110379 windows, 9854/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 112447 windows, 9864/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 114524 windows, 9865/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 116607 windows, 10080/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 118695 windows, 9744/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 120764 windows, 9832/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 122824 windows, 9870/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 124872 windows, 10711/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 126939 windows, 9505/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 129025 windows, 9926/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 131115 windows, 10142/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 133173 windows, 9753/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 135224 windows, 9799/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 137284 windows, 9916/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 139363 windows, 9900/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 141476 windows, 9859/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 143560 windows, 10040/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 145618 windows, 8630/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 147670 windows, 9933/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 149777 windows, 9906/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 151850 windows, 9823/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 153935 windows, 9986/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 156040 windows, 9992/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 158112 windows, 9733/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 160173 windows, 9971/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 162263 windows, 10119/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 164349 windows, 10027/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 166402 windows, 9782/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 168458 windows, 9915/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 170533 windows, 9985/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 172624 windows, 10154/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 174706 windows, 10046/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 176795 windows, 9938/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 178898 windows, 10099/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 180971 windows, 9999/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 183027 windows, 10319/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 185095 windows, 10028/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 187209 windows, 9915/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 189302 windows, 9739/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 191398 windows, 10042/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 193446 windows, 10733/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 195528 windows, 9915/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 197584 windows, 10245/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 199690 windows, 9953/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 201757 windows, 10195/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 203856 windows, 10283/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 205976 windows, 10099/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 208068 windows, 9605/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 210140 windows, 9820/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 212241 windows, 10119/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 214316 windows, 10044/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 216418 windows, 10263/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 218521 windows, 10013/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 220620 windows, 9640/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 222736 windows, 10073/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 224830 windows, 10070/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 226914 windows, 10108/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 229035 windows, 9645/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 231104 windows, 10115/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 233171 windows, 10139/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 235241 windows, 10098/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 237322 windows, 10242/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 239436 windows, 9957/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 241542 windows, 9984/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 243636 windows, 9913/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 245712 windows, 10006/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 247825 windows, 9837/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 249892 windows, 9952/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 251981 windows, 10276/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 254083 windows, 10077/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 256162 windows, 10023/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 258253 windows, 9775/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 260303 windows, 10036/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 262414 windows, 10080/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 264468 windows, 10059/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 266544 windows, 10105/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 268665 windows, 10152/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 270751 windows, 10073/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 272853 windows, 10427/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 274939 windows, 10415/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 276996 windows, 10374/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 279075 windows, 10328/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 281132 windows, 10122/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 283197 windows, 10316/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 285253 windows, 10348/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 287324 windows, 10319/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 289409 windows, 10307/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 291494 windows, 9876/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 293600 windows, 10354/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 295682 windows, 9817/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 297744 windows, 9957/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 299857 windows, 10202/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 301956 windows, 10079/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 304049 windows, 10043/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 306126 windows, 9913/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 308177 windows, 10025/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 310268 windows, 10105/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 312316 windows, 11064/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 314418 windows, 10180/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 316518 windows, 10120/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 318636 windows, 10134/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 320687 windows, 10290/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 322757 windows, 10034/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 324833 windows, 9962/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 326951 windows, 10273/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 329016 windows, 10301/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 331091 windows, 10286/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 333142 windows, 10245/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 335206 windows, 10452/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 337314 windows, 9949/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 339435 windows, 10408/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 341529 windows, 10178/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 343644 windows, 9717/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 345740 windows, 9882/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: 347794 windows, 9873/s
+superlinear finverse_monthly Equity OHLCV Close__Business-daily: done, 348387 new windows
+superlinear finverse_monthly External__Monthly: done, 444 new windows
+superlinear finverse_monthly External__Quarterly: done, 75 new windows
+superlinear finverse_monthly FDI Flows__Annual: done, 6 new windows
+superlinear finverse_monthly FDI Flows__Quarterly: done, 24 new windows
+superlinear finverse_monthly FX Pair__Business-daily: done, 1554 new windows
+superlinear finverse_monthly Financial Flows__Quarterly: done, 24 new windows
+superlinear finverse_monthly Fiscal__Annual: done, 12 new windows
+superlinear finverse_monthly Fiscal__Monthly: done, 75 new windows
+superlinear finverse_monthly Fiscal__Quarterly: done, 24 new windows
+superlinear finverse_monthly Forward Inflation__Business-daily: done, 75 new windows
+superlinear finverse_monthly Freight__Monthly: done, 73 new windows
+superlinear finverse_monthly Future Front__Business-daily: done, 1931 new windows
+superlinear finverse_monthly GDP__Quarterly: done, 50 new windows
+superlinear finverse_monthly Housing Price__Monthly: done, 747 new windows
+superlinear finverse_monthly Housing__Monthly: done, 219 new windows
+superlinear finverse_monthly Implied Volatility__Business-daily: done, 595 new windows
+superlinear finverse_monthly Income__Monthly: done, 225 new windows
+superlinear finverse_monthly Industrial Production by Industry__Monthly: 2100 windows, 31627/s
+superlinear finverse_monthly Industrial Production by Industry__Monthly: done, 2100 new windows
+superlinear finverse_monthly Inflation Expectation__Monthly: done, 530 new windows
+superlinear finverse_monthly Inflation__Monthly: done, 673 new windows
+superlinear finverse_monthly International Investment Position__Annual: done, 6 new windows
+superlinear finverse_monthly International Investment Position__Quarterly: done, 120 new windows
+superlinear finverse_monthly Inventory Stock__Weekly: 2303 windows, 24648/s
+superlinear finverse_monthly Inventory Stock__Weekly: done, 2303 new windows
+superlinear finverse_monthly Inventory__Monthly: done, 518 new windows
+superlinear finverse_monthly Labor by Industry__Monthly: done, 1200 new windows
+superlinear finverse_monthly Labor__Monthly: done, 1041 new windows
+superlinear finverse_monthly Money Market__Business-daily: done, 559 new windows
+superlinear finverse_monthly Money__Monthly: done, 374 new windows
+superlinear finverse_monthly Mortgage Rate__Weekly: done, 812 new windows
+superlinear finverse_monthly Net Income__Quarterly: 2061 windows, 20084/s
+superlinear finverse_monthly Net Income__Quarterly: 4121 windows, 20141/s
+superlinear finverse_monthly Net Income__Quarterly: 6176 windows, 20443/s
+superlinear finverse_monthly Net Income__Quarterly: 8232 windows, 19469/s
+superlinear finverse_monthly Net Income__Quarterly: 10296 windows, 20945/s
+superlinear finverse_monthly Net Income__Quarterly: 12346 windows, 20195/s
+superlinear finverse_monthly Net Income__Quarterly: 14403 windows, 20788/s
+superlinear finverse_monthly Net Income__Quarterly: 16466 windows, 19891/s
+superlinear finverse_monthly Net Income__Quarterly: 18523 windows, 20265/s
+superlinear finverse_monthly Net Income__Quarterly: 20573 windows, 19941/s
+superlinear finverse_monthly Net Income__Quarterly: 22636 windows, 20169/s
+superlinear finverse_monthly Net Income__Quarterly: 24698 windows, 20288/s
+superlinear finverse_monthly Net Income__Quarterly: 26758 windows, 20408/s
+superlinear finverse_monthly Net Income__Quarterly: 28807 windows, 19827/s
+superlinear finverse_monthly Net Income__Quarterly: 30859 windows, 19965/s
+superlinear finverse_monthly Net Income__Quarterly: 32913 windows, 20580/s
+superlinear finverse_monthly Net Income__Quarterly: 34970 windows, 20161/s
+superlinear finverse_monthly Net Income__Quarterly: 37020 windows, 20157/s
+superlinear finverse_monthly Net Income__Quarterly: 39086 windows, 20109/s
+superlinear finverse_monthly Net Income__Quarterly: 41147 windows, 19864/s
+superlinear finverse_monthly Net Income__Quarterly: 43209 windows, 20453/s
+superlinear finverse_monthly Net Income__Quarterly: 45266 windows, 20698/s
+superlinear finverse_monthly Net Income__Quarterly: 47318 windows, 20199/s
+superlinear finverse_monthly Net Income__Quarterly: 49378 windows, 20294/s
+superlinear finverse_monthly Net Income__Quarterly: 51436 windows, 20029/s
+superlinear finverse_monthly Net Income__Quarterly: 53490 windows, 20240/s
+superlinear finverse_monthly Net Income__Quarterly: 55540 windows, 20690/s
+superlinear finverse_monthly Net Income__Quarterly: 57600 windows, 20118/s
+superlinear finverse_monthly Net Income__Quarterly: done, 58771 new windows
+superlinear finverse_monthly Operating Income__Quarterly: 2056 windows, 20597/s
+superlinear finverse_monthly Operating Income__Quarterly: 4104 windows, 23140/s
+superlinear finverse_monthly Operating Income__Quarterly: 6153 windows, 20756/s
+superlinear finverse_monthly Operating Income__Quarterly: 8216 windows, 20096/s
+superlinear finverse_monthly Operating Income__Quarterly: 10265 windows, 20431/s
+superlinear finverse_monthly Operating Income__Quarterly: 12315 windows, 19976/s
+superlinear finverse_monthly Operating Income__Quarterly: 14367 windows, 20466/s
+superlinear finverse_monthly Operating Income__Quarterly: 16426 windows, 20631/s
+superlinear finverse_monthly Operating Income__Quarterly: 18484 windows, 20527/s
+superlinear finverse_monthly Operating Income__Quarterly: 20546 windows, 20341/s
+superlinear finverse_monthly Operating Income__Quarterly: 22598 windows, 20125/s
+superlinear finverse_monthly Operating Income__Quarterly: 24652 windows, 20119/s
+superlinear finverse_monthly Operating Income__Quarterly: 26704 windows, 20098/s
+superlinear finverse_monthly Operating Income__Quarterly: 28763 windows, 20394/s
+superlinear finverse_monthly Operating Income__Quarterly: 30818 windows, 20578/s
+superlinear finverse_monthly Operating Income__Quarterly: 32878 windows, 20351/s
+superlinear finverse_monthly Operating Income__Quarterly: 34929 windows, 20048/s
+superlinear finverse_monthly Operating Income__Quarterly: 36977 windows, 22625/s
+superlinear finverse_monthly Operating Income__Quarterly: 39032 windows, 20041/s
+superlinear finverse_monthly Operating Income__Quarterly: 41086 windows, 20510/s
+superlinear finverse_monthly Operating Income__Quarterly: 43138 windows, 20350/s
+superlinear finverse_monthly Operating Income__Quarterly: 45192 windows, 20505/s
+superlinear finverse_monthly Operating Income__Quarterly: 47250 windows, 20537/s
+superlinear finverse_monthly Operating Income__Quarterly: done, 48954 new windows
+superlinear finverse_monthly Portfolio Flows__Quarterly: done, 168 new windows
+superlinear finverse_monthly Productivity__Quarterly: done, 72 new windows
+superlinear finverse_monthly Regional Fed__Monthly: done, 152 new windows
+superlinear finverse_monthly Regional Index__Business-daily: done, 152 new windows
+superlinear finverse_monthly Revenue__Quarterly: 2060 windows, 19692/s
+superlinear finverse_monthly Revenue__Quarterly: 4125 windows, 20004/s
+superlinear finverse_monthly Revenue__Quarterly: 6181 windows, 20166/s
+superlinear finverse_monthly Revenue__Quarterly: 8238 windows, 19895/s
+superlinear finverse_monthly Revenue__Quarterly: 10294 windows, 20025/s
+superlinear finverse_monthly Revenue__Quarterly: 12352 windows, 19525/s
+superlinear finverse_monthly Revenue__Quarterly: 14409 windows, 19243/s
+superlinear finverse_monthly Revenue__Quarterly: 16459 windows, 20103/s
+superlinear finverse_monthly Revenue__Quarterly: 18519 windows, 20130/s
+superlinear finverse_monthly Revenue__Quarterly: 20583 windows, 20250/s
+superlinear finverse_monthly Revenue__Quarterly: 22647 windows, 20230/s
+superlinear finverse_monthly Revenue__Quarterly: 24696 windows, 19713/s
+superlinear finverse_monthly Revenue__Quarterly: 26744 windows, 23250/s
+superlinear finverse_monthly Revenue__Quarterly: 28807 windows, 19800/s
+superlinear finverse_monthly Revenue__Quarterly: 30867 windows, 19732/s
+superlinear finverse_monthly Revenue__Quarterly: 32923 windows, 19895/s
+superlinear finverse_monthly Revenue__Quarterly: 34972 windows, 20503/s
+superlinear finverse_monthly Revenue__Quarterly: 37026 windows, 19728/s
+superlinear finverse_monthly Revenue__Quarterly: 39084 windows, 20145/s
+superlinear finverse_monthly Revenue__Quarterly: 41140 windows, 19903/s
+superlinear finverse_monthly Revenue__Quarterly: 43189 windows, 19593/s
+superlinear finverse_monthly Revenue__Quarterly: done, 43653 new windows
+superlinear finverse_monthly Saving__Monthly: done, 75 new windows
+superlinear finverse_monthly Sentiment__Monthly: done, 200 new windows
+superlinear finverse_monthly Spending__Monthly: done, 450 new windows
+superlinear finverse_monthly Stress__Monthly: done, 75 new windows
+superlinear finverse_monthly TIC Flows__Quarterly: done, 95 new windows
+superlinear finverse_monthly TIPS Yield__Business-daily: done, 296 new windows
+superlinear finverse_monthly Term Spread__Business-daily: done, 150 new windows
+superlinear finverse_monthly Treasury Yield__Business-daily: done, 814 new windows
+superlinear finverse_monthly US Equity Index__Business-daily: done, 666 new windows
+superlinear finverse_monthly: finished, 1279010 new windows

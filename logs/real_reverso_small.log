@@ -1,0 +1,99 @@
+reverso_small real Activity__Monthly: done, 0 new windows
+reverso_small real Balance Sheet__Quarterly: done, 0 new windows
+reverso_small real Banking__Monthly: done, 0 new windows
+reverso_small real Bond Total Return Index__Business-daily: done, 0 new windows
+reverso_small real Breakeven__Business-daily: done, 0 new windows
+reverso_small real Breakeven__Monthly: done, 0 new windows
+reverso_small real Capacity Utilization by Industry__Monthly: done, 0 new windows
+reverso_small real Cash Flow__Quarterly: done, 0 new windows
+reverso_small real Commodity ETF Broad__Business-daily: done, 0 new windows
+reverso_small real Commodity ETF Single__Business-daily: done, 0 new windows
+reverso_small real Commodity ETF Thematic__Business-daily: done, 0 new windows
+reverso_small real Commodity Spot Bdaily__Business-daily: done, 0 new windows
+reverso_small real Commodity Spot Monthly__Monthly: done, 0 new windows
+reverso_small real Corporate Yield__Business-daily: done, 0 new windows
+reverso_small real Corporate Yield__Monthly: done, 0 new windows
+reverso_small real Country Index__Business-daily: done, 0 new windows
+reverso_small real Credit Spread__Business-daily: done, 0 new windows
+reverso_small real Credit__Monthly: done, 0 new windows
+reverso_small real Crypto Pair Close (Top 100)__Daily: done, 0 new windows
+reverso_small real Current Account__Quarterly: done, 0 new windows
+reverso_small real EPS Basic__Quarterly: done, 0 new windows
+reverso_small real EPS Diluted__Quarterly: done, 0 new windows
+reverso_small real ETF OHLCV Close__Business-daily: done, 0 new windows
+reverso_small real Energy Activity__Monthly: done, 0 new windows
+reverso_small real Equity OHLCV Close__Business-daily: 2108 windows, 26/s
+reverso_small real Equity OHLCV Close__Business-daily: 4216 windows, 26/s
+reverso_small real Equity OHLCV Close__Business-daily: 6324 windows, 26/s
+reverso_small real Equity OHLCV Close__Business-daily: 8432 windows, 26/s
+reverso_small real Equity OHLCV Close__Business-daily: 10540 windows, 27/s
+reverso_small real Equity OHLCV Close__Business-daily: 12648 windows, 53/s
+reverso_small real Equity OHLCV Close__Business-daily: 14756 windows, 53/s
+reverso_small real Equity OHLCV Close__Business-daily: 16864 windows, 53/s
+reverso_small real Equity OHLCV Close__Business-daily: 18972 windows, 53/s
+reverso_small real Equity OHLCV Close__Business-daily: 21080 windows, 53/s
+reverso_small real Equity OHLCV Close__Business-daily: 23188 windows, 53/s
+reverso_small real Equity OHLCV Close__Business-daily: 25296 windows, 53/s
+reverso_small real Equity OHLCV Close__Business-daily: done, 25668 new windows
+reverso_small real External__Monthly: done, 486 new windows
+reverso_small real External__Quarterly: done, 81 new windows
+reverso_small real FDI Flows__Annual: done, 6 new windows
+reverso_small real FDI Flows__Quarterly: done, 26 new windows
+reverso_small real FX Pair__Business-daily: 2125 windows, 53/s
+reverso_small real FX Pair__Business-daily: done, 2625 new windows
+reverso_small real Financial Flows__Quarterly: done, 0 new windows
+reverso_small real Fiscal__Annual: done, 13 new windows
+reverso_small real Fiscal__Monthly: done, 82 new windows
+reverso_small real Fiscal__Quarterly: done, 26 new windows
+reverso_small real Forward Inflation__Business-daily: done, 124 new windows
+reverso_small real Freight__Monthly: done, 80 new windows
+reverso_small real Future Front__Business-daily: 2108 windows, 53/s
+reverso_small real Future Front__Business-daily: done, 3224 new windows
+reverso_small real GDP__Quarterly: done, 54 new windows
+reverso_small real Housing Price__Monthly: done, 800 new windows
+reverso_small real Housing__Monthly: done, 327 new windows
+reverso_small real Implied Volatility__Business-daily: done, 1120 new windows
+reverso_small real Income__Monthly: done, 243 new windows
+reverso_small real Industrial Production by Industry__Monthly: 2050 windows, 311/s
+reverso_small real Industrial Production by Industry__Monthly: done, 2296 new windows
+reverso_small real Inflation Expectation__Monthly: done, 580 new windows
+reverso_small real Inflation__Monthly: done, 811 new windows
+reverso_small real International Investment Position__Annual: done, 6 new windows
+reverso_small real International Investment Position__Quarterly: done, 130 new windows
+reverso_small real Inventory Stock__Weekly: 2154 windows, 161/s
+reverso_small real Inventory Stock__Weekly: done, 2513 new windows
+reverso_small real Inventory__Monthly: done, 567 new windows
+reverso_small real Labor by Industry__Monthly: done, 1312 new windows
+reverso_small real Labor__Monthly: done, 1138 new windows
+reverso_small real Money Market__Business-daily: done, 607 new windows
+reverso_small real Money__Monthly: done, 393 new windows
+reverso_small real Mortgage Rate__Weekly: done, 870 new windows
+reverso_small real Net Income__Quarterly: 2053 windows, 311/s
+reverso_small real Net Income__Quarterly: 4116 windows, 314/s
+reverso_small real Net Income__Quarterly: 6180 windows, 315/s
+reverso_small real Net Income__Quarterly: 8254 windows, 316/s
+reverso_small real Net Income__Quarterly: done, 9974 new windows
+reverso_small real Operating Income__Quarterly: 2048 windows, 342/s
+reverso_small real Operating Income__Quarterly: 4108 windows, 315/s
+reverso_small real Operating Income__Quarterly: 6157 windows, 320/s
+reverso_small real Operating Income__Quarterly: 8229 windows, 316/s
+reverso_small real Operating Income__Quarterly: done, 8791 new windows
+reverso_small real Portfolio Flows__Quarterly: done, 182 new windows
+reverso_small real Productivity__Quarterly: done, 81 new windows
+reverso_small real Regional Fed__Monthly: done, 165 new windows
+reverso_small real Regional Index__Business-daily: done, 246 new windows
+reverso_small real Revenue__Quarterly: 2053 windows, 312/s
+reverso_small real Revenue__Quarterly: 4112 windows, 312/s
+reverso_small real Revenue__Quarterly: 6168 windows, 312/s
+reverso_small real Revenue__Quarterly: 8227 windows, 313/s
+reverso_small real Revenue__Quarterly: done, 8991 new windows
+reverso_small real Saving__Monthly: done, 81 new windows
+reverso_small real Sentiment__Monthly: done, 180 new windows
+reverso_small real Spending__Monthly: done, 487 new windows
+reverso_small real Stress__Monthly: done, 82 new windows
+reverso_small real TIC Flows__Quarterly: done, 104 new windows
+reverso_small real TIPS Yield__Business-daily: done, 496 new windows
+reverso_small real Term Spread__Business-daily: done, 248 new windows
+reverso_small real Treasury Yield__Business-daily: done, 1364 new windows
+reverso_small real US Equity Index__Business-daily: done, 1114 new windows
+reverso_small real: finished, 78794 new windows

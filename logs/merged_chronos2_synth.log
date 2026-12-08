@@ -1,0 +1,35 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1721.36it/s]
+/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+chronos2_synth merged merged_p01__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p02__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p03__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p04__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p05__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p06__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p07__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p08__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p09__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p10__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p11__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p12__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p13__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p14__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p15__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p16__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p17__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p18__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p19__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p20__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p21__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p22__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p23__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p24__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p25__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p26__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p27__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p28__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p29__Business-daily: done, 1050 new windows
+chronos2_synth merged merged_p30__Business-daily: done, 1050 new windows
+chronos2_synth merged: finished, 31500 new windows

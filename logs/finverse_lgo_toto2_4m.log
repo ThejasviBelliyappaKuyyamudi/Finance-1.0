@@ -1,0 +1,41 @@
+/home/thejasvi.belliyappa/Downloads/Project/top5/.venv_toto/lib/python3.12/site-packages/gluonts/json.py:102: UserWarning: Using `json`-module for json-handling. Consider installing one of `orjson`, `ujson` to speed up serialization and deserialization.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+toto2_4m finverse_lgo Bond Total Return Index__Business-daily: 2092 windows, 2376/s
+toto2_4m finverse_lgo Bond Total Return Index__Business-daily: 4184 windows, 6689/s
+toto2_4m finverse_lgo Bond Total Return Index__Business-daily: done, 5230 new windows
+toto2_4m finverse_lgo Commodity Spot Bdaily__Business-daily: 3288 windows, 7828/s
+toto2_4m finverse_lgo Commodity Spot Bdaily__Business-daily: done, 4932 new windows
+toto2_4m finverse_lgo Country Index__Business-daily: 3304 windows, 7110/s
+toto2_4m finverse_lgo Country Index__Business-daily: 6608 windows, 7044/s
+toto2_4m finverse_lgo Country Index__Business-daily: 9912 windows, 7477/s
+toto2_4m finverse_lgo Country Index__Business-daily: 13216 windows, 6568/s
+toto2_4m finverse_lgo Country Index__Business-daily: 16520 windows, 6452/s
+toto2_4m finverse_lgo Country Index__Business-daily: 19826 windows, 6598/s
+toto2_4m finverse_lgo Country Index__Business-daily: 23130 windows, 6819/s
+toto2_4m finverse_lgo Country Index__Business-daily: 26434 windows, 6741/s
+toto2_4m finverse_lgo Country Index__Business-daily: 29739 windows, 6755/s
+toto2_4m finverse_lgo Country Index__Business-daily: done, 31391 new windows
+toto2_4m finverse_lgo FX Pair__Business-daily: 3286 windows, 6352/s
+toto2_4m finverse_lgo FX Pair__Business-daily: 6572 windows, 6614/s
+toto2_4m finverse_lgo FX Pair__Business-daily: 9858 windows, 6163/s
+toto2_4m finverse_lgo FX Pair__Business-daily: 13144 windows, 6626/s
+toto2_4m finverse_lgo FX Pair__Business-daily: 16430 windows, 6896/s
+toto2_4m finverse_lgo FX Pair__Business-daily: 19716 windows, 7034/s
+toto2_4m finverse_lgo FX Pair__Business-daily: 23002 windows, 6781/s
+toto2_4m finverse_lgo FX Pair__Business-daily: 26288 windows, 5971/s
+toto2_4m finverse_lgo FX Pair__Business-daily: 29574 windows, 6140/s
+toto2_4m finverse_lgo FX Pair__Business-daily: 32860 windows, 6441/s
+toto2_4m finverse_lgo FX Pair__Business-daily: done, 34503 new windows
+toto2_4m finverse_lgo Treasury Yield__Business-daily: 3302 windows, 6784/s
+toto2_4m finverse_lgo Treasury Yield__Business-daily: 6604 windows, 6530/s
+toto2_4m finverse_lgo Treasury Yield__Business-daily: 9906 windows, 6663/s
+toto2_4m finverse_lgo Treasury Yield__Business-daily: 13208 windows, 6714/s
+toto2_4m finverse_lgo Treasury Yield__Business-daily: 16510 windows, 6831/s
+toto2_4m finverse_lgo Treasury Yield__Business-daily: done, 18161 new windows
+toto2_4m finverse_lgo US Equity Index__Business-daily: 3304 windows, 6844/s
+toto2_4m finverse_lgo US Equity Index__Business-daily: 6608 windows, 6663/s
+toto2_4m finverse_lgo US Equity Index__Business-daily: 9912 windows, 6689/s
+toto2_4m finverse_lgo US Equity Index__Business-daily: 13216 windows, 6421/s
+toto2_4m finverse_lgo US Equity Index__Business-daily: done, 14868 new windows
+toto2_4m finverse_lgo: finished, 109085 new windows

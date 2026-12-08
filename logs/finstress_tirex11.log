@@ -1,0 +1,49 @@
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+{'verbose': True, 'with_cuda': True, 'extra_ldflags': ['-L/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/nvidia/cu13/lib', '-lcublas'], 'extra_cflags': ['-DSLSTM_HIDDEN_SIZE=512', '-DSLSTM_BATCH_SIZE=8', '-DSLSTM_NUM_HEADS=4', '-DSLSTM_NUM_STATES=4', '-DSLSTM_DTYPE_B=float', '-DSLSTM_DTYPE_R=__nv_bfloat16', '-DSLSTM_DTYPE_W=__nv_bfloat16', '-DSLSTM_DTYPE_G=__nv_bfloat16', '-DSLSTM_DTYPE_S=__nv_bfloat16', '-DSLSTM_DTYPE_A=float', '-DSLSTM_NUM_GATES=4', '-DSLSTM_SIMPLE_AGG=true', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL_VALID=false', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL=0.0', '-DSLSTM_FORWARD_CLIPVAL_VALID=false', '-DSLSTM_FORWARD_CLIPVAL=0.0', '-U__CUDA_NO_HALF_OPERATORS__', '-U__CUDA_NO_HALF_CONVERSIONS__', '-U__CUDA_NO_BFLOAT16_OPERATORS__', '-U__CUDA_NO_BFLOAT16_CONVERSIONS__', '-U__CUDA_NO_BFLOAT162_OPERATORS__', '-U__CUDA_NO_BFLOAT162_CONVERSIONS__'], 'extra_cuda_cflags': ['--static-global-template-stub=false', '-Xptxas="-v"', '-gencode', 'arch=compute_80,code=compute_80', '-res-usage', '--use_fast_math', '-O3', '-Xptxas -O3', '--extra-device-vectorization', '-DSLSTM_HIDDEN_SIZE=512', '-DSLSTM_BATCH_SIZE=8', '-DSLSTM_NUM_HEADS=4', '-DSLSTM_NUM_STATES=4', '-DSLSTM_DTYPE_B=float', '-DSLSTM_DTYPE_R=__nv_bfloat16', '-DSLSTM_DTYPE_W=__nv_bfloat16', '-DSLSTM_DTYPE_G=__nv_bfloat16', '-DSLSTM_DTYPE_S=__nv_bfloat16', '-DSLSTM_DTYPE_A=float', '-DSLSTM_NUM_GATES=4', '-DSLSTM_SIMPLE_AGG=true', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL_VALID=false', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL=0.0', '-DSLSTM_FORWARD_CLIPVAL_VALID=false', '-DSLSTM_FORWARD_CLIPVAL=0.0', '-U__CUDA_NO_HALF_OPERATORS__', '-U__CUDA_NO_HALF_CONVERSIONS__', '-U__CUDA_NO_BFLOAT16_OPERATORS__', '-U__CUDA_NO_BFLOAT16_CONVERSIONS__', '-U__CUDA_NO_BFLOAT162_OPERATORS__', '-U__CUDA_NO_BFLOAT162_CONVERSIONS__']}
+ninja: no work to do.
+/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/xlstm/blocks/slstm/cell.py:562: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @conditional_decorator(
+/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/xlstm/blocks/slstm/cell.py:587: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @conditional_decorator(
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+tirex11 finstress case1_garch_L01__Business-daily: done, 1050 new windows
+tirex11 finstress case1_garch_L02__Business-daily: done, 1050 new windows
+tirex11 finstress case1_garch_L03__Business-daily: done, 1050 new windows
+tirex11 finstress case1_garch_L04__Business-daily: done, 1050 new windows
+tirex11 finstress case1_garch_L05__Business-daily: done, 1050 new windows
+tirex11 finstress case2_har_L01__Business-daily: done, 1050 new windows
+tirex11 finstress case2_har_L02__Business-daily: done, 1050 new windows
+tirex11 finstress case2_har_L03__Business-daily: done, 1050 new windows
+tirex11 finstress case2_har_L04__Business-daily: done, 1050 new windows
+tirex11 finstress case2_har_L05__Business-daily: done, 1050 new windows
+tirex11 finstress case3_heavy_tail_L01__Business-daily: done, 1050 new windows
+tirex11 finstress case3_heavy_tail_L02__Business-daily: done, 1050 new windows
+tirex11 finstress case3_heavy_tail_L03__Business-daily: done, 1050 new windows
+tirex11 finstress case3_heavy_tail_L04__Business-daily: done, 1050 new windows
+tirex11 finstress case3_heavy_tail_L05__Business-daily: done, 1050 new windows
+tirex11 finstress case4_regime_L01__Business-daily: done, 1050 new windows
+tirex11 finstress case4_regime_L02__Business-daily: done, 1050 new windows
+tirex11 finstress case4_regime_L03__Business-daily: done, 1050 new windows
+tirex11 finstress case4_regime_L04__Business-daily: done, 1050 new windows
+tirex11 finstress case4_regime_L05__Business-daily: done, 1050 new windows
+tirex11 finstress case5_hawkes_L01__Business-daily: done, 1050 new windows
+tirex11 finstress case5_hawkes_L02__Business-daily: done, 1050 new windows
+tirex11 finstress case5_hawkes_L03__Business-daily: done, 1050 new windows
+tirex11 finstress case5_hawkes_L04__Business-daily: done, 1050 new windows
+tirex11 finstress case5_hawkes_L05__Business-daily: done, 1050 new windows
+tirex11 finstress case6_zip_panel_L01__Business-daily: done, 1050 new windows
+tirex11 finstress case6_zip_panel_L02__Business-daily: done, 1050 new windows
+tirex11 finstress case6_zip_panel_L03__Business-daily: done, 1050 new windows
+tirex11 finstress case6_zip_panel_L04__Business-daily: done, 1050 new windows
+tirex11 finstress case6_zip_panel_L05__Business-daily: done, 1050 new windows
+tirex11 finstress: finished, 31500 new windows

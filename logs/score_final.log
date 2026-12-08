@@ -1,0 +1,31 @@
+
+finstress: cells per tier {1: 480, 2: 150, 3: 600}
+  TiRex-1.1                T1 #1 (2.17)  T2 #3 (2.52)  T3 #2 (2.55)  rank sum 6
+  Chronos-2                T1 #4 (2.52)  T2 #1 (2.37)  T3 #1 (2.45)  rank sum 6
+  Reverso (Small)          T1 #3 (2.43)  T2 #2 (2.44)  T3 #3 (2.55)  rank sum 8
+  Chronos-2 (Synthetic)    T1 #2 (2.34)  T2 #5 (3.00)  T3 #4 (2.74)  rank sum 11
+  EXAONE Finance           T1 #5 (3.87)  T2 #4 (2.76)  T3 #5 (2.75)  rank sum 14
+
+merged: cells per tier {1: 480, 2: 150, 3: 600}
+  TiRex-1.1                T1 #1 (2.10)  T2 #1 (2.47)  T3 #2 (2.51)  rank sum 4
+  Chronos-2                T1 #3 (2.52)  T2 #3 (2.63)  T3 #1 (2.49)  rank sum 7
+  EXAONE Finance           T1 #5 (3.45)  T2 #2 (2.49)  T3 #3 (2.58)  rank sum 10
+  Reverso (Small)          T1 #2 (2.49)  T2 #4 (2.67)  T3 #4 (2.67)  rank sum 10
+  Chronos-2 (Synthetic)    T1 #4 (2.64)  T2 #5 (2.77)  T3 #5 (2.78)  rank sum 14
+
+real: cells per tier {1: 1685, 2: 69, 3: 128}
+  TiRex-1.1                T1 #1 (1.94)  T2 #1 (2.00)  T3 #3 (2.73)  rank sum 5
+  Chronos-2 (Synthetic)    T1 #4 (2.94)  T2 #2 (2.42)  T3 #1 (1.94)  rank sum 7
+  Reverso (Small)          T1 #3 (2.57)  T2 #3 (2.62)  T3 #2 (2.70)  rank sum 8
+  Chronos-2                T1 #2 (2.42)  T2 #4 (3.00)  T3 #5 (2.99)  rank sum 11
+  EXAONE Finance           T1 #5 (3.41)  T2 #5 (3.16)  T3 #4 (2.81)  rank sum 14
+
+real2022: cells per tier {1: 16, 2: 5, 3: 20}
+  Chronos-2 (Synthetic)    T1 #1 (1.31)  T2 #1 (1.89)  T3 #4 (3.05)  rank sum 6
+  Reverso (Small)          T1 #3 (2.82)  T2 #2 (1.97)  T3 #1 (2.01)  rank sum 6
+  Chronos-2                T1 #2 (2.75)  T2 #5 (4.18)  T3 #2 (2.02)  rank sum 9
+  EXAONE Finance           T1 #4 (3.24)  T2 #3 (2.35)  T3 #5 (4.65)  rank sum 12
+  TiRex-1.1                T1 #5 (3.66)  T2 #4 (3.27)  T3 #3 (2.10)  rank sum 12
+
+Spearman of rank sums: {'finstress vs merged': 0.79, 'finstress vs real': 0.46, 'finstress vs real2022': -0.08, 'finstress vs paper': -0.87, 'merged vs real': 0.21, 'merged vs real2022': -0.65, 'merged vs paper': -0.56, 'real vs real2022': 0.16, 'real vs paper': -0.4, 'real2022 vs paper': 0.0}
+wrote /home/thejasvi.belliyappa/Downloads/Project/EXAONE_report/Top5_synthetic_vs_real.pdf

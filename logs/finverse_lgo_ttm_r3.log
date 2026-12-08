@@ -1,0 +1,49 @@
+INFO:p-141211:t-135136658587776:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r3
+INFO:p-141211:t-135136658587776:get_model.py:get_model:Model path type is 4
+INFO:p-141211:t-135136658587776:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r2
+INFO:p-141211:t-135136658587776:get_model.py:get_model:Model path type is 2
+WARNING:p-141211:t-135136658587776:get_model.py:get_model:Known-mapping path for r3 failed; falling back to direct r3 selection. Reason: ValueError: Could not find a suitable TTM for the given context_length = 260, and prediction_length = 260. Check the model card for more information. set `force_return` properly (see the docstrings) if you want to get a randomly initialized TTM.
+WARNING:p-141211:t-135136658587776:get_model.py:_select_ttm_r3_revision_direct:Could not find an r3 TTM satisfying both context_length <= 260 and prediction_length >= 260. Returning a longer-context model because force_return='zeropad'. Zero-padding must be done outside.
+INFO:p-141211:t-135136658587776:get_model.py:get_model:Attempting model load from ibm-granite/granite-timeseries-ttm-r3, revision = 512-336-dec-512-r3.
+INFO:p-141211:t-135136658587776:_client.py:_send_single_request:HTTP Request: GET https://huggingface.co/api/models/ibm-granite/granite-timeseries-ttm-r3/revision/512-336-dec-512-r3 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/742 [00:00<?, ?it/s]Loading weights: 100%|██████████| 742/742 [00:00<00:00, 7868.98it/s]
+INFO:p-141211:t-135136658587776:get_model.py:get_model:Model loaded successfully from ibm-granite/granite-timeseries-ttm-r3, revision = 512-336-dec-512-r3.
+INFO:p-141211:t-135136658587776:get_model.py:get_model:[TTM] context_length = 512, prediction_length = 336
+ttm_r3 finverse_lgo Bond Total Return Index__Business-daily: 2092 windows, 337/s
+ttm_r3 finverse_lgo Bond Total Return Index__Business-daily: 4184 windows, 2613/s
+ttm_r3 finverse_lgo Bond Total Return Index__Business-daily: done, 5230 new windows
+ttm_r3 finverse_lgo Commodity Spot Bdaily__Business-daily: 3288 windows, 2640/s
+ttm_r3 finverse_lgo Commodity Spot Bdaily__Business-daily: done, 4932 new windows
+ttm_r3 finverse_lgo Country Index__Business-daily: 3304 windows, 2605/s
+ttm_r3 finverse_lgo Country Index__Business-daily: 6608 windows, 2684/s
+ttm_r3 finverse_lgo Country Index__Business-daily: 9912 windows, 2768/s
+ttm_r3 finverse_lgo Country Index__Business-daily: 13216 windows, 2649/s
+ttm_r3 finverse_lgo Country Index__Business-daily: 16520 windows, 2656/s
+ttm_r3 finverse_lgo Country Index__Business-daily: 19826 windows, 2588/s
+ttm_r3 finverse_lgo Country Index__Business-daily: 23130 windows, 2649/s
+ttm_r3 finverse_lgo Country Index__Business-daily: 26434 windows, 2651/s
+ttm_r3 finverse_lgo Country Index__Business-daily: 29739 windows, 2585/s
+ttm_r3 finverse_lgo Country Index__Business-daily: done, 31391 new windows
+ttm_r3 finverse_lgo FX Pair__Business-daily: 3286 windows, 2580/s
+ttm_r3 finverse_lgo FX Pair__Business-daily: 6572 windows, 2591/s
+ttm_r3 finverse_lgo FX Pair__Business-daily: 9858 windows, 2559/s
+ttm_r3 finverse_lgo FX Pair__Business-daily: 13144 windows, 2607/s
+ttm_r3 finverse_lgo FX Pair__Business-daily: 16430 windows, 2525/s
+ttm_r3 finverse_lgo FX Pair__Business-daily: 19716 windows, 2577/s
+ttm_r3 finverse_lgo FX Pair__Business-daily: 23002 windows, 2515/s
+ttm_r3 finverse_lgo FX Pair__Business-daily: 26288 windows, 2502/s
+ttm_r3 finverse_lgo FX Pair__Business-daily: 29574 windows, 2519/s
+ttm_r3 finverse_lgo FX Pair__Business-daily: 32860 windows, 2573/s
+ttm_r3 finverse_lgo FX Pair__Business-daily: done, 34503 new windows
+ttm_r3 finverse_lgo Treasury Yield__Business-daily: 3302 windows, 2514/s
+ttm_r3 finverse_lgo Treasury Yield__Business-daily: 6604 windows, 2593/s
+ttm_r3 finverse_lgo Treasury Yield__Business-daily: 9906 windows, 2588/s
+ttm_r3 finverse_lgo Treasury Yield__Business-daily: 13208 windows, 2579/s
+ttm_r3 finverse_lgo Treasury Yield__Business-daily: 16510 windows, 2509/s
+ttm_r3 finverse_lgo Treasury Yield__Business-daily: done, 18161 new windows
+ttm_r3 finverse_lgo US Equity Index__Business-daily: 3304 windows, 2549/s
+ttm_r3 finverse_lgo US Equity Index__Business-daily: 6608 windows, 2552/s
+ttm_r3 finverse_lgo US Equity Index__Business-daily: 9912 windows, 2559/s
+ttm_r3 finverse_lgo US Equity Index__Business-daily: 13216 windows, 2576/s
+ttm_r3 finverse_lgo US Equity Index__Business-daily: done, 14868 new windows
+ttm_r3 finverse_lgo: finished, 109085 new windows

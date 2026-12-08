@@ -1,0 +1,42 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 38/170 [00:00<00:00, 370.02it/s]Loading weights:  45%|████▌     | 77/170 [00:00<00:00, 371.09it/s]Loading weights:  68%|██████▊   | 116/170 [00:00<00:00, 366.91it/s]Loading weights:  91%|█████████ | 155/170 [00:00<00:00, 368.67it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 377.25it/s]
+/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+chronos2 finverse_lgo Bond Total Return Index__Business-daily: 2092 windows, 319/s
+chronos2 finverse_lgo Bond Total Return Index__Business-daily: 4184 windows, 423/s
+chronos2 finverse_lgo Bond Total Return Index__Business-daily: done, 5230 new windows
+chronos2 finverse_lgo Commodity Spot Bdaily__Business-daily: 3288 windows, 433/s
+chronos2 finverse_lgo Commodity Spot Bdaily__Business-daily: done, 4932 new windows
+chronos2 finverse_lgo Country Index__Business-daily: 3304 windows, 430/s
+chronos2 finverse_lgo Country Index__Business-daily: 6608 windows, 429/s
+chronos2 finverse_lgo Country Index__Business-daily: 9912 windows, 433/s
+chronos2 finverse_lgo Country Index__Business-daily: 13216 windows, 427/s
+chronos2 finverse_lgo Country Index__Business-daily: 16520 windows, 411/s
+chronos2 finverse_lgo Country Index__Business-daily: 19826 windows, 427/s
+chronos2 finverse_lgo Country Index__Business-daily: 23130 windows, 426/s
+chronos2 finverse_lgo Country Index__Business-daily: 26434 windows, 426/s
+chronos2 finverse_lgo Country Index__Business-daily: 29739 windows, 427/s
+chronos2 finverse_lgo Country Index__Business-daily: done, 31391 new windows
+chronos2 finverse_lgo FX Pair__Business-daily: 3286 windows, 425/s
+chronos2 finverse_lgo FX Pair__Business-daily: 6572 windows, 418/s
+chronos2 finverse_lgo FX Pair__Business-daily: 9858 windows, 425/s
+chronos2 finverse_lgo FX Pair__Business-daily: 13144 windows, 425/s
+chronos2 finverse_lgo FX Pair__Business-daily: 16430 windows, 424/s
+chronos2 finverse_lgo FX Pair__Business-daily: 19716 windows, 424/s
+chronos2 finverse_lgo FX Pair__Business-daily: 23002 windows, 425/s
+chronos2 finverse_lgo FX Pair__Business-daily: 26288 windows, 423/s
+chronos2 finverse_lgo FX Pair__Business-daily: 29574 windows, 425/s
+chronos2 finverse_lgo FX Pair__Business-daily: 32860 windows, 418/s
+chronos2 finverse_lgo FX Pair__Business-daily: done, 34503 new windows
+chronos2 finverse_lgo Treasury Yield__Business-daily: 3302 windows, 427/s
+chronos2 finverse_lgo Treasury Yield__Business-daily: 6604 windows, 427/s
+chronos2 finverse_lgo Treasury Yield__Business-daily: 9906 windows, 427/s
+chronos2 finverse_lgo Treasury Yield__Business-daily: 13208 windows, 427/s
+chronos2 finverse_lgo Treasury Yield__Business-daily: 16510 windows, 427/s
+chronos2 finverse_lgo Treasury Yield__Business-daily: done, 18161 new windows
+chronos2 finverse_lgo US Equity Index__Business-daily: 3304 windows, 425/s
+chronos2 finverse_lgo US Equity Index__Business-daily: 6608 windows, 426/s
+chronos2 finverse_lgo US Equity Index__Business-daily: 9912 windows, 426/s
+chronos2 finverse_lgo US Equity Index__Business-daily: 13216 windows, 426/s
+chronos2 finverse_lgo US Equity Index__Business-daily: done, 14868 new windows
+chronos2 finverse_lgo: finished, 109085 new windows

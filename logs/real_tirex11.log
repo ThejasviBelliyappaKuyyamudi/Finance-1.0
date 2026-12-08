@@ -1,0 +1,107 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+tirex11 real Activity__Monthly: done, 0 new windows
+tirex11 real Balance Sheet__Quarterly: done, 0 new windows
+tirex11 real Banking__Monthly: done, 0 new windows
+tirex11 real Bond Total Return Index__Business-daily: done, 0 new windows
+tirex11 real Breakeven__Business-daily: done, 0 new windows
+tirex11 real Breakeven__Monthly: done, 0 new windows
+tirex11 real Capacity Utilization by Industry__Monthly: done, 0 new windows
+tirex11 real Cash Flow__Quarterly: done, 0 new windows
+tirex11 real Commodity ETF Broad__Business-daily: done, 0 new windows
+tirex11 real Commodity ETF Single__Business-daily: done, 0 new windows
+tirex11 real Commodity ETF Thematic__Business-daily: done, 0 new windows
+tirex11 real Commodity Spot Bdaily__Business-daily: done, 0 new windows
+tirex11 real Commodity Spot Monthly__Monthly: done, 0 new windows
+tirex11 real Corporate Yield__Business-daily: done, 0 new windows
+tirex11 real Corporate Yield__Monthly: done, 0 new windows
+tirex11 real Country Index__Business-daily: done, 0 new windows
+tirex11 real Credit Spread__Business-daily: done, 0 new windows
+tirex11 real Credit__Monthly: done, 0 new windows
+tirex11 real Crypto Pair Close (Top 100)__Daily: done, 0 new windows
+tirex11 real Current Account__Quarterly: done, 0 new windows
+tirex11 real EPS Basic__Quarterly: done, 0 new windows
+tirex11 real EPS Diluted__Quarterly: done, 0 new windows
+tirex11 real ETF OHLCV Close__Business-daily: done, 0 new windows
+tirex11 real Energy Activity__Monthly: done, 0 new windows
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+{'verbose': True, 'with_cuda': True, 'extra_ldflags': ['-L/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/nvidia/cu13/lib', '-lcublas'], 'extra_cflags': ['-DSLSTM_HIDDEN_SIZE=512', '-DSLSTM_BATCH_SIZE=8', '-DSLSTM_NUM_HEADS=4', '-DSLSTM_NUM_STATES=4', '-DSLSTM_DTYPE_B=float', '-DSLSTM_DTYPE_R=__nv_bfloat16', '-DSLSTM_DTYPE_W=__nv_bfloat16', '-DSLSTM_DTYPE_G=__nv_bfloat16', '-DSLSTM_DTYPE_S=__nv_bfloat16', '-DSLSTM_DTYPE_A=float', '-DSLSTM_NUM_GATES=4', '-DSLSTM_SIMPLE_AGG=true', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL_VALID=false', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL=0.0', '-DSLSTM_FORWARD_CLIPVAL_VALID=false', '-DSLSTM_FORWARD_CLIPVAL=0.0', '-U__CUDA_NO_HALF_OPERATORS__', '-U__CUDA_NO_HALF_CONVERSIONS__', '-U__CUDA_NO_BFLOAT16_OPERATORS__', '-U__CUDA_NO_BFLOAT16_CONVERSIONS__', '-U__CUDA_NO_BFLOAT162_OPERATORS__', '-U__CUDA_NO_BFLOAT162_CONVERSIONS__'], 'extra_cuda_cflags': ['--static-global-template-stub=false', '-Xptxas="-v"', '-gencode', 'arch=compute_80,code=compute_80', '-res-usage', '--use_fast_math', '-O3', '-Xptxas -O3', '--extra-device-vectorization', '-DSLSTM_HIDDEN_SIZE=512', '-DSLSTM_BATCH_SIZE=8', '-DSLSTM_NUM_HEADS=4', '-DSLSTM_NUM_STATES=4', '-DSLSTM_DTYPE_B=float', '-DSLSTM_DTYPE_R=__nv_bfloat16', '-DSLSTM_DTYPE_W=__nv_bfloat16', '-DSLSTM_DTYPE_G=__nv_bfloat16', '-DSLSTM_DTYPE_S=__nv_bfloat16', '-DSLSTM_DTYPE_A=float', '-DSLSTM_NUM_GATES=4', '-DSLSTM_SIMPLE_AGG=true', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL_VALID=false', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL=0.0', '-DSLSTM_FORWARD_CLIPVAL_VALID=false', '-DSLSTM_FORWARD_CLIPVAL=0.0', '-U__CUDA_NO_HALF_OPERATORS__', '-U__CUDA_NO_HALF_CONVERSIONS__', '-U__CUDA_NO_BFLOAT16_OPERATORS__', '-U__CUDA_NO_BFLOAT16_CONVERSIONS__', '-U__CUDA_NO_BFLOAT162_OPERATORS__', '-U__CUDA_NO_BFLOAT162_CONVERSIONS__']}
+ninja: no work to do.
+/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/xlstm/blocks/slstm/cell.py:562: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @conditional_decorator(
+/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/xlstm/blocks/slstm/cell.py:587: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @conditional_decorator(
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+tirex11 real Equity OHLCV Close__Business-daily: 2108 windows, 63/s
+tirex11 real Equity OHLCV Close__Business-daily: done, 2480 new windows
+tirex11 real External__Monthly: done, 486 new windows
+tirex11 real External__Quarterly: done, 81 new windows
+tirex11 real FDI Flows__Annual: done, 6 new windows
+tirex11 real FDI Flows__Quarterly: done, 26 new windows
+tirex11 real FX Pair__Business-daily: 2125 windows, 45/s
+tirex11 real FX Pair__Business-daily: done, 2625 new windows
+tirex11 real Financial Flows__Quarterly: done, 0 new windows
+tirex11 real Fiscal__Annual: done, 13 new windows
+tirex11 real Fiscal__Monthly: done, 82 new windows
+tirex11 real Fiscal__Quarterly: done, 26 new windows
+tirex11 real Forward Inflation__Business-daily: done, 124 new windows
+tirex11 real Freight__Monthly: done, 80 new windows
+tirex11 real Future Front__Business-daily: 2108 windows, 44/s
+tirex11 real Future Front__Business-daily: done, 3224 new windows
+tirex11 real GDP__Quarterly: done, 54 new windows
+tirex11 real Housing Price__Monthly: done, 800 new windows
+tirex11 real Housing__Monthly: done, 327 new windows
+tirex11 real Implied Volatility__Business-daily: done, 1120 new windows
+tirex11 real Income__Monthly: done, 243 new windows
+tirex11 real Industrial Production by Industry__Monthly: 2050 windows, 698/s
+tirex11 real Industrial Production by Industry__Monthly: done, 2296 new windows
+tirex11 real Inflation Expectation__Monthly: done, 580 new windows
+tirex11 real Inflation__Monthly: done, 811 new windows
+tirex11 real International Investment Position__Annual: done, 6 new windows
+tirex11 real International Investment Position__Quarterly: done, 130 new windows
+tirex11 real Inventory Stock__Weekly: 2154 windows, 352/s
+tirex11 real Inventory Stock__Weekly: done, 2513 new windows
+tirex11 real Inventory__Monthly: done, 567 new windows
+tirex11 real Labor by Industry__Monthly: done, 1312 new windows
+tirex11 real Labor__Monthly: done, 1138 new windows
+tirex11 real Money Market__Business-daily: done, 607 new windows
+tirex11 real Money__Monthly: done, 393 new windows
+tirex11 real Mortgage Rate__Weekly: done, 870 new windows
+tirex11 real Net Income__Quarterly: 2053 windows, 696/s
+tirex11 real Net Income__Quarterly: 4116 windows, 698/s
+tirex11 real Net Income__Quarterly: 6180 windows, 699/s
+tirex11 real Net Income__Quarterly: 8254 windows, 699/s
+tirex11 real Net Income__Quarterly: done, 9974 new windows
+tirex11 real Operating Income__Quarterly: 2048 windows, 698/s
+tirex11 real Operating Income__Quarterly: 4108 windows, 158/s
+tirex11 real Operating Income__Quarterly: 6157 windows, 699/s
+tirex11 real Operating Income__Quarterly: 8229 windows, 254/s
+tirex11 real Operating Income__Quarterly: done, 8791 new windows
+tirex11 real Portfolio Flows__Quarterly: done, 182 new windows
+tirex11 real Productivity__Quarterly: done, 81 new windows
+tirex11 real Regional Fed__Monthly: done, 165 new windows
+tirex11 real Regional Index__Business-daily: done, 246 new windows
+tirex11 real Revenue__Quarterly: 2053 windows, 706/s
+tirex11 real Revenue__Quarterly: 4112 windows, 704/s
+tirex11 real Revenue__Quarterly: 6168 windows, 703/s
+tirex11 real Revenue__Quarterly: 8227 windows, 699/s
+tirex11 real Revenue__Quarterly: done, 8991 new windows
+tirex11 real Saving__Monthly: done, 81 new windows
+tirex11 real Sentiment__Monthly: done, 180 new windows
+tirex11 real Spending__Monthly: done, 487 new windows
+tirex11 real Stress__Monthly: done, 82 new windows
+tirex11 real TIC Flows__Quarterly: done, 104 new windows
+tirex11 real TIPS Yield__Business-daily: done, 496 new windows
+tirex11 real Term Spread__Business-daily: done, 248 new windows
+tirex11 real Treasury Yield__Business-daily: done, 1364 new windows
+tirex11 real US Equity Index__Business-daily: done, 1114 new windows
+tirex11 real: finished, 55606 new windows

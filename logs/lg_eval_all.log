@@ -1,0 +1,20 @@
+09:14:20 convert exaone
+finverse_monthly/exaone: 75 files, 1279010 forecasts
+09:14:39 evaluate exaone
+09:18:35 done exaone (exit 0)
+09:18:35 convert chronos2
+finverse_monthly/chronos2: 75 files, 1279010 forecasts
+09:18:54 evaluate chronos2
+09:22:50 done chronos2 (exit 0)
+09:22:50 convert ttm_r3
+finverse_monthly/ttm_r3: 75 files, 1279010 forecasts
+09:23:08 evaluate ttm_r3
+09:27:01 done ttm_r3 (exit 0)
+09:27:01 convert superlinear
+finverse_monthly/superlinear: 75 files, 1279010 forecasts
+09:27:19 evaluate superlinear
+09:31:15 done superlinear (exit 0)
+09:31:15 convert toto2_4m
+finverse_monthly/toto2_4m: 75 files, 1279010 forecasts
+09:31:34 evaluate toto2_4m
+09:35:31 done toto2_4m (exit 0)

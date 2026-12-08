@@ -1,0 +1,106 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2189.52it/s]
+chronos2 finverse Activity__Monthly: done, 0 new windows
+chronos2 finverse Balance Sheet__Quarterly: done, 0 new windows
+chronos2 finverse Banking__Monthly: done, 0 new windows
+chronos2 finverse Bond Total Return Index__Business-daily: done, 0 new windows
+chronos2 finverse Breakeven__Business-daily: done, 0 new windows
+chronos2 finverse Breakeven__Monthly: done, 0 new windows
+chronos2 finverse Capacity Utilization by Industry__Monthly: done, 0 new windows
+chronos2 finverse Cash Flow__Quarterly: done, 0 new windows
+chronos2 finverse Commodity ETF Broad__Business-daily: done, 0 new windows
+chronos2 finverse Commodity ETF Single__Business-daily: done, 0 new windows
+chronos2 finverse Commodity ETF Thematic__Business-daily: done, 0 new windows
+chronos2 finverse Commodity Spot Bdaily__Business-daily: done, 0 new windows
+chronos2 finverse Commodity Spot Monthly__Monthly: done, 0 new windows
+chronos2 finverse Corporate Yield__Business-daily: done, 0 new windows
+chronos2 finverse Corporate Yield__Monthly: done, 0 new windows
+chronos2 finverse Country Index__Business-daily: done, 0 new windows
+chronos2 finverse Credit Spread__Business-daily: done, 0 new windows
+chronos2 finverse Credit__Monthly: done, 0 new windows
+chronos2 finverse Crypto Pair Close (Top 100)__Daily: done, 0 new windows
+chronos2 finverse Current Account__Quarterly: done, 0 new windows
+chronos2 finverse EPS Basic__Quarterly: done, 0 new windows
+chronos2 finverse EPS Diluted__Quarterly: done, 0 new windows
+chronos2 finverse ETF OHLCV Close__Business-daily: done, 0 new windows
+chronos2 finverse Energy Activity__Monthly: done, 0 new windows
+/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+chronos2 finverse Equity OHLCV Close__Business-daily: 2233 windows, 367/s
+chronos2 finverse Equity OHLCV Close__Business-daily: 4316 windows, 437/s
+chronos2 finverse Equity OHLCV Close__Business-daily: 6530 windows, 438/s
+chronos2 finverse Equity OHLCV Close__Business-daily: 8702 windows, 437/s
+chronos2 finverse Equity OHLCV Close__Business-daily: 10751 windows, 424/s
+chronos2 finverse Equity OHLCV Close__Business-daily: 13046 windows, 421/s
+chronos2 finverse Equity OHLCV Close__Business-daily: 15278 windows, 427/s
+chronos2 finverse Equity OHLCV Close__Business-daily: 17450 windows, 438/s
+chronos2 finverse Equity OHLCV Close__Business-daily: 19560 windows, 438/s
+chronos2 finverse Equity OHLCV Close__Business-daily: 21794 windows, 433/s
+chronos2 finverse Equity OHLCV Close__Business-daily: 23906 windows, 437/s
+chronos2 finverse Equity OHLCV Close__Business-daily: 26140 windows, 435/s
+chronos2 finverse Equity OHLCV Close__Business-daily: 28372 windows, 437/s
+chronos2 finverse Equity OHLCV Close__Business-daily: 30434 windows, 432/s
+chronos2 finverse Equity OHLCV Close__Business-daily: 32709 windows, 434/s
+chronos2 finverse Equity OHLCV Close__Business-daily: done, 34693 new windows
+chronos2 finverse External__Monthly: done, 72 new windows
+chronos2 finverse External__Quarterly: done, 12 new windows
+chronos2 finverse FDI Flows__Annual: done, 1 new windows
+chronos2 finverse FDI Flows__Quarterly: done, 4 new windows
+chronos2 finverse FX Pair__Business-daily: 2214 windows, 417/s
+chronos2 finverse FX Pair__Business-daily: 4428 windows, 422/s
+chronos2 finverse FX Pair__Business-daily: done, 5166 new windows
+chronos2 finverse Financial Flows__Quarterly: done, 4 new windows
+chronos2 finverse Fiscal__Annual: done, 2 new windows
+chronos2 finverse Fiscal__Monthly: done, 12 new windows
+chronos2 finverse Fiscal__Quarterly: done, 4 new windows
+chronos2 finverse Forward Inflation__Business-daily: done, 247 new windows
+chronos2 finverse Freight__Monthly: done, 12 new windows
+chronos2 finverse Future Front__Business-daily: 2235 windows, 425/s
+chronos2 finverse Future Front__Business-daily: 4285 windows, 430/s
+chronos2 finverse Future Front__Business-daily: 6520 windows, 432/s
+chronos2 finverse Future Front__Business-daily: done, 6520 new windows
+chronos2 finverse GDP__Quarterly: done, 8 new windows
+chronos2 finverse Housing Price__Monthly: done, 120 new windows
+chronos2 finverse Housing__Monthly: done, 36 new windows
+chronos2 finverse Implied Volatility__Business-daily: 2107 windows, 435/s
+chronos2 finverse Implied Volatility__Business-daily: done, 2107 new windows
+chronos2 finverse Income__Monthly: done, 36 new windows
+chronos2 finverse Industrial Production by Industry__Monthly: done, 336 new windows
+chronos2 finverse Inflation Expectation__Monthly: done, 84 new windows
+chronos2 finverse Inflation__Monthly: done, 108 new windows
+chronos2 finverse International Investment Position__Annual: done, 1 new windows
+chronos2 finverse International Investment Position__Quarterly: done, 20 new windows
+chronos2 finverse Inventory Stock__Weekly: done, 371 new windows
+chronos2 finverse Inventory__Monthly: done, 84 new windows
+chronos2 finverse Labor by Industry__Monthly: done, 192 new windows
+chronos2 finverse Labor__Monthly: done, 168 new windows
+chronos2 finverse Money Market__Business-daily: done, 1796 new windows
+chronos2 finverse Money__Monthly: done, 60 new windows
+chronos2 finverse Mortgage Rate__Weekly: done, 145 new windows
+chronos2 finverse Net Income__Quarterly: 2048 windows, 2216/s
+chronos2 finverse Net Income__Quarterly: 4097 windows, 2121/s
+chronos2 finverse Net Income__Quarterly: 6146 windows, 1785/s
+chronos2 finverse Net Income__Quarterly: done, 7532 new windows
+chronos2 finverse Operating Income__Quarterly: 2050 windows, 2116/s
+chronos2 finverse Operating Income__Quarterly: 4100 windows, 2137/s
+chronos2 finverse Operating Income__Quarterly: 6148 windows, 2112/s
+chronos2 finverse Operating Income__Quarterly: done, 6299 new windows
+chronos2 finverse Portfolio Flows__Quarterly: done, 28 new windows
+chronos2 finverse Productivity__Quarterly: done, 12 new windows
+chronos2 finverse Regional Fed__Monthly: done, 24 new windows
+chronos2 finverse Regional Index__Business-daily: done, 496 new windows
+chronos2 finverse Revenue__Quarterly: 2049 windows, 2090/s
+chronos2 finverse Revenue__Quarterly: 4097 windows, 2160/s
+chronos2 finverse Revenue__Quarterly: done, 5548 new windows
+chronos2 finverse Saving__Monthly: done, 12 new windows
+chronos2 finverse Sentiment__Monthly: done, 36 new windows
+chronos2 finverse Spending__Monthly: done, 72 new windows
+chronos2 finverse Stress__Monthly: done, 12 new windows
+chronos2 finverse TIC Flows__Quarterly: done, 16 new windows
+chronos2 finverse TIPS Yield__Business-daily: done, 988 new windows
+chronos2 finverse Term Spread__Business-daily: done, 494 new windows
+chronos2 finverse Treasury Yield__Business-daily: 2223 windows, 434/s
+chronos2 finverse Treasury Yield__Business-daily: done, 2717 new windows
+chronos2 finverse US Equity Index__Business-daily: 2232 windows, 434/s
+chronos2 finverse US Equity Index__Business-daily: done, 2232 new windows
+chronos2 finverse: finished, 78939 new windows

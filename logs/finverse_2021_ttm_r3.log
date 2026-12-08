@@ -1,0 +1,871 @@
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r3
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model path type is 4
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r2
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model path type is 2
+WARNING:p-52559:t-125198152646784:get_model.py:get_model:Requested `context_length` is shorter than the shortest TTM available, hence, zero-padding must be done outside.
+WARNING:p-52559:t-125198152646784:get_model.py:get_model:Requested `prediction_length` (12) is not exactly equal to any of the available TTM prediction lengths. Hence, TTM will forecast using the `prediction_filter_length` argument to provide the requested prediction length. Check the model card to know more about the supported context lengths and forecast/prediction lengths.
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Would load from ibm-granite/granite-timeseries-ttm-r2, revision = 1536-96-r2.
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Attempting model load from ibm-granite/granite-timeseries-ttm-r3, revision = 2048-96-r3.
+INFO:p-52559:t-125198152646784:_client.py:_send_single_request:HTTP Request: GET https://huggingface.co/api/models/ibm-granite/granite-timeseries-ttm-r3/revision/2048-96-r3 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/448 [00:00<?, ?it/s]Loading weights: 100%|██████████| 448/448 [00:00<00:00, 4528.79it/s]
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model loaded successfully from ibm-granite/granite-timeseries-ttm-r3, revision = 2048-96-r3.
+INFO:p-52559:t-125198152646784:get_model.py:get_model:[TTM] context_length = 2048, prediction_length = 96
+ttm_r3 finverse_2021 Activity__Monthly: done, 120 new windows
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r3
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model path type is 4
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r2
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model path type is 2
+WARNING:p-52559:t-125198152646784:get_model.py:get_model:Requested `context_length` is shorter than the shortest TTM available, hence, zero-padding must be done outside.
+WARNING:p-52559:t-125198152646784:get_model.py:get_model:Requested `prediction_length` (4) is not exactly equal to any of the available TTM prediction lengths. Hence, TTM will forecast using the `prediction_filter_length` argument to provide the requested prediction length. Check the model card to know more about the supported context lengths and forecast/prediction lengths.
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Would load from ibm-granite/granite-timeseries-ttm-r2, revision = 1536-96-r2.
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Attempting model load from ibm-granite/granite-timeseries-ttm-r3, revision = 2048-96-r3.
+INFO:p-52559:t-125198152646784:_client.py:_send_single_request:HTTP Request: GET https://huggingface.co/api/models/ibm-granite/granite-timeseries-ttm-r3/revision/2048-96-r3 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/448 [00:00<?, ?it/s]Loading weights: 100%|██████████| 448/448 [00:00<00:00, 8885.06it/s]
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model loaded successfully from ibm-granite/granite-timeseries-ttm-r3, revision = 2048-96-r3.
+INFO:p-52559:t-125198152646784:get_model.py:get_model:[TTM] context_length = 2048, prediction_length = 96
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 2049 windows, 559/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 4098 windows, 689/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 6147 windows, 699/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 8197 windows, 677/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 10247 windows, 694/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 12297 windows, 699/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 14347 windows, 706/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 16398 windows, 685/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 18448 windows, 714/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 20496 windows, 723/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 22546 windows, 723/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 24597 windows, 721/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 26645 windows, 728/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 28696 windows, 727/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 30744 windows, 719/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 32792 windows, 737/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 34840 windows, 741/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 36891 windows, 736/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 38942 windows, 735/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 40991 windows, 740/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 43039 windows, 745/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 45089 windows, 744/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 47137 windows, 742/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 49185 windows, 746/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 51235 windows, 746/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: 53283 windows, 745/s
+ttm_r3 finverse_2021 Balance Sheet__Quarterly: done, 53934 new windows
+ttm_r3 finverse_2021 Banking__Monthly: done, 24 new windows
+ttm_r3 finverse_2021 Bond Total Return Index__Business-daily: done, 0 new windows
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r3
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model path type is 4
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r2
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model path type is 2
+WARNING:p-52559:t-125198152646784:get_model.py:get_model:Known-mapping path for r3 failed; falling back to direct r3 selection. Reason: ValueError: Could not find a suitable TTM for the given context_length = 260, and prediction_length = 260. Check the model card for more information. set `force_return` properly (see the docstrings) if you want to get a randomly initialized TTM.
+WARNING:p-52559:t-125198152646784:get_model.py:_select_ttm_r3_revision_direct:Could not find an r3 TTM satisfying both context_length <= 260 and prediction_length >= 260. Returning a longer-context model because force_return='zeropad'. Zero-padding must be done outside.
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Attempting model load from ibm-granite/granite-timeseries-ttm-r3, revision = 512-336-dec-512-r3.
+INFO:p-52559:t-125198152646784:_client.py:_send_single_request:HTTP Request: GET https://huggingface.co/api/models/ibm-granite/granite-timeseries-ttm-r3/revision/512-336-dec-512-r3 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/742 [00:00<?, ?it/s]Loading weights:  95%|█████████▍| 702/742 [00:00<00:00, 7009.24it/s]Loading weights: 100%|██████████| 742/742 [00:00<00:00, 7127.49it/s]
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model loaded successfully from ibm-granite/granite-timeseries-ttm-r3, revision = 512-336-dec-512-r3.
+INFO:p-52559:t-125198152646784:get_model.py:get_model:[TTM] context_length = 512, prediction_length = 336
+ttm_r3 finverse_2021 Breakeven__Business-daily: done, 502 new windows
+ttm_r3 finverse_2021 Breakeven__Monthly: done, 24 new windows
+ttm_r3 finverse_2021 Capacity Utilization by Industry__Monthly: done, 132 new windows
+ttm_r3 finverse_2021 Cash Flow__Quarterly: 2050 windows, 688/s
+ttm_r3 finverse_2021 Cash Flow__Quarterly: 4098 windows, 738/s
+ttm_r3 finverse_2021 Cash Flow__Quarterly: 6146 windows, 730/s
+ttm_r3 finverse_2021 Cash Flow__Quarterly: 8197 windows, 732/s
+ttm_r3 finverse_2021 Cash Flow__Quarterly: 10245 windows, 744/s
+ttm_r3 finverse_2021 Cash Flow__Quarterly: 12293 windows, 743/s
+ttm_r3 finverse_2021 Cash Flow__Quarterly: 14342 windows, 743/s
+ttm_r3 finverse_2021 Cash Flow__Quarterly: 16391 windows, 746/s
+ttm_r3 finverse_2021 Cash Flow__Quarterly: done, 16903 new windows
+ttm_r3 finverse_2021 Commodity ETF Broad__Business-daily: done, 504 new windows
+ttm_r3 finverse_2021 Commodity ETF Single__Business-daily: done, 1260 new windows
+ttm_r3 finverse_2021 Commodity ETF Thematic__Business-daily: done, 504 new windows
+ttm_r3 finverse_2021 Commodity Spot Bdaily__Business-daily: done, 755 new windows
+ttm_r3 finverse_2021 Commodity Spot Monthly__Monthly: done, 156 new windows
+ttm_r3 finverse_2021 Corporate Yield__Business-daily: done, 502 new windows
+ttm_r3 finverse_2021 Corporate Yield__Monthly: done, 24 new windows
+ttm_r3 finverse_2021 Country Index__Business-daily: 2248 windows, 2610/s
+ttm_r3 finverse_2021 Country Index__Business-daily: 4500 windows, 2649/s
+ttm_r3 finverse_2021 Country Index__Business-daily: done, 4500 new windows
+ttm_r3 finverse_2021 Credit Spread__Business-daily: done, 0 new windows
+ttm_r3 finverse_2021 Credit__Monthly: done, 24 new windows
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r3
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model path type is 4
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r2
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model path type is 2
+WARNING:p-52559:t-125198152646784:get_model.py:get_model:Known-mapping path for r3 failed; falling back to direct r3 selection. Reason: ValueError: Could not find a suitable TTM for the given context_length = 365, and prediction_length = 365. Check the model card for more information. set `force_return` properly (see the docstrings) if you want to get a randomly initialized TTM.
+WARNING:p-52559:t-125198152646784:get_model.py:_select_ttm_r3_revision_direct:Could not find an r3 TTM satisfying both context_length <= 365 and prediction_length >= 365. Returning a longer-context model because force_return='zeropad'. Zero-padding must be done outside.
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Attempting model load from ibm-granite/granite-timeseries-ttm-r3, revision = 1024-720-r3.
+INFO:p-52559:t-125198152646784:_client.py:_send_single_request:HTTP Request: GET https://huggingface.co/api/models/ibm-granite/granite-timeseries-ttm-r3/revision/1024-720-r3 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/446 [00:00<?, ?it/s]Loading weights: 100%|██████████| 446/446 [00:00<00:00, 5066.81it/s]
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model loaded successfully from ibm-granite/granite-timeseries-ttm-r3, revision = 1024-720-r3.
+INFO:p-52559:t-125198152646784:get_model.py:get_model:[TTM] context_length = 1024, prediction_length = 720
+ttm_r3 finverse_2021 Crypto Pair Close (Top 100)__Daily: 2387 windows, 962/s
+ttm_r3 finverse_2021 Crypto Pair Close (Top 100)__Daily: 4577 windows, 1334/s
+ttm_r3 finverse_2021 Crypto Pair Close (Top 100)__Daily: 6767 windows, 1317/s
+ttm_r3 finverse_2021 Crypto Pair Close (Top 100)__Daily: 8861 windows, 1314/s
+ttm_r3 finverse_2021 Crypto Pair Close (Top 100)__Daily: 11250 windows, 1343/s
+ttm_r3 finverse_2021 Crypto Pair Close (Top 100)__Daily: 13541 windows, 1343/s
+ttm_r3 finverse_2021 Crypto Pair Close (Top 100)__Daily: done, 14377 new windows
+ttm_r3 finverse_2021 Current Account__Quarterly: done, 8 new windows
+ttm_r3 finverse_2021 EPS Basic__Quarterly: 2048 windows, 735/s
+ttm_r3 finverse_2021 EPS Basic__Quarterly: 4098 windows, 749/s
+ttm_r3 finverse_2021 EPS Basic__Quarterly: 6148 windows, 747/s
+ttm_r3 finverse_2021 EPS Basic__Quarterly: done, 7978 new windows
+ttm_r3 finverse_2021 EPS Diluted__Quarterly: 2050 windows, 747/s
+ttm_r3 finverse_2021 EPS Diluted__Quarterly: 4099 windows, 746/s
+ttm_r3 finverse_2021 EPS Diluted__Quarterly: 6148 windows, 748/s
+ttm_r3 finverse_2021 EPS Diluted__Quarterly: done, 7839 new windows
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 2268 windows, 2649/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 4536 windows, 2655/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 6816 windows, 2645/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 9073 windows, 2665/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 11227 windows, 2684/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 13495 windows, 2690/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 15763 windows, 2681/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 17896 windows, 2668/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 20131 windows, 2702/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 22429 windows, 2697/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 24719 windows, 2670/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 26987 windows, 2709/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 29218 windows, 2691/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 31507 windows, 2603/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 33570 windows, 2562/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 35655 windows, 2631/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 37828 windows, 2680/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 40096 windows, 2672/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 42364 windows, 2669/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 44545 windows, 2600/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 46841 windows, 2692/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 49109 windows, 2622/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 51387 windows, 2650/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 53655 windows, 2675/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 55923 windows, 2683/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 58153 windows, 2699/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 60302 windows, 2635/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 62467 windows, 2689/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 64742 windows, 2683/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 67002 windows, 2696/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 69270 windows, 2689/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 71462 windows, 2696/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 73730 windows, 2661/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 75998 windows, 2643/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 78077 windows, 2649/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 80200 windows, 2609/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 82329 windows, 2606/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 84597 windows, 2676/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 86832 windows, 2685/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 88932 windows, 2622/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 91200 windows, 2675/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 93375 windows, 2696/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 95580 windows, 2655/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 97729 windows, 2676/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 99997 windows, 2673/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 102100 windows, 2650/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 104330 windows, 2686/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 106429 windows, 2619/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 108697 windows, 2663/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 110965 windows, 2678/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 113013 windows, 2632/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 115281 windows, 2636/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 117440 windows, 2627/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 119717 windows, 2611/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 121985 windows, 2695/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 124160 windows, 2634/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 126428 windows, 2684/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 128501 windows, 2660/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 130769 windows, 2657/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 132923 windows, 2683/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 135191 windows, 2696/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 137459 windows, 2707/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 139597 windows, 2628/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 141865 windows, 2726/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 144133 windows, 2706/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 146401 windows, 2687/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 148669 windows, 2685/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 150763 windows, 2666/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 152967 windows, 2662/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 155157 windows, 2698/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 157425 windows, 2707/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 159693 windows, 2695/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 161961 windows, 2700/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 164135 windows, 2702/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 166227 windows, 2630/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 168504 windows, 2689/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 170616 windows, 2676/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 172764 windows, 2660/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 174973 windows, 2700/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 177076 windows, 2645/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 179182 windows, 2633/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 181331 windows, 2672/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 183599 windows, 2679/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 185748 windows, 2693/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 188040 windows, 2669/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 190131 windows, 2590/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 192399 windows, 2640/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 194523 windows, 2637/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 196729 windows, 2695/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 198997 windows, 2691/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 201265 windows, 2709/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 203334 windows, 2577/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 205602 windows, 2617/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 207701 windows, 2663/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 209969 windows, 2675/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 212237 windows, 2687/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 214310 windows, 2608/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 216476 windows, 2684/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 218526 windows, 2602/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 220676 windows, 2667/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 222960 windows, 2683/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 225235 windows, 2702/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 227309 windows, 2607/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 229531 windows, 2600/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 231799 windows, 2670/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 233853 windows, 2633/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 236121 windows, 2681/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 238277 windows, 2611/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 240353 windows, 2591/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 242528 windows, 2645/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 244609 windows, 2670/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 246857 windows, 2561/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 248969 windows, 2612/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 251017 windows, 2622/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 253227 windows, 2628/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 255517 windows, 2723/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 257596 windows, 2636/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 259864 windows, 2603/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 261921 windows, 2585/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 264127 windows, 2565/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 266395 windows, 2710/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 268663 windows, 2674/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 270931 windows, 2674/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 273199 windows, 2625/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 275465 windows, 2661/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 277733 windows, 2689/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 280001 windows, 2725/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 282193 windows, 2635/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 284337 windows, 2667/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 286428 windows, 2623/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 288580 windows, 2576/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 290808 windows, 2672/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 293093 windows, 2725/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 295361 windows, 2692/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 297591 windows, 2675/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 299735 windows, 2702/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 301914 windows, 2686/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 304101 windows, 2692/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 306234 windows, 2675/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 308389 windows, 2662/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 310657 windows, 2700/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 312821 windows, 2665/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 315089 windows, 2678/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 317388 windows, 2720/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 319596 windows, 2627/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 321864 windows, 2627/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 324132 windows, 2656/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 326246 windows, 2621/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 328514 windows, 2634/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 330604 windows, 2644/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 332753 windows, 2685/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 335021 windows, 2695/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 337184 windows, 2668/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 339452 windows, 2625/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 341720 windows, 2607/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 343988 windows, 2685/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 346129 windows, 2687/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 348371 windows, 2680/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 350639 windows, 2702/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 352857 windows, 2707/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 354982 windows, 2659/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 357054 windows, 2575/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 359192 windows, 2615/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 361460 windows, 2695/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 363581 windows, 2636/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 365849 windows, 2683/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 367943 windows, 2603/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 370229 windows, 2624/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 372497 windows, 2680/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 374765 windows, 2673/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 377052 windows, 2711/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 379329 windows, 2690/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 381396 windows, 2602/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 383536 windows, 2620/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 385804 windows, 2660/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 387921 windows, 2570/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 390018 windows, 2643/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 392317 windows, 2666/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 394585 windows, 2654/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 396778 windows, 2626/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 398859 windows, 2647/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 400944 windows, 2633/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 403093 windows, 2672/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 405186 windows, 2616/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 407454 windows, 2659/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 409683 windows, 2678/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 411887 windows, 2703/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 414155 windows, 2669/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 416236 windows, 2666/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 418352 windows, 2636/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 420620 windows, 2602/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 422741 windows, 2598/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 425009 windows, 2690/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 427277 windows, 2685/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 429490 windows, 2683/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 431758 windows, 2680/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 434026 windows, 2661/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 436258 windows, 2634/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 438526 windows, 2604/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 440718 windows, 2696/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 442986 windows, 2695/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 445254 windows, 2685/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 447522 windows, 2716/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: 449676 windows, 2658/s
+ttm_r3 finverse_2021 ETF OHLCV Close__Business-daily: done, 450161 new windows
+ttm_r3 finverse_2021 Energy Activity__Monthly: done, 72 new windows
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 2086 windows, 2623/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 4373 windows, 2712/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 6532 windows, 2674/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 8670 windows, 2677/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 10772 windows, 2667/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 13040 windows, 2717/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 15308 windows, 2706/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 17472 windows, 2697/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 19740 windows, 2719/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 22008 windows, 2695/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 24089 windows, 2621/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 26384 windows, 2648/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 28646 windows, 2713/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 30914 windows, 2665/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 33182 windows, 2663/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 35394 windows, 2645/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 37597 windows, 2711/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 39838 windows, 2688/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 41918 windows, 2633/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 43995 windows, 2644/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 46278 windows, 2713/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 48546 windows, 2701/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 50814 windows, 2715/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 53082 windows, 2714/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 55304 windows, 2710/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 57572 windows, 2702/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 59840 windows, 2719/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 62117 windows, 2688/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 64202 windows, 2664/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 66470 windows, 2717/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 68738 windows, 2727/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 71006 windows, 2703/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 73274 windows, 2680/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 75542 windows, 2716/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 77748 windows, 2699/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 80016 windows, 2707/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 82284 windows, 2680/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 84337 windows, 2619/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 86476 windows, 2687/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 88744 windows, 2726/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 90883 windows, 2687/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 93151 windows, 2712/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 95316 windows, 2709/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 97584 windows, 2709/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 99857 windows, 2695/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 102125 windows, 2668/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 104341 windows, 2645/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 106638 windows, 2729/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 108906 windows, 2724/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 111016 windows, 2666/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 113116 windows, 2657/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 115384 windows, 2712/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 117652 windows, 2706/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 119920 windows, 2718/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 122188 windows, 2730/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 124338 windows, 2684/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 126606 windows, 2713/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 128823 windows, 2715/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 131102 windows, 2668/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 133370 windows, 2704/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 135651 windows, 2718/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 137919 windows, 2727/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 140217 windows, 2696/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 142319 windows, 2639/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 144607 windows, 2626/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 146875 windows, 2730/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 149143 windows, 2703/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 151438 windows, 2684/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 153706 windows, 2622/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 155974 windows, 2721/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 158151 windows, 2710/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 160364 windows, 2700/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 162632 windows, 2715/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 164895 windows, 2712/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 166966 windows, 2646/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 169234 windows, 2705/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 171288 windows, 2655/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 173556 windows, 2703/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 175638 windows, 2670/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 177798 windows, 2677/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 180066 windows, 2720/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 182334 windows, 2716/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 184518 windows, 2666/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 186786 windows, 2719/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 189054 windows, 2712/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 191144 windows, 2687/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 193412 windows, 2701/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 195466 windows, 2661/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 197734 windows, 2627/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 199882 windows, 2699/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 202150 windows, 2705/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 204351 windows, 2704/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 206438 windows, 2661/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 208706 windows, 2702/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 210974 windows, 2699/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 213045 windows, 2670/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 215333 windows, 2707/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 217398 windows, 2656/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 219666 windows, 2680/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 221934 windows, 2693/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 224090 windows, 2564/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 226339 windows, 2704/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 228585 windows, 2702/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 230853 windows, 2716/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 233038 windows, 2701/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 235305 windows, 2709/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 237590 windows, 2707/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 239858 windows, 2714/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 242126 windows, 2731/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 244256 windows, 2670/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 246381 windows, 2692/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 248649 windows, 2700/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 250888 windows, 2588/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 253156 windows, 2717/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 255424 windows, 2689/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 257692 windows, 2660/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 259960 windows, 2637/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 262125 windows, 2709/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 264393 windows, 2710/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 266661 windows, 2671/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 268956 windows, 2659/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 271036 windows, 2681/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 273304 windows, 2717/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 275374 windows, 2655/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 277656 windows, 2711/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 279924 windows, 2696/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 282219 windows, 2719/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 284487 windows, 2716/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 286755 windows, 2672/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 289023 windows, 2652/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 291291 windows, 2714/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 293473 windows, 2690/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 295741 windows, 2643/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 298009 windows, 2719/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 300277 windows, 2672/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 302437 windows, 2704/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 304705 windows, 2663/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 306973 windows, 2652/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 309237 windows, 2718/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 311505 windows, 2715/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 313773 windows, 2722/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 315888 windows, 2674/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 318156 windows, 2700/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 320256 windows, 2648/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 322402 windows, 2588/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 324670 windows, 2705/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 326938 windows, 2722/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 329068 windows, 2682/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 331336 windows, 2718/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 333604 windows, 2719/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 335872 windows, 2606/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 338140 windows, 2706/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 340408 windows, 2695/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 342532 windows, 2702/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 344800 windows, 2714/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 346925 windows, 2688/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 349034 windows, 2669/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 351105 windows, 2666/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 353373 windows, 2705/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 355431 windows, 2646/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 357699 windows, 2686/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 359967 windows, 2709/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 362072 windows, 2660/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 364340 windows, 2713/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 366608 windows, 2714/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 368834 windows, 2705/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 370899 windows, 2675/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 373167 windows, 2717/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 375435 windows, 2688/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 377703 windows, 2678/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 379971 windows, 2646/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 382239 windows, 2725/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 384325 windows, 2672/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 386593 windows, 2714/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 388861 windows, 2718/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 391129 windows, 2705/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 393324 windows, 2702/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 395484 windows, 2703/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 397608 windows, 2675/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 399867 windows, 2709/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 402003 windows, 2690/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 404271 windows, 2709/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 406366 windows, 2678/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 408604 windows, 2691/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 410872 windows, 2733/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 412929 windows, 2652/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 415103 windows, 2693/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 417215 windows, 2681/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 419369 windows, 2702/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 421513 windows, 2670/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 423781 windows, 2643/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 426049 windows, 2712/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 428317 windows, 2682/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 430436 windows, 2677/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 432704 windows, 2712/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 434840 windows, 2697/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 436957 windows, 2685/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 439225 windows, 2702/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 441493 windows, 2718/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 443761 windows, 2705/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 445864 windows, 2635/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 448132 windows, 2647/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 450334 windows, 2709/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 452632 windows, 2737/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 454900 windows, 2729/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 457168 windows, 2698/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 459444 windows, 2722/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 461514 windows, 2651/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 463782 windows, 2724/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 465873 windows, 2671/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 468141 windows, 2704/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 470228 windows, 2624/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 472303 windows, 2599/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 474601 windows, 2665/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 476739 windows, 2708/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 478985 windows, 2715/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 481158 windows, 2704/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 483426 windows, 2714/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 485537 windows, 2677/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 487746 windows, 2692/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 489964 windows, 2717/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 492049 windows, 2672/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 494317 windows, 2692/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 496585 windows, 2699/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 498853 windows, 2724/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 500933 windows, 2669/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 503046 windows, 2665/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 505237 windows, 2688/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 507391 windows, 2694/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 509677 windows, 2714/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 511945 windows, 2678/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 514097 windows, 2704/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 516365 windows, 2713/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 518440 windows, 2684/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 520708 windows, 2704/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 522817 windows, 2684/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 525085 windows, 2692/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 527380 windows, 2735/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 529499 windows, 2687/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 531783 windows, 2719/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 534051 windows, 2706/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 536336 windows, 2730/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 538604 windows, 2725/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 540765 windows, 2642/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 542853 windows, 2562/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 544962 windows, 2684/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 547230 windows, 2705/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 549292 windows, 2662/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 551580 windows, 2708/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 553693 windows, 2699/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 555783 windows, 2678/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 558051 windows, 2676/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 560141 windows, 2633/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 562439 windows, 2628/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 564707 windows, 2710/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 566756 windows, 2609/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 569024 windows, 2716/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 571292 windows, 2689/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 573560 windows, 2704/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 575665 windows, 2692/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 577929 windows, 2719/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 580197 windows, 2706/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 582253 windows, 2604/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 584521 windows, 2629/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 586789 windows, 2713/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 589057 windows, 2699/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 591191 windows, 2684/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 593459 windows, 2653/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 595727 windows, 2642/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 597889 windows, 2687/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 600170 windows, 2697/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 602438 windows, 2693/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 604706 windows, 2710/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 606807 windows, 2628/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 609075 windows, 2695/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 611343 windows, 2710/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 613611 windows, 2708/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 615879 windows, 2715/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 617949 windows, 2632/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 620010 windows, 2587/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 622278 windows, 2697/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 624546 windows, 2666/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 626834 windows, 2633/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 629102 windows, 2707/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 631182 windows, 2640/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 633246 windows, 2630/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 635300 windows, 2595/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 637461 windows, 2593/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 639729 windows, 2686/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 641997 windows, 2662/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 644122 windows, 2677/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 646173 windows, 2622/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 648321 windows, 2668/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 650589 windows, 2656/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 652709 windows, 2590/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 654977 windows, 2708/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 657245 windows, 2707/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 659513 windows, 2652/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 661781 windows, 2628/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 664049 windows, 2717/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 666317 windows, 2650/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 668596 windows, 2623/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 670864 windows, 2704/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 673132 windows, 2651/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 675428 windows, 2640/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 677696 windows, 2710/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 679782 windows, 2654/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 682050 windows, 2696/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 684198 windows, 2683/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 686466 windows, 2687/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 688734 windows, 2675/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 690826 windows, 2610/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 692929 windows, 2584/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 695197 windows, 2681/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 697350 windows, 2686/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 699618 windows, 2670/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 701863 windows, 2691/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 704078 windows, 2694/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 706346 windows, 2673/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 708614 windows, 2711/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 710882 windows, 2700/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 713150 windows, 2703/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 715418 windows, 2680/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 717495 windows, 2650/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 719763 windows, 2654/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 722031 windows, 2675/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 724299 windows, 2700/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 726567 windows, 2660/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 728835 windows, 2682/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 731103 windows, 2678/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 733309 windows, 2667/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 735561 windows, 2701/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 737829 windows, 2685/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 740097 windows, 2692/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 742365 windows, 2655/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 744475 windows, 2658/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 746734 windows, 2674/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 749026 windows, 2699/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 751184 windows, 2625/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 753452 windows, 2687/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 755743 windows, 2694/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 757803 windows, 2642/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 759958 windows, 2648/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 762050 windows, 2657/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 764318 windows, 2693/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 766570 windows, 2686/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 768679 windows, 2587/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 770813 windows, 2573/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 773081 windows, 2683/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 775355 windows, 2638/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 777623 windows, 2681/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 779756 windows, 2655/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 782024 windows, 2679/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 784292 windows, 2686/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 786542 windows, 2659/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 788604 windows, 2633/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 790729 windows, 2646/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 792997 windows, 2669/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 795078 windows, 2650/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 797207 windows, 2611/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 799277 windows, 2627/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 801368 windows, 2636/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 803600 windows, 2687/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 805868 windows, 2678/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 808164 windows, 2710/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 810432 windows, 2685/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 812700 windows, 2684/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 814968 windows, 2674/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 817142 windows, 2633/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 819410 windows, 2681/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 821678 windows, 2674/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 823760 windows, 2652/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 826028 windows, 2679/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 828165 windows, 2654/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 830408 windows, 2679/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 832676 windows, 2677/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 834944 windows, 2659/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 837212 windows, 2679/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 839394 windows, 2667/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 841513 windows, 2648/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 843589 windows, 2627/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 845857 windows, 2663/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 848012 windows, 2609/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 850280 windows, 2679/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 852433 windows, 2674/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 854701 windows, 2669/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 856969 windows, 2627/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 859237 windows, 2678/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 861528 windows, 2662/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 863796 windows, 2643/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 865856 windows, 2581/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 868124 windows, 2566/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 870392 windows, 2688/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 872669 windows, 2686/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 874864 windows, 2649/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 877132 windows, 2682/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 879400 windows, 2672/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 881696 windows, 2627/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 883964 windows, 2619/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 886232 windows, 2680/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 888291 windows, 2610/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 890497 windows, 2645/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 892561 windows, 2629/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 894829 windows, 2665/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 897078 windows, 2674/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 899338 windows, 2613/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 901597 windows, 2610/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 903865 windows, 2674/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 905974 windows, 2625/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 908044 windows, 2619/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 910312 windows, 2652/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 912608 windows, 2631/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 914876 windows, 2607/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 917144 windows, 2626/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 919412 windows, 2677/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 921687 windows, 2661/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 923955 windows, 2666/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 926016 windows, 2638/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 928143 windows, 2624/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 930411 windows, 2672/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 932679 windows, 2671/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 934947 windows, 2670/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 937215 windows, 2678/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 939483 windows, 2684/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 941751 windows, 2674/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 944019 windows, 2688/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 946287 windows, 2679/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 948534 windows, 2671/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 950763 windows, 2646/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 953031 windows, 2674/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 955299 windows, 2674/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 957567 windows, 2626/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 959831 windows, 2655/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 961921 windows, 2641/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 964189 windows, 2660/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 966457 windows, 2647/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 968619 windows, 2591/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 970887 windows, 2591/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 973155 windows, 2668/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 975423 windows, 2609/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 977717 windows, 2608/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 979925 windows, 2651/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 982193 windows, 2671/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 984458 windows, 2651/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 986537 windows, 2618/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 988805 windows, 2671/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 991073 windows, 2660/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 993341 windows, 2679/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 995628 windows, 2667/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 997911 windows, 2675/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 1000002 windows, 2611/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 1002250 windows, 2645/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 1004518 windows, 2613/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 1006786 windows, 2594/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 1009054 windows, 2671/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 1011322 windows, 2668/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 1013513 windows, 2671/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 1015601 windows, 2577/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 1017723 windows, 2620/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 1019998 windows, 2661/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 1022228 windows, 2639/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: 1024496 windows, 2661/s
+ttm_r3 finverse_2021 Equity OHLCV Close__Business-daily: done, 1024496 new windows
+ttm_r3 finverse_2021 External__Monthly: done, 72 new windows
+ttm_r3 finverse_2021 External__Quarterly: done, 12 new windows
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r3
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model path type is 4
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r2
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model path type is 2
+WARNING:p-52559:t-125198152646784:get_model.py:get_model:Requested `context_length` is shorter than the shortest TTM available, hence, zero-padding must be done outside.
+WARNING:p-52559:t-125198152646784:get_model.py:get_model:Requested `prediction_length` (2) is not exactly equal to any of the available TTM prediction lengths. Hence, TTM will forecast using the `prediction_filter_length` argument to provide the requested prediction length. Check the model card to know more about the supported context lengths and forecast/prediction lengths.
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Would load from ibm-granite/granite-timeseries-ttm-r2, revision = 1536-96-r2.
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Attempting model load from ibm-granite/granite-timeseries-ttm-r3, revision = 2048-96-r3.
+INFO:p-52559:t-125198152646784:_client.py:_send_single_request:HTTP Request: GET https://huggingface.co/api/models/ibm-granite/granite-timeseries-ttm-r3/revision/2048-96-r3 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/448 [00:00<?, ?it/s]Loading weights: 100%|██████████| 448/448 [00:00<00:00, 11192.54it/s]
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model loaded successfully from ibm-granite/granite-timeseries-ttm-r3, revision = 2048-96-r3.
+INFO:p-52559:t-125198152646784:get_model.py:get_model:[TTM] context_length = 2048, prediction_length = 96
+ttm_r3 finverse_2021 FDI Flows__Annual: done, 1 new windows
+ttm_r3 finverse_2021 FDI Flows__Quarterly: done, 4 new windows
+ttm_r3 finverse_2021 FX Pair__Business-daily: 2250 windows, 2526/s
+ttm_r3 finverse_2021 FX Pair__Business-daily: 4500 windows, 2603/s
+ttm_r3 finverse_2021 FX Pair__Business-daily: done, 5250 new windows
+ttm_r3 finverse_2021 Financial Flows__Quarterly: done, 4 new windows
+ttm_r3 finverse_2021 Fiscal__Annual: done, 2 new windows
+ttm_r3 finverse_2021 Fiscal__Monthly: done, 12 new windows
+ttm_r3 finverse_2021 Fiscal__Quarterly: done, 4 new windows
+ttm_r3 finverse_2021 Forward Inflation__Business-daily: done, 251 new windows
+ttm_r3 finverse_2021 Freight__Monthly: done, 12 new windows
+ttm_r3 finverse_2021 Future Front__Business-daily: 2267 windows, 2527/s
+ttm_r3 finverse_2021 Future Front__Business-daily: 4535 windows, 2648/s
+ttm_r3 finverse_2021 Future Front__Business-daily: done, 6551 new windows
+ttm_r3 finverse_2021 GDP__Quarterly: done, 8 new windows
+ttm_r3 finverse_2021 Housing Price__Monthly: done, 120 new windows
+ttm_r3 finverse_2021 Housing__Monthly: done, 36 new windows
+ttm_r3 finverse_2021 Implied Volatility__Business-daily: 2199 windows, 2629/s
+ttm_r3 finverse_2021 Implied Volatility__Business-daily: done, 2199 new windows
+ttm_r3 finverse_2021 Income__Monthly: done, 36 new windows
+ttm_r3 finverse_2021 Industrial Production by Industry__Monthly: done, 336 new windows
+ttm_r3 finverse_2021 Inflation Expectation__Monthly: done, 84 new windows
+ttm_r3 finverse_2021 Inflation__Monthly: done, 108 new windows
+ttm_r3 finverse_2021 International Investment Position__Annual: done, 1 new windows
+ttm_r3 finverse_2021 International Investment Position__Quarterly: done, 20 new windows
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r3
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model path type is 4
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r2
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model path type is 2
+WARNING:p-52559:t-125198152646784:get_model.py:get_model:Known-mapping path for r3 failed; falling back to direct r3 selection. Reason: ValueError: Could not find a suitable TTM for the given context_length = 52, and prediction_length = 52. Check the model card for more information. set `force_return` properly (see the docstrings) if you want to get a randomly initialized TTM.
+WARNING:p-52559:t-125198152646784:get_model.py:_select_ttm_r3_revision_direct:Could not find an r3 TTM satisfying both context_length <= 52 and prediction_length >= 52. Returning a longer-context model because force_return='zeropad'. Zero-padding must be done outside.
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Attempting model load from ibm-granite/granite-timeseries-ttm-r3, revision = 180-60-dec-180-r3.
+INFO:p-52559:t-125198152646784:_client.py:_send_single_request:HTTP Request: GET https://huggingface.co/api/models/ibm-granite/granite-timeseries-ttm-r3/revision/180-60-dec-180-r3 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/470 [00:00<?, ?it/s]Loading weights: 100%|██████████| 470/470 [00:00<00:00, 8118.45it/s]
+INFO:p-52559:t-125198152646784:get_model.py:get_model:Model loaded successfully from ibm-granite/granite-timeseries-ttm-r3, revision = 180-60-dec-180-r3.
+INFO:p-52559:t-125198152646784:get_model.py:get_model:[TTM] context_length = 180, prediction_length = 60
+ttm_r3 finverse_2021 Inventory Stock__Weekly: done, 364 new windows
+ttm_r3 finverse_2021 Inventory__Monthly: done, 84 new windows
+ttm_r3 finverse_2021 Labor by Industry__Monthly: done, 192 new windows
+ttm_r3 finverse_2021 Labor__Monthly: done, 168 new windows
+ttm_r3 finverse_2021 Money Market__Business-daily: done, 1754 new windows
+ttm_r3 finverse_2021 Money__Monthly: done, 60 new windows
+ttm_r3 finverse_2021 Mortgage Rate__Weekly: done, 156 new windows
+ttm_r3 finverse_2021 Net Income__Quarterly: 2050 windows, 733/s
+ttm_r3 finverse_2021 Net Income__Quarterly: 4098 windows, 728/s
+ttm_r3 finverse_2021 Net Income__Quarterly: 6148 windows, 735/s
+ttm_r3 finverse_2021 Net Income__Quarterly: 8196 windows, 736/s
+ttm_r3 finverse_2021 Net Income__Quarterly: done, 9428 new windows
+ttm_r3 finverse_2021 Operating Income__Quarterly: 2049 windows, 729/s
+ttm_r3 finverse_2021 Operating Income__Quarterly: 4098 windows, 735/s
+ttm_r3 finverse_2021 Operating Income__Quarterly: 6146 windows, 735/s
+ttm_r3 finverse_2021 Operating Income__Quarterly: done, 7856 new windows
+ttm_r3 finverse_2021 Portfolio Flows__Quarterly: done, 28 new windows
+ttm_r3 finverse_2021 Productivity__Quarterly: done, 12 new windows
+ttm_r3 finverse_2021 Regional Fed__Monthly: done, 24 new windows
+ttm_r3 finverse_2021 Regional Index__Business-daily: done, 508 new windows
+ttm_r3 finverse_2021 Revenue__Quarterly: 2050 windows, 725/s
+ttm_r3 finverse_2021 Revenue__Quarterly: 4100 windows, 731/s
+ttm_r3 finverse_2021 Revenue__Quarterly: 6149 windows, 718/s
+ttm_r3 finverse_2021 Revenue__Quarterly: done, 6968 new windows
+ttm_r3 finverse_2021 Saving__Monthly: done, 12 new windows
+ttm_r3 finverse_2021 Sentiment__Monthly: done, 36 new windows
+ttm_r3 finverse_2021 Spending__Monthly: done, 72 new windows
+ttm_r3 finverse_2021 Stress__Monthly: done, 12 new windows
+ttm_r3 finverse_2021 TIC Flows__Quarterly: done, 16 new windows
+ttm_r3 finverse_2021 TIPS Yield__Business-daily: done, 1004 new windows
+ttm_r3 finverse_2021 Term Spread__Business-daily: done, 502 new windows
+ttm_r3 finverse_2021 Treasury Yield__Business-daily: 2259 windows, 2490/s
+ttm_r3 finverse_2021 Treasury Yield__Business-daily: done, 2761 new windows
+ttm_r3 finverse_2021 US Equity Index__Business-daily: 2268 windows, 2564/s
+ttm_r3 finverse_2021 US Equity Index__Business-daily: done, 2268 new windows
+ttm_r3 finverse_2021: finished, 1634207 new windows

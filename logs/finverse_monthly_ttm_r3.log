@@ -1,0 +1,743 @@
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r3
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model path type is 4
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r2
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model path type is 2
+WARNING:p-48558:t-136619543941248:get_model.py:get_model:Requested `context_length` is shorter than the shortest TTM available, hence, zero-padding must be done outside.
+WARNING:p-48558:t-136619543941248:get_model.py:get_model:Requested `prediction_length` (12) is not exactly equal to any of the available TTM prediction lengths. Hence, TTM will forecast using the `prediction_filter_length` argument to provide the requested prediction length. Check the model card to know more about the supported context lengths and forecast/prediction lengths.
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Would load from ibm-granite/granite-timeseries-ttm-r2, revision = 1536-96-r2.
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Attempting model load from ibm-granite/granite-timeseries-ttm-r3, revision = 2048-96-r3.
+INFO:p-48558:t-136619543941248:_client.py:_send_single_request:HTTP Request: GET https://huggingface.co/api/models/ibm-granite/granite-timeseries-ttm-r3/revision/2048-96-r3 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/448 [00:00<?, ?it/s]Loading weights:  71%|███████▏  | 320/448 [00:00<00:00, 3182.84it/s]Loading weights: 100%|██████████| 448/448 [00:00<00:00, 3473.38it/s]
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model loaded successfully from ibm-granite/granite-timeseries-ttm-r3, revision = 2048-96-r3.
+INFO:p-48558:t-136619543941248:get_model.py:get_model:[TTM] context_length = 2048, prediction_length = 96
+ttm_r3 finverse_monthly Activity__Monthly: done, 743 new windows
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r3
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model path type is 4
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r2
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model path type is 2
+WARNING:p-48558:t-136619543941248:get_model.py:get_model:Requested `context_length` is shorter than the shortest TTM available, hence, zero-padding must be done outside.
+WARNING:p-48558:t-136619543941248:get_model.py:get_model:Requested `prediction_length` (4) is not exactly equal to any of the available TTM prediction lengths. Hence, TTM will forecast using the `prediction_filter_length` argument to provide the requested prediction length. Check the model card to know more about the supported context lengths and forecast/prediction lengths.
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Would load from ibm-granite/granite-timeseries-ttm-r2, revision = 1536-96-r2.
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Attempting model load from ibm-granite/granite-timeseries-ttm-r3, revision = 2048-96-r3.
+INFO:p-48558:t-136619543941248:_client.py:_send_single_request:HTTP Request: GET https://huggingface.co/api/models/ibm-granite/granite-timeseries-ttm-r3/revision/2048-96-r3 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/448 [00:00<?, ?it/s]Loading weights: 100%|██████████| 448/448 [00:00<00:00, 6876.34it/s]
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model loaded successfully from ibm-granite/granite-timeseries-ttm-r3, revision = 2048-96-r3.
+INFO:p-48558:t-136619543941248:get_model.py:get_model:[TTM] context_length = 2048, prediction_length = 96
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 2061 windows, 600/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 4131 windows, 740/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 6181 windows, 730/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 8240 windows, 734/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 10304 windows, 736/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 12365 windows, 779/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 14436 windows, 743/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 16487 windows, 722/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 18541 windows, 734/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 20599 windows, 727/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 22666 windows, 735/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 24719 windows, 729/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 26778 windows, 782/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 28849 windows, 785/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 30908 windows, 782/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 32964 windows, 733/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 35018 windows, 767/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 37085 windows, 783/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 39140 windows, 734/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 41204 windows, 782/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 43263 windows, 780/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 45312 windows, 703/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 47374 windows, 721/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 49423 windows, 771/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 51477 windows, 780/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 53546 windows, 733/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 55612 windows, 730/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 57661 windows, 770/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 59709 windows, 783/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 61763 windows, 779/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 63834 windows, 783/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 65900 windows, 783/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 67953 windows, 779/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 70004 windows, 776/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 72057 windows, 779/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 74122 windows, 738/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 76189 windows, 778/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 78244 windows, 779/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 80302 windows, 776/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 82355 windows, 781/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 84409 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 86477 windows, 731/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 88543 windows, 770/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 90595 windows, 728/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 92644 windows, 775/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 94705 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 96773 windows, 781/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 98837 windows, 783/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 100890 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 102948 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 105011 windows, 731/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 107063 windows, 763/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 109111 windows, 782/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 111178 windows, 780/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 113227 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 115286 windows, 784/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 117354 windows, 780/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 119402 windows, 779/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 121450 windows, 778/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 123511 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 125574 windows, 781/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 127629 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 129696 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 131749 windows, 778/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 133808 windows, 774/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 135877 windows, 776/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 137944 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 139996 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 142046 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 144101 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 146153 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 148220 windows, 779/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 150275 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 152332 windows, 721/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 154383 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 156441 windows, 778/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 158504 windows, 778/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 160556 windows, 772/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 162604 windows, 776/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 164668 windows, 774/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 166734 windows, 776/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 168791 windows, 776/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 170839 windows, 784/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 172902 windows, 779/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 174972 windows, 775/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 177028 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 179080 windows, 775/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 181139 windows, 776/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 183199 windows, 727/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 185248 windows, 763/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 187315 windows, 769/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 189374 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 191443 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 193502 windows, 780/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 195557 windows, 779/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 197614 windows, 775/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 199685 windows, 778/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 201748 windows, 782/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 203806 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 205861 windows, 778/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 207916 windows, 774/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 209968 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 212026 windows, 772/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 214088 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 216145 windows, 781/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 218195 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 220244 windows, 776/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 222307 windows, 780/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 224374 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 226434 windows, 774/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 228504 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 230565 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 232632 windows, 775/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 234689 windows, 774/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 236747 windows, 778/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 238802 windows, 774/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 240868 windows, 775/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 242927 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 244988 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 247060 windows, 731/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 249132 windows, 768/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 251188 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 253249 windows, 774/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 255308 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 257367 windows, 774/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 259427 windows, 779/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 261488 windows, 780/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 263550 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 265618 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 267683 windows, 774/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 269740 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 271799 windows, 775/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 273860 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 275919 windows, 774/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 277979 windows, 776/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 280040 windows, 775/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 282102 windows, 775/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 284163 windows, 776/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 286232 windows, 776/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 288287 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 290355 windows, 774/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 292412 windows, 782/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 294483 windows, 779/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 296537 windows, 774/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 298597 windows, 781/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 300651 windows, 771/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 302708 windows, 772/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 304768 windows, 772/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 306832 windows, 776/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 308897 windows, 776/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 310956 windows, 778/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 313024 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 315078 windows, 778/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 317144 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 319209 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 321259 windows, 775/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 323309 windows, 776/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 325361 windows, 770/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 327419 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 329483 windows, 778/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 331537 windows, 771/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 333602 windows, 778/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 335667 windows, 779/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 337720 windows, 773/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 339777 windows, 774/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 341829 windows, 771/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 343886 windows, 777/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 345955 windows, 783/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 348026 windows, 779/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 350074 windows, 774/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 352122 windows, 772/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 354174 windows, 772/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 356231 windows, 776/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: 358280 windows, 770/s
+ttm_r3 finverse_monthly Balance Sheet__Quarterly: done, 359827 new windows
+ttm_r3 finverse_monthly Banking__Monthly: done, 150 new windows
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r3
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model path type is 4
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r2
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model path type is 2
+WARNING:p-48558:t-136619543941248:get_model.py:get_model:Known-mapping path for r3 failed; falling back to direct r3 selection. Reason: ValueError: Could not find a suitable TTM for the given context_length = 260, and prediction_length = 260. Check the model card for more information. set `force_return` properly (see the docstrings) if you want to get a randomly initialized TTM.
+WARNING:p-48558:t-136619543941248:get_model.py:_select_ttm_r3_revision_direct:Could not find an r3 TTM satisfying both context_length <= 260 and prediction_length >= 260. Returning a longer-context model because force_return='zeropad'. Zero-padding must be done outside.
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Attempting model load from ibm-granite/granite-timeseries-ttm-r3, revision = 512-336-dec-512-r3.
+INFO:p-48558:t-136619543941248:_client.py:_send_single_request:HTTP Request: GET https://huggingface.co/api/models/ibm-granite/granite-timeseries-ttm-r3/revision/512-336-dec-512-r3 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/742 [00:00<?, ?it/s]Loading weights:  69%|██████▊   | 510/742 [00:00<00:00, 5099.34it/s]Loading weights: 100%|██████████| 742/742 [00:00<00:00, 5579.36it/s]
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model loaded successfully from ibm-granite/granite-timeseries-ttm-r3, revision = 512-336-dec-512-r3.
+INFO:p-48558:t-136619543941248:get_model.py:get_model:[TTM] context_length = 512, prediction_length = 336
+ttm_r3 finverse_monthly Bond Total Return Index__Business-daily: done, 230 new windows
+ttm_r3 finverse_monthly Breakeven__Business-daily: done, 150 new windows
+ttm_r3 finverse_monthly Breakeven__Monthly: done, 150 new windows
+ttm_r3 finverse_monthly Capacity Utilization by Industry__Monthly: done, 825 new windows
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 2050 windows, 763/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 4100 windows, 770/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 6152 windows, 771/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 8203 windows, 769/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 10254 windows, 773/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 12315 windows, 773/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 14378 windows, 777/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 16436 windows, 771/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 18488 windows, 773/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 20553 windows, 775/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 22613 windows, 774/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 24671 windows, 777/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 26730 windows, 775/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 28781 windows, 766/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 30834 windows, 774/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 32898 windows, 772/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 34946 windows, 772/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 36997 windows, 766/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 39057 windows, 775/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 41111 windows, 770/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 43160 windows, 765/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 45217 windows, 773/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 47268 windows, 773/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 49319 windows, 774/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 51374 windows, 773/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 53435 windows, 767/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 55488 windows, 773/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 57536 windows, 771/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 59586 windows, 766/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 61644 windows, 772/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 63705 windows, 773/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 65768 windows, 773/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 67825 windows, 768/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 69875 windows, 768/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 71933 windows, 775/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 73983 windows, 774/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 76042 windows, 769/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 78095 windows, 774/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 80144 windows, 768/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 82197 windows, 772/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 84260 windows, 775/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 86320 windows, 776/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 88377 windows, 766/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 90434 windows, 769/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 92498 windows, 770/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 94547 windows, 769/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 96601 windows, 769/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 98649 windows, 777/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 100699 windows, 764/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: 102762 windows, 774/s
+ttm_r3 finverse_monthly Cash Flow__Quarterly: done, 104051 new windows
+ttm_r3 finverse_monthly Commodity ETF Broad__Business-daily: done, 146 new windows
+ttm_r3 finverse_monthly Commodity ETF Single__Business-daily: done, 365 new windows
+ttm_r3 finverse_monthly Commodity ETF Thematic__Business-daily: done, 146 new windows
+ttm_r3 finverse_monthly Commodity Spot Bdaily__Business-daily: done, 219 new windows
+ttm_r3 finverse_monthly Commodity Spot Monthly__Monthly: done, 975 new windows
+ttm_r3 finverse_monthly Corporate Yield__Business-daily: done, 144 new windows
+ttm_r3 finverse_monthly Corporate Yield__Monthly: done, 150 new windows
+ttm_r3 finverse_monthly Country Index__Business-daily: done, 1342 new windows
+ttm_r3 finverse_monthly Credit Spread__Business-daily: done, 230 new windows
+ttm_r3 finverse_monthly Credit__Monthly: done, 148 new windows
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r3
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model path type is 4
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r2
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model path type is 2
+WARNING:p-48558:t-136619543941248:get_model.py:get_model:Known-mapping path for r3 failed; falling back to direct r3 selection. Reason: ValueError: Could not find a suitable TTM for the given context_length = 365, and prediction_length = 365. Check the model card for more information. set `force_return` properly (see the docstrings) if you want to get a randomly initialized TTM.
+WARNING:p-48558:t-136619543941248:get_model.py:_select_ttm_r3_revision_direct:Could not find an r3 TTM satisfying both context_length <= 365 and prediction_length >= 365. Returning a longer-context model because force_return='zeropad'. Zero-padding must be done outside.
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Attempting model load from ibm-granite/granite-timeseries-ttm-r3, revision = 1024-720-r3.
+INFO:p-48558:t-136619543941248:_client.py:_send_single_request:HTTP Request: GET https://huggingface.co/api/models/ibm-granite/granite-timeseries-ttm-r3/revision/1024-720-r3 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/446 [00:00<?, ?it/s]Loading weights:  83%|████████▎ | 372/446 [00:00<00:00, 3700.34it/s]Loading weights: 100%|██████████| 446/446 [00:00<00:00, 3990.11it/s]
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model loaded successfully from ibm-granite/granite-timeseries-ttm-r3, revision = 1024-720-r3.
+INFO:p-48558:t-136619543941248:get_model.py:get_model:[TTM] context_length = 1024, prediction_length = 720
+ttm_r3 finverse_monthly Crypto Pair Close (Top 100)__Daily: 2080 windows, 883/s
+ttm_r3 finverse_monthly Crypto Pair Close (Top 100)__Daily: done, 3989 new windows
+ttm_r3 finverse_monthly Current Account__Quarterly: done, 48 new windows
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 2055 windows, 763/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 4103 windows, 774/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 6159 windows, 772/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 8216 windows, 772/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 10268 windows, 772/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 12320 windows, 771/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 14371 windows, 767/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 16431 windows, 772/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 18488 windows, 768/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 20541 windows, 772/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 22589 windows, 772/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 24637 windows, 769/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 26700 windows, 771/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 28755 windows, 768/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 30817 windows, 773/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 32877 windows, 774/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 34939 windows, 774/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 36995 windows, 769/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 39053 windows, 773/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 41107 windows, 769/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 43165 windows, 776/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 45220 windows, 766/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 47271 windows, 773/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 49325 windows, 770/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 51374 windows, 768/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: 53426 windows, 768/s
+ttm_r3 finverse_monthly EPS Basic__Quarterly: done, 54614 new windows
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 2051 windows, 770/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 4101 windows, 765/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 6152 windows, 770/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 8208 windows, 768/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 10265 windows, 769/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 12316 windows, 774/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 14369 windows, 774/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 16426 windows, 769/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 18474 windows, 771/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 20526 windows, 773/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 22580 windows, 769/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 24643 windows, 771/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 26695 windows, 773/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 28758 windows, 772/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 30811 windows, 766/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 32870 windows, 769/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 34920 windows, 767/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 36975 windows, 771/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 39029 windows, 772/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 41080 windows, 766/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 43139 windows, 770/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 45195 windows, 768/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 47244 windows, 765/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 49309 windows, 767/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 51373 windows, 771/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: 53428 windows, 767/s
+ttm_r3 finverse_monthly EPS Diluted__Quarterly: done, 53428 new windows
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 2093 windows, 2309/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 4196 windows, 2366/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 6264 windows, 2308/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 8314 windows, 2294/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 10362 windows, 2378/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 12454 windows, 2334/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 14532 windows, 2330/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 16642 windows, 2356/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 18721 windows, 2311/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 20810 windows, 2334/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 22859 windows, 2303/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 24921 windows, 1917/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 26976 windows, 2303/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 29083 windows, 2342/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 31137 windows, 2322/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 33220 windows, 2322/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 35269 windows, 1913/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 37334 windows, 2285/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 39405 windows, 2305/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 41501 windows, 2326/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 43602 windows, 1983/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 45658 windows, 1919/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 47709 windows, 2299/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 49757 windows, 2377/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 51833 windows, 1932/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 53916 windows, 2359/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 55969 windows, 2319/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 58041 windows, 2311/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 60143 windows, 2366/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 62255 windows, 2367/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 64372 windows, 2369/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 66490 windows, 2363/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 68579 windows, 2384/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 70656 windows, 2326/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 72744 windows, 1926/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 74796 windows, 1912/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 76887 windows, 2333/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 78986 windows, 2331/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 81078 windows, 1990/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 83141 windows, 1911/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 85200 windows, 2292/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 87307 windows, 2352/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 89357 windows, 2317/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 91435 windows, 1955/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 93515 windows, 2323/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 95596 windows, 2332/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 97664 windows, 2351/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 99744 windows, 2251/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 101831 windows, 1915/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 103891 windows, 1913/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 106002 windows, 1973/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 108052 windows, 2299/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 110162 windows, 2391/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 112275 windows, 2353/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 114324 windows, 1923/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 116406 windows, 2330/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 118524 windows, 2355/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 120644 windows, 1978/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 122724 windows, 1944/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 124784 windows, 2320/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 126838 windows, 2312/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 128921 windows, 2370/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 130980 windows, 2319/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 133094 windows, 2376/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 135193 windows, 2361/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 137256 windows, 2329/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 139323 windows, 2320/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 141397 windows, 1907/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 143514 windows, 1974/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 145566 windows, 2324/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 147614 windows, 2406/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 149708 windows, 2339/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 151821 windows, 2375/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 153904 windows, 2335/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 155992 windows, 2346/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 158067 windows, 1934/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 160125 windows, 1907/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 162181 windows, 2238/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 164248 windows, 2333/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 166305 windows, 2285/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 168383 windows, 2373/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 170447 windows, 2325/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 172551 windows, 2372/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 174627 windows, 2347/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: 176683 windows, 2320/s
+ttm_r3 finverse_monthly ETF OHLCV Close__Business-daily: done, 177024 new windows
+ttm_r3 finverse_monthly Energy Activity__Monthly: done, 397 new windows
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 2089 windows, 2015/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 4151 windows, 1940/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 6224 windows, 2352/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 8274 windows, 1964/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 10344 windows, 2335/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 12464 windows, 2411/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 14580 windows, 2380/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 16629 windows, 1933/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 18746 windows, 2373/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 20814 windows, 2387/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 22873 windows, 2340/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 24922 windows, 1956/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 27022 windows, 2363/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 29127 windows, 2403/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 31236 windows, 2374/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 33351 windows, 2402/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 35437 windows, 2388/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 37494 windows, 2358/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 39551 windows, 1967/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 41651 windows, 2383/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 43763 windows, 2419/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 45825 windows, 2367/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 47942 windows, 2310/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 49995 windows, 2358/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 52108 windows, 2415/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 54157 windows, 2352/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 56220 windows, 2370/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 58276 windows, 1914/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 60368 windows, 1969/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 62436 windows, 2376/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 64531 windows, 1928/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 66584 windows, 1931/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 68686 windows, 2004/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 70805 windows, 2022/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 72922 windows, 1982/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 75001 windows, 2374/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 77089 windows, 1923/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 79198 windows, 1950/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 81301 windows, 2373/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 83385 windows, 2368/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 85447 windows, 2379/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 87548 windows, 2386/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 89604 windows, 2355/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 91691 windows, 2405/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 93741 windows, 2344/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 95859 windows, 1986/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 97925 windows, 2344/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 99987 windows, 2371/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 102071 windows, 2385/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 104147 windows, 2390/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 106209 windows, 2395/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 108285 windows, 2376/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 110379 windows, 2399/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 112447 windows, 2383/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 114524 windows, 1937/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 116607 windows, 1992/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 118695 windows, 1998/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 120764 windows, 1951/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 122824 windows, 2360/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 124872 windows, 2436/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 126939 windows, 2368/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 129025 windows, 2393/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 131115 windows, 2364/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 133173 windows, 1958/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 135224 windows, 2342/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 137284 windows, 2389/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 139363 windows, 2380/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 141476 windows, 2391/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 143560 windows, 1951/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 145618 windows, 1949/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 147670 windows, 2355/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 149777 windows, 1959/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 151850 windows, 1944/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 153935 windows, 2347/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 156040 windows, 2383/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 158112 windows, 2391/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 160173 windows, 2345/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 162263 windows, 2395/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 164349 windows, 2412/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 166402 windows, 2352/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 168458 windows, 2341/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 170533 windows, 2376/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 172624 windows, 2397/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 174706 windows, 2382/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 176795 windows, 2381/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 178898 windows, 1934/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 180971 windows, 1940/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 183027 windows, 1996/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 185095 windows, 1981/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 187209 windows, 2376/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 189302 windows, 2410/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 191398 windows, 2383/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 193446 windows, 1981/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 195528 windows, 2371/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 197584 windows, 2380/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 199690 windows, 2376/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 201757 windows, 2385/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 203856 windows, 2428/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 205976 windows, 2387/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 208068 windows, 2395/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 210140 windows, 2389/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 212241 windows, 2382/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 214316 windows, 1981/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 216418 windows, 2393/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 218521 windows, 2409/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 220620 windows, 2386/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 222736 windows, 2409/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 224830 windows, 2423/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 226914 windows, 2379/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 229035 windows, 2405/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 231104 windows, 2398/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 233171 windows, 2366/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 235241 windows, 1980/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 237322 windows, 2363/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 239436 windows, 2420/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 241542 windows, 2387/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 243636 windows, 2397/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 245712 windows, 2399/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 247825 windows, 2384/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 249892 windows, 2364/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 251981 windows, 2403/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 254083 windows, 2391/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 256162 windows, 1964/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 258253 windows, 2390/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 260303 windows, 1907/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 262414 windows, 1959/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 264468 windows, 1989/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 266544 windows, 2002/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 268665 windows, 2368/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 270751 windows, 2399/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 272853 windows, 2397/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 274939 windows, 1953/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 276996 windows, 2348/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 279075 windows, 2376/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 281132 windows, 2368/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 283197 windows, 2373/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 285253 windows, 2363/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 287324 windows, 2360/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 289409 windows, 1974/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 291494 windows, 2380/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 293600 windows, 2417/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 295682 windows, 2378/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 297744 windows, 2367/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 299857 windows, 2437/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 301956 windows, 2382/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 304049 windows, 2400/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 306126 windows, 2399/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 308177 windows, 2343/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 310268 windows, 1997/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 312316 windows, 2411/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 314418 windows, 2401/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 316518 windows, 2397/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 318636 windows, 2420/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 320687 windows, 2348/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 322757 windows, 1957/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 324833 windows, 2359/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 326951 windows, 2421/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 329016 windows, 2361/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 331091 windows, 2354/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 333142 windows, 2340/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 335206 windows, 2376/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 337314 windows, 2369/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 339435 windows, 2397/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 341529 windows, 2413/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 343644 windows, 2388/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 345740 windows, 1992/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: 347794 windows, 2345/s
+ttm_r3 finverse_monthly Equity OHLCV Close__Business-daily: done, 348387 new windows
+ttm_r3 finverse_monthly External__Monthly: done, 444 new windows
+ttm_r3 finverse_monthly External__Quarterly: done, 75 new windows
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r3
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model path type is 4
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r2
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model path type is 2
+WARNING:p-48558:t-136619543941248:get_model.py:get_model:Requested `context_length` is shorter than the shortest TTM available, hence, zero-padding must be done outside.
+WARNING:p-48558:t-136619543941248:get_model.py:get_model:Requested `prediction_length` (2) is not exactly equal to any of the available TTM prediction lengths. Hence, TTM will forecast using the `prediction_filter_length` argument to provide the requested prediction length. Check the model card to know more about the supported context lengths and forecast/prediction lengths.
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Would load from ibm-granite/granite-timeseries-ttm-r2, revision = 1536-96-r2.
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Attempting model load from ibm-granite/granite-timeseries-ttm-r3, revision = 2048-96-r3.
+INFO:p-48558:t-136619543941248:_client.py:_send_single_request:HTTP Request: GET https://huggingface.co/api/models/ibm-granite/granite-timeseries-ttm-r3/revision/2048-96-r3 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/448 [00:00<?, ?it/s]Loading weights: 100%|██████████| 448/448 [00:00<00:00, 7088.90it/s]
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model loaded successfully from ibm-granite/granite-timeseries-ttm-r3, revision = 2048-96-r3.
+INFO:p-48558:t-136619543941248:get_model.py:get_model:[TTM] context_length = 2048, prediction_length = 96
+ttm_r3 finverse_monthly FDI Flows__Annual: done, 6 new windows
+ttm_r3 finverse_monthly FDI Flows__Quarterly: done, 24 new windows
+ttm_r3 finverse_monthly FX Pair__Business-daily: done, 1554 new windows
+ttm_r3 finverse_monthly Financial Flows__Quarterly: done, 24 new windows
+ttm_r3 finverse_monthly Fiscal__Annual: done, 12 new windows
+ttm_r3 finverse_monthly Fiscal__Monthly: done, 75 new windows
+ttm_r3 finverse_monthly Fiscal__Quarterly: done, 24 new windows
+ttm_r3 finverse_monthly Forward Inflation__Business-daily: done, 75 new windows
+ttm_r3 finverse_monthly Freight__Monthly: done, 73 new windows
+ttm_r3 finverse_monthly Future Front__Business-daily: done, 1931 new windows
+ttm_r3 finverse_monthly GDP__Quarterly: done, 50 new windows
+ttm_r3 finverse_monthly Housing Price__Monthly: done, 747 new windows
+ttm_r3 finverse_monthly Housing__Monthly: done, 219 new windows
+ttm_r3 finverse_monthly Implied Volatility__Business-daily: done, 595 new windows
+ttm_r3 finverse_monthly Income__Monthly: done, 225 new windows
+ttm_r3 finverse_monthly Industrial Production by Industry__Monthly: 2100 windows, 744/s
+ttm_r3 finverse_monthly Industrial Production by Industry__Monthly: done, 2100 new windows
+ttm_r3 finverse_monthly Inflation Expectation__Monthly: done, 530 new windows
+ttm_r3 finverse_monthly Inflation__Monthly: done, 673 new windows
+ttm_r3 finverse_monthly International Investment Position__Annual: done, 6 new windows
+ttm_r3 finverse_monthly International Investment Position__Quarterly: done, 120 new windows
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r3
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model path type is 4
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Loading model from: ibm-granite/granite-timeseries-ttm-r2
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model path type is 2
+WARNING:p-48558:t-136619543941248:get_model.py:get_model:Known-mapping path for r3 failed; falling back to direct r3 selection. Reason: ValueError: Could not find a suitable TTM for the given context_length = 52, and prediction_length = 52. Check the model card for more information. set `force_return` properly (see the docstrings) if you want to get a randomly initialized TTM.
+WARNING:p-48558:t-136619543941248:get_model.py:_select_ttm_r3_revision_direct:Could not find an r3 TTM satisfying both context_length <= 52 and prediction_length >= 52. Returning a longer-context model because force_return='zeropad'. Zero-padding must be done outside.
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Attempting model load from ibm-granite/granite-timeseries-ttm-r3, revision = 180-60-dec-180-r3.
+INFO:p-48558:t-136619543941248:_client.py:_send_single_request:HTTP Request: GET https://huggingface.co/api/models/ibm-granite/granite-timeseries-ttm-r3/revision/180-60-dec-180-r3 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/470 [00:00<?, ?it/s]Loading weights: 100%|██████████| 470/470 [00:00<00:00, 6389.90it/s]
+INFO:p-48558:t-136619543941248:get_model.py:get_model:Model loaded successfully from ibm-granite/granite-timeseries-ttm-r3, revision = 180-60-dec-180-r3.
+INFO:p-48558:t-136619543941248:get_model.py:get_model:[TTM] context_length = 180, prediction_length = 60
+ttm_r3 finverse_monthly Inventory Stock__Weekly: 2303 windows, 1320/s
+ttm_r3 finverse_monthly Inventory Stock__Weekly: done, 2303 new windows
+ttm_r3 finverse_monthly Inventory__Monthly: done, 518 new windows
+ttm_r3 finverse_monthly Labor by Industry__Monthly: done, 1200 new windows
+ttm_r3 finverse_monthly Labor__Monthly: done, 1041 new windows
+ttm_r3 finverse_monthly Money Market__Business-daily: done, 559 new windows
+ttm_r3 finverse_monthly Money__Monthly: done, 374 new windows
+ttm_r3 finverse_monthly Mortgage Rate__Weekly: done, 812 new windows
+ttm_r3 finverse_monthly Net Income__Quarterly: 2061 windows, 768/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 4121 windows, 773/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 6176 windows, 774/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 8232 windows, 771/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 10296 windows, 777/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 12346 windows, 772/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 14403 windows, 777/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 16466 windows, 778/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 18523 windows, 774/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 20573 windows, 773/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 22636 windows, 777/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 24698 windows, 770/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 26758 windows, 775/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 28807 windows, 768/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 30859 windows, 770/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 32913 windows, 775/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 34970 windows, 776/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 37020 windows, 769/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 39086 windows, 775/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 41147 windows, 771/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 43209 windows, 773/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 45266 windows, 772/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 47318 windows, 773/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 49378 windows, 777/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 51436 windows, 771/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 53490 windows, 774/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 55540 windows, 772/s
+ttm_r3 finverse_monthly Net Income__Quarterly: 57600 windows, 766/s
+ttm_r3 finverse_monthly Net Income__Quarterly: done, 58771 new windows
+ttm_r3 finverse_monthly Operating Income__Quarterly: 2056 windows, 776/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 4104 windows, 778/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 6153 windows, 770/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 8216 windows, 773/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 10265 windows, 770/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 12315 windows, 769/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 14367 windows, 772/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 16426 windows, 773/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 18484 windows, 773/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 20546 windows, 778/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 22598 windows, 772/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 24652 windows, 767/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 26704 windows, 768/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 28763 windows, 768/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 30818 windows, 771/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 32878 windows, 772/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 34929 windows, 770/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 36977 windows, 769/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 39032 windows, 772/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 41086 windows, 771/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 43138 windows, 766/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 45192 windows, 771/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: 47250 windows, 772/s
+ttm_r3 finverse_monthly Operating Income__Quarterly: done, 48954 new windows
+ttm_r3 finverse_monthly Portfolio Flows__Quarterly: done, 168 new windows
+ttm_r3 finverse_monthly Productivity__Quarterly: done, 72 new windows
+ttm_r3 finverse_monthly Regional Fed__Monthly: done, 152 new windows
+ttm_r3 finverse_monthly Regional Index__Business-daily: done, 152 new windows
+ttm_r3 finverse_monthly Revenue__Quarterly: 2060 windows, 771/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 4125 windows, 774/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 6181 windows, 775/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 8238 windows, 768/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 10294 windows, 774/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 12352 windows, 774/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 14409 windows, 769/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 16459 windows, 769/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 18519 windows, 774/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 20583 windows, 769/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 22647 windows, 769/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 24696 windows, 768/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 26744 windows, 771/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 28807 windows, 776/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 30867 windows, 770/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 32923 windows, 769/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 34972 windows, 771/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 37026 windows, 767/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 39084 windows, 768/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 41140 windows, 767/s
+ttm_r3 finverse_monthly Revenue__Quarterly: 43189 windows, 772/s
+ttm_r3 finverse_monthly Revenue__Quarterly: done, 43653 new windows
+ttm_r3 finverse_monthly Saving__Monthly: done, 75 new windows
+ttm_r3 finverse_monthly Sentiment__Monthly: done, 200 new windows
+ttm_r3 finverse_monthly Spending__Monthly: done, 450 new windows
+ttm_r3 finverse_monthly Stress__Monthly: done, 75 new windows
+ttm_r3 finverse_monthly TIC Flows__Quarterly: done, 95 new windows
+ttm_r3 finverse_monthly TIPS Yield__Business-daily: done, 296 new windows
+ttm_r3 finverse_monthly Term Spread__Business-daily: done, 150 new windows
+ttm_r3 finverse_monthly Treasury Yield__Business-daily: done, 814 new windows
+ttm_r3 finverse_monthly US Equity Index__Business-daily: done, 666 new windows
+ttm_r3 finverse_monthly: finished, 1279010 new windows

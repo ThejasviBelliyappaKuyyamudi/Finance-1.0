@@ -1,0 +1,102 @@
+reverso_small real Activity__Monthly: done, 813 new windows
+reverso_small real Balance Sheet__Quarterly: 2057 windows, 243/s
+reverso_small real Balance Sheet__Quarterly: 4115 windows, 238/s
+reverso_small real Balance Sheet__Quarterly: 6170 windows, 239/s
+reverso_small real Balance Sheet__Quarterly: 8218 windows, 261/s
+reverso_small real Balance Sheet__Quarterly: 10282 windows, 236/s
+reverso_small real Balance Sheet__Quarterly: 12344 windows, 240/s
+reverso_small real Balance Sheet__Quarterly: 14412 windows, 241/s
+reverso_small real Balance Sheet__Quarterly: 16464 windows, 239/s
+reverso_small real Balance Sheet__Quarterly: 18538 windows, 241/s
+reverso_small real Balance Sheet__Quarterly: 20601 windows, 241/s
+reverso_small real Balance Sheet__Quarterly: 22666 windows, 241/s
+reverso_small real Balance Sheet__Quarterly: 24722 windows, 239/s
+reverso_small real Balance Sheet__Quarterly: 26793 windows, 242/s
+reverso_small real Balance Sheet__Quarterly: 28864 windows, 238/s
+reverso_small real Balance Sheet__Quarterly: 30913 windows, 241/s
+reverso_small real Balance Sheet__Quarterly: 32969 windows, 236/s
+reverso_small real Balance Sheet__Quarterly: 35043 windows, 237/s
+reverso_small real Balance Sheet__Quarterly: 37111 windows, 243/s
+reverso_small real Balance Sheet__Quarterly: 39181 windows, 242/s
+reverso_small real Balance Sheet__Quarterly: 41232 windows, 238/s
+reverso_small real Balance Sheet__Quarterly: 43281 windows, 230/s
+reverso_small real Balance Sheet__Quarterly: done, 44742 new windows
+reverso_small real Banking__Monthly: done, 163 new windows
+reverso_small real Bond Total Return Index__Business-daily: done, 0 new windows
+reverso_small real Breakeven__Business-daily: done, 248 new windows
+reverso_small real Breakeven__Monthly: done, 164 new windows
+reverso_small real Capacity Utilization by Industry__Monthly: done, 902 new windows
+reverso_small real Cash Flow__Quarterly: 2058 windows, 243/s
+reverso_small real Cash Flow__Quarterly: 4131 windows, 240/s
+reverso_small real Cash Flow__Quarterly: 6183 windows, 245/s
+reverso_small real Cash Flow__Quarterly: 8231 windows, 256/s
+reverso_small real Cash Flow__Quarterly: 10288 windows, 242/s
+reverso_small real Cash Flow__Quarterly: 12339 windows, 235/s
+reverso_small real Cash Flow__Quarterly: 14392 windows, 231/s
+reverso_small real Cash Flow__Quarterly: 16456 windows, 229/s
+reverso_small real Cash Flow__Quarterly: 18516 windows, 227/s
+reverso_small real Cash Flow__Quarterly: done, 18651 new windows
+reverso_small real Commodity ETF Broad__Business-daily: done, 248 new windows
+reverso_small real Commodity ETF Single__Business-daily: done, 620 new windows
+reverso_small real Commodity ETF Thematic__Business-daily: done, 248 new windows
+reverso_small real Commodity Spot Bdaily__Business-daily: done, 373 new windows
+reverso_small real Commodity Spot Monthly__Monthly: done, 1053 new windows
+reverso_small real Corporate Yield__Business-daily: done, 248 new windows
+reverso_small real Corporate Yield__Monthly: done, 164 new windows
+reverso_small real Country Index__Business-daily: 2079 windows, 38/s
+reverso_small real Country Index__Business-daily: done, 2441 new windows
+reverso_small real Credit Spread__Business-daily: done, 0 new windows
+reverso_small real Credit__Monthly: done, 162 new windows
+reverso_small real Crypto Pair Close (Top 100)__Daily: 2103 windows, 29/s
+reverso_small real Crypto Pair Close (Top 100)__Daily: 4287 windows, 29/s
+reverso_small real Crypto Pair Close (Top 100)__Daily: 6471 windows, 30/s
+reverso_small real Crypto Pair Close (Top 100)__Daily: 8655 windows, 30/s
+reverso_small real Crypto Pair Close (Top 100)__Daily: 10839 windows, 29/s
+reverso_small real Crypto Pair Close (Top 100)__Daily: 12904 windows, 29/s
+reverso_small real Crypto Pair Close (Top 100)__Daily: 14966 windows, 29/s
+reverso_small real Crypto Pair Close (Top 100)__Daily: done, 16968 new windows
+reverso_small real Current Account__Quarterly: done, 104 new windows
+reverso_small real EPS Basic__Quarterly: 2067 windows, 238/s
+reverso_small real EPS Basic__Quarterly: 4117 windows, 234/s
+reverso_small real EPS Basic__Quarterly: 6166 windows, 235/s
+reverso_small real EPS Basic__Quarterly: 8231 windows, 239/s
+reverso_small real EPS Basic__Quarterly: 10288 windows, 235/s
+reverso_small real EPS Basic__Quarterly: done, 10471 new windows
+reverso_small real EPS Diluted__Quarterly: 2073 windows, 237/s
+reverso_small real EPS Diluted__Quarterly: 4141 windows, 237/s
+reverso_small real EPS Diluted__Quarterly: 6192 windows, 234/s
+reverso_small real EPS Diluted__Quarterly: 8240 windows, 250/s
+reverso_small real EPS Diluted__Quarterly: 10314 windows, 237/s
+reverso_small real EPS Diluted__Quarterly: done, 10389 new windows
+reverso_small real ETF OHLCV Close__Business-daily: 2108 windows, 40/s
+reverso_small real ETF OHLCV Close__Business-daily: 4216 windows, 40/s
+reverso_small real ETF OHLCV Close__Business-daily: 6324 windows, 40/s
+reverso_small real ETF OHLCV Close__Business-daily: 8432 windows, 40/s
+reverso_small real ETF OHLCV Close__Business-daily: 10540 windows, 41/s
+reverso_small real ETF OHLCV Close__Business-daily: 12648 windows, 41/s
+reverso_small real ETF OHLCV Close__Business-daily: 14756 windows, 41/s
+reverso_small real ETF OHLCV Close__Business-daily: 16864 windows, 41/s
+reverso_small real ETF OHLCV Close__Business-daily: 18972 windows, 41/s
+reverso_small real ETF OHLCV Close__Business-daily: 21080 windows, 41/s
+reverso_small real ETF OHLCV Close__Business-daily: 23188 windows, 42/s
+reverso_small real ETF OHLCV Close__Business-daily: 25296 windows, 42/s
+reverso_small real ETF OHLCV Close__Business-daily: done, 26908 new windows
+reverso_small real Energy Activity__Monthly: done, 426 new windows
+reverso_small real Equity OHLCV Close__Business-daily: 2108 windows, 42/s
+reverso_small real Equity OHLCV Close__Business-daily: 4216 windows, 41/s
+reverso_small real Equity OHLCV Close__Business-daily: 6324 windows, 42/s
+reverso_small real Equity OHLCV Close__Business-daily: 8432 windows, 42/s
+reverso_small real Equity OHLCV Close__Business-daily: 10540 windows, 42/s
+reverso_small real Equity OHLCV Close__Business-daily: 12648 windows, 42/s
+reverso_small real Equity OHLCV Close__Business-daily: 14756 windows, 42/s
+reverso_small real Equity OHLCV Close__Business-daily: 16864 windows, 42/s
+reverso_small real Equity OHLCV Close__Business-daily: 18972 windows, 42/s
+reverso_small real Equity OHLCV Close__Business-daily: 21080 windows, 42/s
+reverso_small real Equity OHLCV Close__Business-daily: 23188 windows, 42/s
+reverso_small real Equity OHLCV Close__Business-daily: 25296 windows, 42/s
+reverso_small real Equity OHLCV Close__Business-daily: 27404 windows, 42/s
+reverso_small real Equity OHLCV Close__Business-daily: 29512 windows, 42/s
+reverso_small real Equity OHLCV Close__Business-daily: 31620 windows, 42/s
+reverso_small real Equity OHLCV Close__Business-daily: 33728 windows, 40/s
+reverso_small real Equity OHLCV Close__Business-daily: 35836 windows, 38/s
+reverso_small real Equity OHLCV Close__Business-daily: 37944 windows, 30/s

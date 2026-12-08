@@ -1,0 +1,135 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+{'verbose': True, 'with_cuda': True, 'extra_ldflags': ['-L/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/nvidia/cu13/lib', '-lcublas'], 'extra_cflags': ['-DSLSTM_HIDDEN_SIZE=512', '-DSLSTM_BATCH_SIZE=8', '-DSLSTM_NUM_HEADS=4', '-DSLSTM_NUM_STATES=4', '-DSLSTM_DTYPE_B=float', '-DSLSTM_DTYPE_R=__nv_bfloat16', '-DSLSTM_DTYPE_W=__nv_bfloat16', '-DSLSTM_DTYPE_G=__nv_bfloat16', '-DSLSTM_DTYPE_S=__nv_bfloat16', '-DSLSTM_DTYPE_A=float', '-DSLSTM_NUM_GATES=4', '-DSLSTM_SIMPLE_AGG=true', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL_VALID=false', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL=0.0', '-DSLSTM_FORWARD_CLIPVAL_VALID=false', '-DSLSTM_FORWARD_CLIPVAL=0.0', '-U__CUDA_NO_HALF_OPERATORS__', '-U__CUDA_NO_HALF_CONVERSIONS__', '-U__CUDA_NO_BFLOAT16_OPERATORS__', '-U__CUDA_NO_BFLOAT16_CONVERSIONS__', '-U__CUDA_NO_BFLOAT162_OPERATORS__', '-U__CUDA_NO_BFLOAT162_CONVERSIONS__'], 'extra_cuda_cflags': ['--static-global-template-stub=false', '-Xptxas="-v"', '-gencode', 'arch=compute_80,code=compute_80', '-res-usage', '--use_fast_math', '-O3', '-Xptxas -O3', '--extra-device-vectorization', '-DSLSTM_HIDDEN_SIZE=512', '-DSLSTM_BATCH_SIZE=8', '-DSLSTM_NUM_HEADS=4', '-DSLSTM_NUM_STATES=4', '-DSLSTM_DTYPE_B=float', '-DSLSTM_DTYPE_R=__nv_bfloat16', '-DSLSTM_DTYPE_W=__nv_bfloat16', '-DSLSTM_DTYPE_G=__nv_bfloat16', '-DSLSTM_DTYPE_S=__nv_bfloat16', '-DSLSTM_DTYPE_A=float', '-DSLSTM_NUM_GATES=4', '-DSLSTM_SIMPLE_AGG=true', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL_VALID=false', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL=0.0', '-DSLSTM_FORWARD_CLIPVAL_VALID=false', '-DSLSTM_FORWARD_CLIPVAL=0.0', '-U__CUDA_NO_HALF_OPERATORS__', '-U__CUDA_NO_HALF_CONVERSIONS__', '-U__CUDA_NO_BFLOAT16_OPERATORS__', '-U__CUDA_NO_BFLOAT16_CONVERSIONS__', '-U__CUDA_NO_BFLOAT162_OPERATORS__', '-U__CUDA_NO_BFLOAT162_CONVERSIONS__']}
+ninja: no work to do.
+/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/xlstm/blocks/slstm/cell.py:562: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @conditional_decorator(
+/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/xlstm/blocks/slstm/cell.py:587: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @conditional_decorator(
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+tirex11 real Activity__Monthly: done, 813 new windows
+tirex11 real Balance Sheet__Quarterly: 2057 windows, 778/s
+tirex11 real Balance Sheet__Quarterly: 4115 windows, 755/s
+tirex11 real Balance Sheet__Quarterly: 6170 windows, 748/s
+tirex11 real Balance Sheet__Quarterly: 8218 windows, 782/s
+tirex11 real Balance Sheet__Quarterly: 10282 windows, 755/s
+tirex11 real Balance Sheet__Quarterly: 12344 windows, 750/s
+tirex11 real Balance Sheet__Quarterly: 14412 windows, 778/s
+tirex11 real Balance Sheet__Quarterly: 16464 windows, 775/s
+tirex11 real Balance Sheet__Quarterly: 18538 windows, 749/s
+tirex11 real Balance Sheet__Quarterly: 20601 windows, 750/s
+tirex11 real Balance Sheet__Quarterly: 22666 windows, 779/s
+tirex11 real Balance Sheet__Quarterly: 24722 windows, 775/s
+tirex11 real Balance Sheet__Quarterly: 26793 windows, 779/s
+tirex11 real Balance Sheet__Quarterly: 28864 windows, 751/s
+tirex11 real Balance Sheet__Quarterly: 30913 windows, 734/s
+tirex11 real Balance Sheet__Quarterly: 32969 windows, 737/s
+tirex11 real Balance Sheet__Quarterly: 35043 windows, 740/s
+tirex11 real Balance Sheet__Quarterly: 37111 windows, 770/s
+tirex11 real Balance Sheet__Quarterly: 39181 windows, 751/s
+tirex11 real Balance Sheet__Quarterly: 41232 windows, 734/s
+tirex11 real Balance Sheet__Quarterly: 43281 windows, 733/s
+tirex11 real Balance Sheet__Quarterly: done, 44742 new windows
+tirex11 real Banking__Monthly: done, 163 new windows
+tirex11 real Bond Total Return Index__Business-daily: done, 0 new windows
+tirex11 real Breakeven__Business-daily: done, 248 new windows
+tirex11 real Breakeven__Monthly: done, 164 new windows
+tirex11 real Capacity Utilization by Industry__Monthly: done, 902 new windows
+tirex11 real Cash Flow__Quarterly: 2058 windows, 751/s
+tirex11 real Cash Flow__Quarterly: 4131 windows, 739/s
+tirex11 real Cash Flow__Quarterly: 6183 windows, 770/s
+tirex11 real Cash Flow__Quarterly: 8231 windows, 757/s
+tirex11 real Cash Flow__Quarterly: 10288 windows, 736/s
+tirex11 real Cash Flow__Quarterly: 12339 windows, 736/s
+tirex11 real Cash Flow__Quarterly: 14392 windows, 736/s
+tirex11 real Cash Flow__Quarterly: 16456 windows, 739/s
+tirex11 real Cash Flow__Quarterly: 18516 windows, 738/s
+tirex11 real Cash Flow__Quarterly: done, 18651 new windows
+tirex11 real Commodity ETF Broad__Business-daily: done, 248 new windows
+tirex11 real Commodity ETF Single__Business-daily: done, 620 new windows
+tirex11 real Commodity ETF Thematic__Business-daily: done, 248 new windows
+tirex11 real Commodity Spot Bdaily__Business-daily: done, 373 new windows
+tirex11 real Commodity Spot Monthly__Monthly: done, 1053 new windows
+tirex11 real Corporate Yield__Business-daily: done, 248 new windows
+tirex11 real Corporate Yield__Monthly: done, 164 new windows
+tirex11 real Country Index__Business-daily: 2079 windows, 83/s
+tirex11 real Country Index__Business-daily: done, 2441 new windows
+tirex11 real Credit Spread__Business-daily: done, 0 new windows
+tirex11 real Credit__Monthly: done, 162 new windows
+tirex11 real Crypto Pair Close (Top 100)__Daily: 2103 windows, 62/s
+tirex11 real Crypto Pair Close (Top 100)__Daily: 4287 windows, 62/s
+tirex11 real Crypto Pair Close (Top 100)__Daily: 6471 windows, 63/s
+tirex11 real Crypto Pair Close (Top 100)__Daily: 8655 windows, 63/s
+tirex11 real Crypto Pair Close (Top 100)__Daily: 10839 windows, 62/s
+tirex11 real Crypto Pair Close (Top 100)__Daily: 12904 windows, 62/s
+tirex11 real Crypto Pair Close (Top 100)__Daily: 14966 windows, 62/s
+tirex11 real Crypto Pair Close (Top 100)__Daily: done, 16968 new windows
+tirex11 real Current Account__Quarterly: done, 104 new windows
+tirex11 real EPS Basic__Quarterly: 2067 windows, 738/s
+tirex11 real EPS Basic__Quarterly: 4117 windows, 757/s
+tirex11 real EPS Basic__Quarterly: 6166 windows, 732/s
+tirex11 real EPS Basic__Quarterly: 8231 windows, 758/s
+tirex11 real EPS Basic__Quarterly: 10288 windows, 736/s
+tirex11 real EPS Basic__Quarterly: done, 10471 new windows
+tirex11 real EPS Diluted__Quarterly: 2073 windows, 739/s
+tirex11 real EPS Diluted__Quarterly: 4141 windows, 740/s
+tirex11 real EPS Diluted__Quarterly: 6192 windows, 737/s
+tirex11 real EPS Diluted__Quarterly: 8240 windows, 744/s
+tirex11 real EPS Diluted__Quarterly: 10314 windows, 741/s
+tirex11 real EPS Diluted__Quarterly: done, 10389 new windows
+tirex11 real ETF OHLCV Close__Business-daily: 2108 windows, 83/s
+tirex11 real ETF OHLCV Close__Business-daily: 4216 windows, 83/s
+tirex11 real ETF OHLCV Close__Business-daily: 6324 windows, 83/s
+tirex11 real ETF OHLCV Close__Business-daily: 8432 windows, 83/s
+tirex11 real ETF OHLCV Close__Business-daily: 10540 windows, 83/s
+tirex11 real ETF OHLCV Close__Business-daily: 12648 windows, 83/s
+tirex11 real ETF OHLCV Close__Business-daily: 14756 windows, 83/s
+tirex11 real ETF OHLCV Close__Business-daily: 16864 windows, 84/s
+tirex11 real ETF OHLCV Close__Business-daily: 18972 windows, 83/s
+tirex11 real ETF OHLCV Close__Business-daily: 21080 windows, 84/s
+tirex11 real ETF OHLCV Close__Business-daily: 23188 windows, 83/s
+tirex11 real ETF OHLCV Close__Business-daily: 25296 windows, 84/s
+tirex11 real ETF OHLCV Close__Business-daily: done, 26908 new windows
+tirex11 real Energy Activity__Monthly: done, 426 new windows
+tirex11 real Equity OHLCV Close__Business-daily: 2108 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 4216 windows, 84/s
+tirex11 real Equity OHLCV Close__Business-daily: 6324 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 8432 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 10540 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 12648 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 14756 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 16864 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 18972 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 21080 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 23188 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 25296 windows, 84/s
+tirex11 real Equity OHLCV Close__Business-daily: 27404 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 29512 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 31620 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 33728 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 35836 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 37944 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 40052 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 42160 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 44268 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 46376 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 48484 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 50592 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 52700 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 54808 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 56916 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 59024 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 61132 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 63240 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 65348 windows, 83/s
+tirex11 real Equity OHLCV Close__Business-daily: 67456 windows, 83/s

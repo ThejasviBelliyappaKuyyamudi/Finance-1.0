@@ -1,0 +1,6 @@
+01:11:52 stop cpu=88 gpu=81
+Running as unit: top5-finverse.service; invocation ID: 584f3aef855d406ba3cc1d6e958b062f
+01:14:59 restart cpu=65 gpu=57
+01:53:58 top5-finverse finished
+03:19:25 top5-finverse finished
+04:39:29 top5-finverse finished

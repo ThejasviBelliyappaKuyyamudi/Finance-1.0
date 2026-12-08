@@ -1,0 +1,20 @@
+equity series without complete EXAONE forecasts: 0
+07:56:18 convert exaone
+finverse_lgfull_equity/exaone: 1 files, 7743280 forecasts
+07:57:35 evaluate exaone
+08:01:25 done exaone (exit 0)
+08:01:25 convert superlinear
+finverse_lgfull_equity/superlinear: 1 files, 7743280 forecasts
+08:03:05 evaluate superlinear
+08:07:24 done superlinear (exit 0)
+per-panel scoring check: 47 equity cells, largest difference 0.00e+00
+control, Super-Linear on 834 hit-rate/IC/return cells: 84.8% within 1.5e-4, median gap 0.00000, max 0.0395
+cells kept: tier1 1642/1737, tier2 60/69, tier3 25/128
+  by kind: exact 834, MASE scaled 893
+EXAONE among 44 models on the kept cells:
+  published  tier1 #1 (K 6.42)  tier2 #1 (K 7.84)  tier3 #1 (K 6.38)  sum 3  overall 1/44
+  ours       tier1 #15 (K 14.03)  tier2 #12 (K 15.56)  tier3 #18 (K 16.51)  sum 45  overall 13/44
+  top 8 with our EXAONE: chronos-2-synth (14), tirex-1.1 (14), reverso-small (16), visionts (22), chronos-bolt-small (29), timesfm-2.5-200m-pytorch (29), toto-2.0-2.5b (31), chronos-2 (41)
+Super-Linear control (exact cells ours, MASE cells published by construction):
+  published  tier1 #24 (K 18.26)  tier2 #10 (K 13.65)  tier3 #25 (K 17.78)  sum 59  overall 19/44
+  ours       tier1 #24 (K 17.93)  tier2 #10 (K 13.63)  tier3 #28 (K 19.37)  sum 62  overall 22/44

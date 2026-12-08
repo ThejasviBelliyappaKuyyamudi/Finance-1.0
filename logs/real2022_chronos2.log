@@ -1,0 +1,67 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2353.43it/s]
+/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+chronos2 real2022 Equity OHLCV Close__Business-daily: 2259 windows, 370/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 4518 windows, 421/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 6777 windows, 435/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 8958 windows, 425/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 11217 windows, 433/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 13476 windows, 433/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 15735 windows, 429/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 17994 windows, 431/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 20253 windows, 430/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 22512 windows, 427/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 24771 windows, 429/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 27030 windows, 416/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 29289 windows, 426/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 31417 windows, 424/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 33676 windows, 425/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 35935 windows, 426/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 38194 windows, 429/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 40453 windows, 428/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 42712 windows, 427/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 44971 windows, 426/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 47230 windows, 426/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 49489 windows, 425/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 51748 windows, 409/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 54007 windows, 422/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 56302 windows, 225/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 58561 windows, 423/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 60669 windows, 423/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 62928 windows, 418/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 65187 windows, 425/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 67449 windows, 421/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 69708 windows, 424/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 71967 windows, 420/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 74226 windows, 406/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 76485 windows, 421/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 78744 windows, 418/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 81003 windows, 420/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 83262 windows, 423/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 85521 windows, 423/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 87780 windows, 424/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 90046 windows, 423/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 92305 windows, 424/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 94564 windows, 424/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 96823 windows, 423/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 99082 windows, 411/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 101341 windows, 421/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 103547 windows, 424/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 105806 windows, 423/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 108065 windows, 425/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 110324 windows, 424/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 112583 windows, 423/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 114842 windows, 422/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 117101 windows, 424/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 119360 windows, 420/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 121619 windows, 410/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 123878 windows, 424/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 126137 windows, 425/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 128396 windows, 425/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 130655 windows, 423/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 132914 windows, 425/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 135173 windows, 425/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: 137432 windows, 426/s
+chronos2 real2022 Equity OHLCV Close__Business-daily: done, 139189 new windows
+chronos2 real2022: finished, 139189 new windows

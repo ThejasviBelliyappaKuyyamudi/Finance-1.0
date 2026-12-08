@@ -1,0 +1,1 @@
+06:03:09 cpu=80 gpu=44 stopped=0

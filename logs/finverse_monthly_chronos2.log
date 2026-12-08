@@ -1,0 +1,511 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2388.26it/s]
+/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+chronos2 finverse_monthly Activity__Monthly: done, 743 new windows
+chronos2 finverse_monthly Balance Sheet__Quarterly: 2061 windows, 2948/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 4131 windows, 3464/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 6181 windows, 3341/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 8240 windows, 2566/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 10304 windows, 3432/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 12365 windows, 3332/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 14436 windows, 3405/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 16487 windows, 3394/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 18541 windows, 3356/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 20599 windows, 3378/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 22666 windows, 3334/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 24719 windows, 3372/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 26778 windows, 3455/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 28849 windows, 3633/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 30908 windows, 3255/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 32964 windows, 3365/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 35018 windows, 3395/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 37085 windows, 2541/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 39140 windows, 3431/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 41204 windows, 3367/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 43263 windows, 3395/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 45312 windows, 3292/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 47374 windows, 3575/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 49423 windows, 3374/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 51477 windows, 3359/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 53546 windows, 3515/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 55612 windows, 3301/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 57661 windows, 3371/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 59709 windows, 3530/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 61763 windows, 3343/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 63834 windows, 2530/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 65900 windows, 3370/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 67953 windows, 3526/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 70004 windows, 3455/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 72057 windows, 3323/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 74122 windows, 3374/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 76189 windows, 3336/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 78244 windows, 3435/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 80302 windows, 3363/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 82355 windows, 3352/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 84409 windows, 3362/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 86477 windows, 3460/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 88543 windows, 3352/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 90595 windows, 2624/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 92644 windows, 3402/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 94705 windows, 3492/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 96773 windows, 3276/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 98837 windows, 3406/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 100890 windows, 3328/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 102948 windows, 3406/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 105011 windows, 3437/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 107063 windows, 3413/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 109111 windows, 3485/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 111178 windows, 3362/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 113227 windows, 3430/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 115286 windows, 3350/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 117354 windows, 3411/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 119402 windows, 2600/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 121450 windows, 3444/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 123511 windows, 3343/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 125574 windows, 3396/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 127629 windows, 3368/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 129696 windows, 3480/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 131749 windows, 3581/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 133808 windows, 3447/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 135877 windows, 3331/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 137944 windows, 3468/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 139996 windows, 3358/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 142046 windows, 3372/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 144101 windows, 3399/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 146153 windows, 2568/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 148220 windows, 3358/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 150275 windows, 3387/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 152332 windows, 3425/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 154383 windows, 3512/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 156441 windows, 3333/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 158504 windows, 3438/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 160556 windows, 3327/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 162604 windows, 3541/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 164668 windows, 3372/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 166734 windows, 3346/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 168791 windows, 3368/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 170839 windows, 3642/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 172902 windows, 2577/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 174972 windows, 3560/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 177028 windows, 3347/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 179080 windows, 3405/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 181139 windows, 3426/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 183199 windows, 3390/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 185248 windows, 3360/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 187315 windows, 3337/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 189374 windows, 3414/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 191443 windows, 3323/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 193502 windows, 3383/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 195557 windows, 3415/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 197614 windows, 3327/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 199685 windows, 3420/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 201748 windows, 2484/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 203806 windows, 3426/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 205861 windows, 3296/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 207916 windows, 3368/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 209968 windows, 3414/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 212026 windows, 3411/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 214088 windows, 3318/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 216145 windows, 3315/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 218195 windows, 3384/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 220244 windows, 3356/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 222307 windows, 3353/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 224374 windows, 3388/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 226434 windows, 3272/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 228504 windows, 2510/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 230565 windows, 3363/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 232632 windows, 3354/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 234689 windows, 3371/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 236747 windows, 3415/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 238802 windows, 3368/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 240868 windows, 3337/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 242927 windows, 3357/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 244988 windows, 3325/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 247060 windows, 3457/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 249132 windows, 3347/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 251188 windows, 3370/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 253249 windows, 3398/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 255308 windows, 2624/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 257367 windows, 3342/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 259427 windows, 3408/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 261488 windows, 3375/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 263550 windows, 3334/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 265618 windows, 3372/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 267683 windows, 3387/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 269740 windows, 3433/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 271799 windows, 3401/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 273860 windows, 3496/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 275919 windows, 3266/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 277979 windows, 3381/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 280040 windows, 3330/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 282102 windows, 3398/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 284163 windows, 2487/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 286232 windows, 3379/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 288287 windows, 3291/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 290355 windows, 3365/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 292412 windows, 3340/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 294483 windows, 3455/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 296537 windows, 3323/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 298597 windows, 3376/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 300651 windows, 3380/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 302708 windows, 3481/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 304768 windows, 3310/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 306832 windows, 3469/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 308897 windows, 3386/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 310956 windows, 2508/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 313024 windows, 3375/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 315078 windows, 3321/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 317144 windows, 3410/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 319209 windows, 3361/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 321259 windows, 3299/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 323309 windows, 3323/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 325361 windows, 3402/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 327419 windows, 3371/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 329483 windows, 3390/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 331537 windows, 3418/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 333602 windows, 3562/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 335667 windows, 3344/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 337720 windows, 2584/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 339777 windows, 3321/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 341829 windows, 3323/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 343886 windows, 3371/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 345955 windows, 3394/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 348026 windows, 3341/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 350074 windows, 3540/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 352122 windows, 3543/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 354174 windows, 3349/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 356231 windows, 3448/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: 358280 windows, 3307/s
+chronos2 finverse_monthly Balance Sheet__Quarterly: done, 359827 new windows
+chronos2 finverse_monthly Banking__Monthly: done, 150 new windows
+chronos2 finverse_monthly Bond Total Return Index__Business-daily: done, 230 new windows
+chronos2 finverse_monthly Breakeven__Business-daily: done, 150 new windows
+chronos2 finverse_monthly Breakeven__Monthly: done, 150 new windows
+chronos2 finverse_monthly Capacity Utilization by Industry__Monthly: done, 825 new windows
+chronos2 finverse_monthly Cash Flow__Quarterly: 2050 windows, 3327/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 4100 windows, 3371/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 6152 windows, 3254/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 8203 windows, 3229/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 10254 windows, 3233/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 12315 windows, 3343/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 14378 windows, 3271/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 16436 windows, 3267/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 18488 windows, 3287/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 20553 windows, 3314/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 22613 windows, 2749/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 24671 windows, 3276/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 26730 windows, 3498/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 28781 windows, 3245/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 30834 windows, 3230/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 32898 windows, 3256/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 34946 windows, 3443/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 36997 windows, 3450/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 39057 windows, 3316/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 41111 windows, 3265/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 43160 windows, 3322/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 45217 windows, 3247/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 47268 windows, 2666/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 49319 windows, 3294/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 51374 windows, 3404/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 53435 windows, 3326/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 55488 windows, 3235/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 57536 windows, 3337/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 59586 windows, 3269/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 61644 windows, 3638/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 63705 windows, 3617/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 65768 windows, 3577/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 67825 windows, 3819/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 69875 windows, 3302/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 71933 windows, 2598/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 73983 windows, 3308/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 76042 windows, 3516/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 78095 windows, 3275/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 80144 windows, 3249/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 82197 windows, 3240/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 84260 windows, 3295/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 86320 windows, 3294/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 88377 windows, 3235/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 90434 windows, 3228/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 92498 windows, 3288/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 94547 windows, 3294/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 96601 windows, 2620/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 98649 windows, 3393/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 100699 windows, 3248/s
+chronos2 finverse_monthly Cash Flow__Quarterly: 102762 windows, 3231/s
+chronos2 finverse_monthly Cash Flow__Quarterly: done, 104051 new windows
+chronos2 finverse_monthly Commodity ETF Broad__Business-daily: done, 146 new windows
+chronos2 finverse_monthly Commodity ETF Single__Business-daily: done, 365 new windows
+chronos2 finverse_monthly Commodity ETF Thematic__Business-daily: done, 146 new windows
+chronos2 finverse_monthly Commodity Spot Bdaily__Business-daily: done, 219 new windows
+chronos2 finverse_monthly Commodity Spot Monthly__Monthly: done, 975 new windows
+chronos2 finverse_monthly Corporate Yield__Business-daily: done, 144 new windows
+chronos2 finverse_monthly Corporate Yield__Monthly: done, 150 new windows
+chronos2 finverse_monthly Country Index__Business-daily: done, 1342 new windows
+chronos2 finverse_monthly Credit Spread__Business-daily: done, 230 new windows
+chronos2 finverse_monthly Credit__Monthly: done, 148 new windows
+chronos2 finverse_monthly Crypto Pair Close (Top 100)__Daily: 2080 windows, 296/s
+chronos2 finverse_monthly Crypto Pair Close (Top 100)__Daily: done, 3989 new windows
+chronos2 finverse_monthly Current Account__Quarterly: done, 48 new windows
+chronos2 finverse_monthly EPS Basic__Quarterly: 2055 windows, 3573/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 4103 windows, 3738/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 6159 windows, 3424/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 8216 windows, 2656/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 10268 windows, 3254/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 12320 windows, 3388/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 14371 windows, 3543/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 16431 windows, 3654/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 18488 windows, 3201/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 20541 windows, 3214/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 22589 windows, 3403/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 24637 windows, 3440/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 26700 windows, 3272/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 28755 windows, 3286/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 30817 windows, 3229/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 32877 windows, 2623/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 34939 windows, 3221/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 36995 windows, 3322/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 39053 windows, 3304/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 41107 windows, 3232/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 43165 windows, 3235/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 45220 windows, 3254/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 47271 windows, 3320/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 49325 windows, 3207/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 51374 windows, 3241/s
+chronos2 finverse_monthly EPS Basic__Quarterly: 53426 windows, 3292/s
+chronos2 finverse_monthly EPS Basic__Quarterly: done, 54614 new windows
+chronos2 finverse_monthly EPS Diluted__Quarterly: 2051 windows, 3307/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 4101 windows, 3304/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 6152 windows, 3372/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 8208 windows, 3210/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 10265 windows, 3241/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 12316 windows, 3324/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 14369 windows, 3293/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 16426 windows, 3428/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 18474 windows, 3388/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 20526 windows, 3226/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 22580 windows, 3278/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 24643 windows, 2770/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 26695 windows, 3546/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 28758 windows, 3740/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 30811 windows, 3272/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 32870 windows, 3334/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 34920 windows, 3268/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 36975 windows, 3230/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 39029 windows, 3256/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 41080 windows, 3300/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 43139 windows, 3276/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 45195 windows, 3269/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 47244 windows, 3216/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 49309 windows, 2601/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 51373 windows, 3430/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: 53428 windows, 3353/s
+chronos2 finverse_monthly EPS Diluted__Quarterly: done, 53428 new windows
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 2093 windows, 382/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 4196 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 6264 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 8314 windows, 395/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 10362 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 12454 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 14532 windows, 384/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 16642 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 18721 windows, 398/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 20810 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 22859 windows, 395/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 24921 windows, 395/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 26976 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 29083 windows, 401/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 31137 windows, 394/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 33220 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 35269 windows, 394/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 37334 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 39405 windows, 386/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 41501 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 43602 windows, 398/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 45658 windows, 395/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 47709 windows, 394/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 49757 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 51833 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 53916 windows, 399/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 55969 windows, 395/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 58041 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 60143 windows, 398/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 62255 windows, 398/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 64372 windows, 389/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 66490 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 68579 windows, 398/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 70656 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 72744 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 74796 windows, 395/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 76887 windows, 399/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 78986 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 81078 windows, 398/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 83141 windows, 398/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 85200 windows, 394/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 87307 windows, 398/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 89357 windows, 384/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 91435 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 93515 windows, 398/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 95596 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 97664 windows, 398/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 99744 windows, 398/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 101831 windows, 398/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 103891 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 106002 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 108052 windows, 395/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 110162 windows, 400/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 112275 windows, 399/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 114324 windows, 394/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 116406 windows, 383/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 118524 windows, 398/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 120644 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 122724 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 124784 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 126838 windows, 394/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 128921 windows, 400/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 130980 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 133094 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 135193 windows, 398/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 137256 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 139323 windows, 398/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 141397 windows, 385/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 143514 windows, 395/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 145566 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 147614 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 149708 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 151821 windows, 399/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 153904 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 155992 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 158067 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 160125 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 162181 windows, 395/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 164248 windows, 397/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 166305 windows, 396/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 168383 windows, 384/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 170447 windows, 399/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 172551 windows, 399/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 174627 windows, 399/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: 176683 windows, 394/s
+chronos2 finverse_monthly ETF OHLCV Close__Business-daily: done, 177024 new windows
+chronos2 finverse_monthly Energy Activity__Monthly: done, 397 new windows
+chronos2 finverse_monthly Equity OHLCV Close__Business-daily: done, 0 new windows
+chronos2 finverse_monthly External__Monthly: done, 444 new windows
+chronos2 finverse_monthly External__Quarterly: done, 75 new windows
+chronos2 finverse_monthly FDI Flows__Annual: done, 6 new windows
+chronos2 finverse_monthly FDI Flows__Quarterly: done, 24 new windows
+chronos2 finverse_monthly FX Pair__Business-daily: done, 1554 new windows
+chronos2 finverse_monthly Financial Flows__Quarterly: done, 24 new windows
+chronos2 finverse_monthly Fiscal__Annual: done, 12 new windows
+chronos2 finverse_monthly Fiscal__Monthly: done, 75 new windows
+chronos2 finverse_monthly Fiscal__Quarterly: done, 24 new windows
+chronos2 finverse_monthly Forward Inflation__Business-daily: done, 75 new windows
+chronos2 finverse_monthly Freight__Monthly: done, 73 new windows
+chronos2 finverse_monthly Future Front__Business-daily: done, 1931 new windows
+chronos2 finverse_monthly GDP__Quarterly: done, 50 new windows
+chronos2 finverse_monthly Housing Price__Monthly: done, 747 new windows
+chronos2 finverse_monthly Housing__Monthly: done, 219 new windows
+chronos2 finverse_monthly Implied Volatility__Business-daily: done, 595 new windows
+chronos2 finverse_monthly Income__Monthly: done, 225 new windows
+chronos2 finverse_monthly Industrial Production by Industry__Monthly: 2100 windows, 3918/s
+chronos2 finverse_monthly Industrial Production by Industry__Monthly: done, 2100 new windows
+chronos2 finverse_monthly Inflation Expectation__Monthly: done, 530 new windows
+chronos2 finverse_monthly Inflation__Monthly: done, 673 new windows
+chronos2 finverse_monthly International Investment Position__Annual: done, 6 new windows
+chronos2 finverse_monthly International Investment Position__Quarterly: done, 120 new windows
+chronos2 finverse_monthly Inventory Stock__Weekly: 2303 windows, 1421/s
+chronos2 finverse_monthly Inventory Stock__Weekly: done, 2303 new windows
+chronos2 finverse_monthly Inventory__Monthly: done, 518 new windows
+chronos2 finverse_monthly Labor by Industry__Monthly: done, 1200 new windows
+chronos2 finverse_monthly Labor__Monthly: done, 1041 new windows
+chronos2 finverse_monthly Money Market__Business-daily: done, 559 new windows
+chronos2 finverse_monthly Money__Monthly: done, 374 new windows
+chronos2 finverse_monthly Mortgage Rate__Weekly: done, 812 new windows
+chronos2 finverse_monthly Net Income__Quarterly: 2061 windows, 3546/s
+chronos2 finverse_monthly Net Income__Quarterly: 4121 windows, 3372/s
+chronos2 finverse_monthly Net Income__Quarterly: 6176 windows, 3269/s
+chronos2 finverse_monthly Net Income__Quarterly: 8232 windows, 3362/s
+chronos2 finverse_monthly Net Income__Quarterly: 10296 windows, 3332/s
+chronos2 finverse_monthly Net Income__Quarterly: 12346 windows, 3224/s
+chronos2 finverse_monthly Net Income__Quarterly: 14403 windows, 3291/s
+chronos2 finverse_monthly Net Income__Quarterly: 16466 windows, 3296/s
+chronos2 finverse_monthly Net Income__Quarterly: 18523 windows, 2817/s
+chronos2 finverse_monthly Net Income__Quarterly: 20573 windows, 3240/s
+chronos2 finverse_monthly Net Income__Quarterly: 22636 windows, 3358/s
+chronos2 finverse_monthly Net Income__Quarterly: 24698 windows, 3283/s
+chronos2 finverse_monthly Net Income__Quarterly: 26758 windows, 3272/s
+chronos2 finverse_monthly Net Income__Quarterly: 28807 windows, 3222/s
+chronos2 finverse_monthly Net Income__Quarterly: 30859 windows, 3289/s
+chronos2 finverse_monthly Net Income__Quarterly: 32913 windows, 3270/s
+chronos2 finverse_monthly Net Income__Quarterly: 34970 windows, 3220/s
+chronos2 finverse_monthly Net Income__Quarterly: 37020 windows, 3231/s
+chronos2 finverse_monthly Net Income__Quarterly: 39086 windows, 3341/s
+chronos2 finverse_monthly Net Income__Quarterly: 41147 windows, 3278/s
+chronos2 finverse_monthly Net Income__Quarterly: 43209 windows, 2661/s
+chronos2 finverse_monthly Net Income__Quarterly: 45266 windows, 3432/s
+chronos2 finverse_monthly Net Income__Quarterly: 47318 windows, 3207/s
+chronos2 finverse_monthly Net Income__Quarterly: 49378 windows, 3271/s
+chronos2 finverse_monthly Net Income__Quarterly: 51436 windows, 3343/s
+chronos2 finverse_monthly Net Income__Quarterly: 53490 windows, 3431/s
+chronos2 finverse_monthly Net Income__Quarterly: 55540 windows, 3345/s
+chronos2 finverse_monthly Net Income__Quarterly: 57600 windows, 3259/s
+chronos2 finverse_monthly Net Income__Quarterly: done, 58771 new windows
+chronos2 finverse_monthly Operating Income__Quarterly: 2056 windows, 3275/s
+chronos2 finverse_monthly Operating Income__Quarterly: 4104 windows, 3455/s
+chronos2 finverse_monthly Operating Income__Quarterly: 6153 windows, 2736/s
+chronos2 finverse_monthly Operating Income__Quarterly: 8216 windows, 3233/s
+chronos2 finverse_monthly Operating Income__Quarterly: 10265 windows, 3302/s
+chronos2 finverse_monthly Operating Income__Quarterly: 12315 windows, 3298/s
+chronos2 finverse_monthly Operating Income__Quarterly: 14367 windows, 3256/s
+chronos2 finverse_monthly Operating Income__Quarterly: 16426 windows, 3256/s
+chronos2 finverse_monthly Operating Income__Quarterly: 18484 windows, 3286/s
+chronos2 finverse_monthly Operating Income__Quarterly: 20546 windows, 3827/s
+chronos2 finverse_monthly Operating Income__Quarterly: 22598 windows, 3540/s
+chronos2 finverse_monthly Operating Income__Quarterly: 24652 windows, 3799/s
+chronos2 finverse_monthly Operating Income__Quarterly: 26704 windows, 3279/s
+chronos2 finverse_monthly Operating Income__Quarterly: 28763 windows, 3295/s
+chronos2 finverse_monthly Operating Income__Quarterly: 30818 windows, 2705/s
+chronos2 finverse_monthly Operating Income__Quarterly: 32878 windows, 3390/s
+chronos2 finverse_monthly Operating Income__Quarterly: 34929 windows, 3251/s
+chronos2 finverse_monthly Operating Income__Quarterly: 36977 windows, 3372/s
+chronos2 finverse_monthly Operating Income__Quarterly: 39032 windows, 3225/s
+chronos2 finverse_monthly Operating Income__Quarterly: 41086 windows, 3293/s
+chronos2 finverse_monthly Operating Income__Quarterly: 43138 windows, 3337/s
+chronos2 finverse_monthly Operating Income__Quarterly: 45192 windows, 3309/s
+chronos2 finverse_monthly Operating Income__Quarterly: 47250 windows, 3245/s
+chronos2 finverse_monthly Operating Income__Quarterly: done, 48954 new windows
+chronos2 finverse_monthly Portfolio Flows__Quarterly: done, 168 new windows
+chronos2 finverse_monthly Productivity__Quarterly: done, 72 new windows
+chronos2 finverse_monthly Regional Fed__Monthly: done, 152 new windows
+chronos2 finverse_monthly Regional Index__Business-daily: done, 152 new windows
+chronos2 finverse_monthly Revenue__Quarterly: 2060 windows, 3190/s
+chronos2 finverse_monthly Revenue__Quarterly: 4125 windows, 2570/s
+chronos2 finverse_monthly Revenue__Quarterly: 6181 windows, 3257/s
+chronos2 finverse_monthly Revenue__Quarterly: 8238 windows, 3318/s
+chronos2 finverse_monthly Revenue__Quarterly: 10294 windows, 3187/s
+chronos2 finverse_monthly Revenue__Quarterly: 12352 windows, 3207/s
+chronos2 finverse_monthly Revenue__Quarterly: 14409 windows, 3334/s
+chronos2 finverse_monthly Revenue__Quarterly: 16459 windows, 3472/s
+chronos2 finverse_monthly Revenue__Quarterly: 18519 windows, 3237/s
+chronos2 finverse_monthly Revenue__Quarterly: 20583 windows, 3263/s
+chronos2 finverse_monthly Revenue__Quarterly: 22647 windows, 3281/s
+chronos2 finverse_monthly Revenue__Quarterly: 24696 windows, 3274/s
+chronos2 finverse_monthly Revenue__Quarterly: 26744 windows, 3533/s
+chronos2 finverse_monthly Revenue__Quarterly: 28807 windows, 2643/s
+chronos2 finverse_monthly Revenue__Quarterly: 30867 windows, 3302/s
+chronos2 finverse_monthly Revenue__Quarterly: 32923 windows, 3247/s
+chronos2 finverse_monthly Revenue__Quarterly: 34972 windows, 3231/s
+chronos2 finverse_monthly Revenue__Quarterly: 37026 windows, 3299/s
+chronos2 finverse_monthly Revenue__Quarterly: 39084 windows, 3321/s
+chronos2 finverse_monthly Revenue__Quarterly: 41140 windows, 3195/s
+chronos2 finverse_monthly Revenue__Quarterly: 43189 windows, 3203/s
+chronos2 finverse_monthly Revenue__Quarterly: done, 43653 new windows
+chronos2 finverse_monthly Saving__Monthly: done, 75 new windows
+chronos2 finverse_monthly Sentiment__Monthly: done, 200 new windows
+chronos2 finverse_monthly Spending__Monthly: done, 450 new windows
+chronos2 finverse_monthly Stress__Monthly: done, 75 new windows
+chronos2 finverse_monthly TIC Flows__Quarterly: done, 95 new windows
+chronos2 finverse_monthly TIPS Yield__Business-daily: done, 296 new windows
+chronos2 finverse_monthly Term Spread__Business-daily: done, 150 new windows
+chronos2 finverse_monthly Treasury Yield__Business-daily: done, 814 new windows
+chronos2 finverse_monthly US Equity Index__Business-daily: done, 666 new windows
+chronos2 finverse_monthly: finished, 930623 new windows

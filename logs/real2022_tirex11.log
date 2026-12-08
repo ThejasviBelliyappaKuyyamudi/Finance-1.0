@@ -1,0 +1,82 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+{'verbose': True, 'with_cuda': True, 'extra_ldflags': ['-L/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/nvidia/cu13/lib', '-lcublas'], 'extra_cflags': ['-DSLSTM_HIDDEN_SIZE=512', '-DSLSTM_BATCH_SIZE=8', '-DSLSTM_NUM_HEADS=4', '-DSLSTM_NUM_STATES=4', '-DSLSTM_DTYPE_B=float', '-DSLSTM_DTYPE_R=__nv_bfloat16', '-DSLSTM_DTYPE_W=__nv_bfloat16', '-DSLSTM_DTYPE_G=__nv_bfloat16', '-DSLSTM_DTYPE_S=__nv_bfloat16', '-DSLSTM_DTYPE_A=float', '-DSLSTM_NUM_GATES=4', '-DSLSTM_SIMPLE_AGG=true', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL_VALID=false', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL=0.0', '-DSLSTM_FORWARD_CLIPVAL_VALID=false', '-DSLSTM_FORWARD_CLIPVAL=0.0', '-U__CUDA_NO_HALF_OPERATORS__', '-U__CUDA_NO_HALF_CONVERSIONS__', '-U__CUDA_NO_BFLOAT16_OPERATORS__', '-U__CUDA_NO_BFLOAT16_CONVERSIONS__', '-U__CUDA_NO_BFLOAT162_OPERATORS__', '-U__CUDA_NO_BFLOAT162_CONVERSIONS__'], 'extra_cuda_cflags': ['--static-global-template-stub=false', '-Xptxas="-v"', '-gencode', 'arch=compute_80,code=compute_80', '-res-usage', '--use_fast_math', '-O3', '-Xptxas -O3', '--extra-device-vectorization', '-DSLSTM_HIDDEN_SIZE=512', '-DSLSTM_BATCH_SIZE=8', '-DSLSTM_NUM_HEADS=4', '-DSLSTM_NUM_STATES=4', '-DSLSTM_DTYPE_B=float', '-DSLSTM_DTYPE_R=__nv_bfloat16', '-DSLSTM_DTYPE_W=__nv_bfloat16', '-DSLSTM_DTYPE_G=__nv_bfloat16', '-DSLSTM_DTYPE_S=__nv_bfloat16', '-DSLSTM_DTYPE_A=float', '-DSLSTM_NUM_GATES=4', '-DSLSTM_SIMPLE_AGG=true', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL_VALID=false', '-DSLSTM_GRADIENT_RECURRENT_CLIPVAL=0.0', '-DSLSTM_FORWARD_CLIPVAL_VALID=false', '-DSLSTM_FORWARD_CLIPVAL=0.0', '-U__CUDA_NO_HALF_OPERATORS__', '-U__CUDA_NO_HALF_CONVERSIONS__', '-U__CUDA_NO_BFLOAT16_OPERATORS__', '-U__CUDA_NO_BFLOAT16_CONVERSIONS__', '-U__CUDA_NO_BFLOAT162_OPERATORS__', '-U__CUDA_NO_BFLOAT162_CONVERSIONS__']}
+ninja: no work to do.
+/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/xlstm/blocks/slstm/cell.py:562: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @conditional_decorator(
+/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/xlstm/blocks/slstm/cell.py:587: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @conditional_decorator(
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+WARNING:root:Precompiled sLSTM CUDA kernel not found, compiling from source
+tirex11 real2022 Equity OHLCV Close__Business-daily: 2259 windows, 74/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 4518 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 6777 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 8958 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 11217 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 13476 windows, 81/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 15735 windows, 81/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 17994 windows, 81/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 20253 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 22512 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 24771 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 27030 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 29289 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 31417 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 33676 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 35935 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 38194 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 40453 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 42712 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 44971 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 47230 windows, 81/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 49489 windows, 81/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 51748 windows, 81/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 54007 windows, 81/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 56302 windows, 80/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 58561 windows, 80/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 60669 windows, 80/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 62928 windows, 80/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 65187 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 67449 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 69708 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 71967 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 74226 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 76485 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 78744 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 81003 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 83262 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 85521 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 87780 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 90046 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 92305 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 94564 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 96823 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 99082 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 101341 windows, 84/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 103547 windows, 84/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 105806 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 108065 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 110324 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 112583 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 114842 windows, 84/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 117101 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 119360 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 121619 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 123878 windows, 83/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 126137 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 128396 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 130655 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 132914 windows, 81/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 135173 windows, 82/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: 137432 windows, 81/s
+tirex11 real2022 Equity OHLCV Close__Business-daily: done, 139189 new windows
+tirex11 real2022: finished, 139189 new windows

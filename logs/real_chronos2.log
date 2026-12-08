@@ -1,0 +1,184 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2568.84it/s]
+/home/thejasvi.belliyappa/Downloads/Project/top5/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+chronos2 real Activity__Monthly: done, 813 new windows
+chronos2 real Balance Sheet__Quarterly: 2057 windows, 1776/s
+chronos2 real Balance Sheet__Quarterly: 4115 windows, 2049/s
+chronos2 real Balance Sheet__Quarterly: 6170 windows, 2039/s
+chronos2 real Balance Sheet__Quarterly: 8218 windows, 2085/s
+chronos2 real Balance Sheet__Quarterly: 10282 windows, 2038/s
+chronos2 real Balance Sheet__Quarterly: 12344 windows, 2069/s
+chronos2 real Balance Sheet__Quarterly: 14412 windows, 2056/s
+chronos2 real Balance Sheet__Quarterly: 16464 windows, 2115/s
+chronos2 real Balance Sheet__Quarterly: 18538 windows, 2016/s
+chronos2 real Balance Sheet__Quarterly: 20601 windows, 2015/s
+chronos2 real Balance Sheet__Quarterly: 22666 windows, 1815/s
+chronos2 real Balance Sheet__Quarterly: 24722 windows, 2011/s
+chronos2 real Balance Sheet__Quarterly: 26793 windows, 2005/s
+chronos2 real Balance Sheet__Quarterly: 28864 windows, 2000/s
+chronos2 real Balance Sheet__Quarterly: 30913 windows, 1864/s
+chronos2 real Balance Sheet__Quarterly: 32969 windows, 1995/s
+chronos2 real Balance Sheet__Quarterly: 35043 windows, 1971/s
+chronos2 real Balance Sheet__Quarterly: 37111 windows, 1985/s
+chronos2 real Balance Sheet__Quarterly: 39181 windows, 1944/s
+chronos2 real Balance Sheet__Quarterly: 41232 windows, 1963/s
+chronos2 real Balance Sheet__Quarterly: 43281 windows, 1965/s
+chronos2 real Balance Sheet__Quarterly: done, 44742 new windows
+chronos2 real Banking__Monthly: done, 163 new windows
+chronos2 real Bond Total Return Index__Business-daily: done, 0 new windows
+chronos2 real Breakeven__Business-daily: done, 248 new windows
+chronos2 real Breakeven__Monthly: done, 164 new windows
+chronos2 real Capacity Utilization by Industry__Monthly: done, 902 new windows
+chronos2 real Cash Flow__Quarterly: 2058 windows, 1758/s
+chronos2 real Cash Flow__Quarterly: 4131 windows, 1951/s
+chronos2 real Cash Flow__Quarterly: 6183 windows, 1943/s
+chronos2 real Cash Flow__Quarterly: 8231 windows, 1983/s
+chronos2 real Cash Flow__Quarterly: 10288 windows, 2196/s
+chronos2 real Cash Flow__Quarterly: 12339 windows, 1923/s
+chronos2 real Cash Flow__Quarterly: 14392 windows, 1931/s
+chronos2 real Cash Flow__Quarterly: 16456 windows, 1940/s
+chronos2 real Cash Flow__Quarterly: 18516 windows, 1928/s
+chronos2 real Cash Flow__Quarterly: done, 18651 new windows
+chronos2 real Commodity ETF Broad__Business-daily: done, 248 new windows
+chronos2 real Commodity ETF Single__Business-daily: done, 620 new windows
+chronos2 real Commodity ETF Thematic__Business-daily: done, 248 new windows
+chronos2 real Commodity Spot Bdaily__Business-daily: done, 373 new windows
+chronos2 real Commodity Spot Monthly__Monthly: done, 1053 new windows
+chronos2 real Corporate Yield__Business-daily: done, 248 new windows
+chronos2 real Corporate Yield__Monthly: done, 164 new windows
+chronos2 real Country Index__Business-daily: 2079 windows, 196/s
+chronos2 real Country Index__Business-daily: done, 2441 new windows
+chronos2 real Credit Spread__Business-daily: done, 0 new windows
+chronos2 real Credit__Monthly: done, 162 new windows
+chronos2 real Crypto Pair Close (Top 100)__Daily: 2103 windows, 146/s
+chronos2 real Crypto Pair Close (Top 100)__Daily: 4287 windows, 145/s
+chronos2 real Crypto Pair Close (Top 100)__Daily: 6471 windows, 145/s
+chronos2 real Crypto Pair Close (Top 100)__Daily: 8655 windows, 145/s
+chronos2 real Crypto Pair Close (Top 100)__Daily: 10839 windows, 145/s
+chronos2 real Crypto Pair Close (Top 100)__Daily: 12904 windows, 144/s
+chronos2 real Crypto Pair Close (Top 100)__Daily: 14966 windows, 143/s
+chronos2 real Crypto Pair Close (Top 100)__Daily: done, 16968 new windows
+chronos2 real Current Account__Quarterly: done, 104 new windows
+chronos2 real EPS Basic__Quarterly: 2067 windows, 2104/s
+chronos2 real EPS Basic__Quarterly: 4117 windows, 1771/s
+chronos2 real EPS Basic__Quarterly: 6166 windows, 1798/s
+chronos2 real EPS Basic__Quarterly: 8231 windows, 1805/s
+chronos2 real EPS Basic__Quarterly: 10288 windows, 1638/s
+chronos2 real EPS Basic__Quarterly: done, 10471 new windows
+chronos2 real EPS Diluted__Quarterly: 2073 windows, 1802/s
+chronos2 real EPS Diluted__Quarterly: 4141 windows, 1803/s
+chronos2 real EPS Diluted__Quarterly: 6192 windows, 1782/s
+chronos2 real EPS Diluted__Quarterly: 8240 windows, 1840/s
+chronos2 real EPS Diluted__Quarterly: 10314 windows, 1787/s
+chronos2 real EPS Diluted__Quarterly: done, 10389 new windows
+chronos2 real ETF OHLCV Close__Business-daily: 2108 windows, 189/s
+chronos2 real ETF OHLCV Close__Business-daily: 4216 windows, 190/s
+chronos2 real ETF OHLCV Close__Business-daily: 6324 windows, 189/s
+chronos2 real ETF OHLCV Close__Business-daily: 8432 windows, 192/s
+chronos2 real ETF OHLCV Close__Business-daily: 10540 windows, 188/s
+chronos2 real ETF OHLCV Close__Business-daily: 12648 windows, 186/s
+chronos2 real ETF OHLCV Close__Business-daily: 14756 windows, 191/s
+chronos2 real ETF OHLCV Close__Business-daily: 16864 windows, 188/s
+chronos2 real ETF OHLCV Close__Business-daily: 18972 windows, 166/s
+chronos2 real ETF OHLCV Close__Business-daily: 21080 windows, 196/s
+chronos2 real ETF OHLCV Close__Business-daily: 23188 windows, 181/s
+chronos2 real ETF OHLCV Close__Business-daily: 25296 windows, 198/s
+chronos2 real ETF OHLCV Close__Business-daily: done, 26908 new windows
+chronos2 real Energy Activity__Monthly: done, 426 new windows
+chronos2 real Equity OHLCV Close__Business-daily: 2108 windows, 173/s
+chronos2 real Equity OHLCV Close__Business-daily: 4216 windows, 214/s
+chronos2 real Equity OHLCV Close__Business-daily: 6324 windows, 179/s
+chronos2 real Equity OHLCV Close__Business-daily: 8432 windows, 191/s
+chronos2 real Equity OHLCV Close__Business-daily: 10540 windows, 179/s
+chronos2 real Equity OHLCV Close__Business-daily: 12648 windows, 183/s
+chronos2 real Equity OHLCV Close__Business-daily: 14756 windows, 195/s
+chronos2 real Equity OHLCV Close__Business-daily: 16864 windows, 191/s
+chronos2 real Equity OHLCV Close__Business-daily: 18972 windows, 198/s
+chronos2 real Equity OHLCV Close__Business-daily: 21080 windows, 190/s
+chronos2 real Equity OHLCV Close__Business-daily: 23188 windows, 190/s
+chronos2 real Equity OHLCV Close__Business-daily: 25296 windows, 199/s
+chronos2 real Equity OHLCV Close__Business-daily: 27404 windows, 192/s
+chronos2 real Equity OHLCV Close__Business-daily: 29512 windows, 196/s
+chronos2 real Equity OHLCV Close__Business-daily: 31620 windows, 186/s
+chronos2 real Equity OHLCV Close__Business-daily: 33728 windows, 191/s
+chronos2 real Equity OHLCV Close__Business-daily: 35836 windows, 193/s
+chronos2 real Equity OHLCV Close__Business-daily: 37944 windows, 192/s
+chronos2 real Equity OHLCV Close__Business-daily: 40052 windows, 197/s
+chronos2 real Equity OHLCV Close__Business-daily: 42160 windows, 193/s
+chronos2 real Equity OHLCV Close__Business-daily: 44268 windows, 196/s
+chronos2 real Equity OHLCV Close__Business-daily: 46376 windows, 204/s
+chronos2 real Equity OHLCV Close__Business-daily: 48484 windows, 201/s
+chronos2 real Equity OHLCV Close__Business-daily: 50592 windows, 208/s
+chronos2 real Equity OHLCV Close__Business-daily: 52700 windows, 197/s
+chronos2 real Equity OHLCV Close__Business-daily: 54808 windows, 206/s
+chronos2 real Equity OHLCV Close__Business-daily: 56916 windows, 207/s
+chronos2 real Equity OHLCV Close__Business-daily: 59024 windows, 207/s
+chronos2 real Equity OHLCV Close__Business-daily: 61132 windows, 208/s
+chronos2 real Equity OHLCV Close__Business-daily: 63240 windows, 206/s
+chronos2 real Equity OHLCV Close__Business-daily: 65348 windows, 205/s
+chronos2 real Equity OHLCV Close__Business-daily: 67456 windows, 205/s
+chronos2 real Equity OHLCV Close__Business-daily: 69564 windows, 207/s
+chronos2 real Equity OHLCV Close__Business-daily: done, 69936 new windows
+chronos2 real External__Monthly: done, 486 new windows
+chronos2 real External__Quarterly: done, 81 new windows
+chronos2 real FDI Flows__Annual: done, 6 new windows
+chronos2 real FDI Flows__Quarterly: done, 26 new windows
+chronos2 real FX Pair__Business-daily: 2125 windows, 203/s
+chronos2 real FX Pair__Business-daily: done, 2625 new windows
+chronos2 real Financial Flows__Quarterly: done, 0 new windows
+chronos2 real Fiscal__Annual: done, 13 new windows
+chronos2 real Fiscal__Monthly: done, 82 new windows
+chronos2 real Fiscal__Quarterly: done, 26 new windows
+chronos2 real Forward Inflation__Business-daily: done, 124 new windows
+chronos2 real Freight__Monthly: done, 80 new windows
+chronos2 real Future Front__Business-daily: 2108 windows, 206/s
+chronos2 real Future Front__Business-daily: done, 3224 new windows
+chronos2 real GDP__Quarterly: done, 54 new windows
+chronos2 real Housing Price__Monthly: done, 800 new windows
+chronos2 real Housing__Monthly: done, 327 new windows
+chronos2 real Implied Volatility__Business-daily: done, 1120 new windows
+chronos2 real Income__Monthly: done, 243 new windows
+chronos2 real Industrial Production by Industry__Monthly: 2050 windows, 1801/s
+chronos2 real Industrial Production by Industry__Monthly: done, 2296 new windows
+chronos2 real Inflation Expectation__Monthly: done, 580 new windows
+chronos2 real Inflation__Monthly: done, 811 new windows
+chronos2 real International Investment Position__Annual: done, 6 new windows
+chronos2 real International Investment Position__Quarterly: done, 130 new windows
+chronos2 real Inventory Stock__Weekly: 2154 windows, 775/s
+chronos2 real Inventory Stock__Weekly: done, 2513 new windows
+chronos2 real Inventory__Monthly: done, 567 new windows
+chronos2 real Labor by Industry__Monthly: done, 1312 new windows
+chronos2 real Labor__Monthly: done, 1138 new windows
+chronos2 real Money Market__Business-daily: done, 607 new windows
+chronos2 real Money__Monthly: done, 393 new windows
+chronos2 real Mortgage Rate__Weekly: done, 870 new windows
+chronos2 real Net Income__Quarterly: 2053 windows, 1912/s
+chronos2 real Net Income__Quarterly: 4116 windows, 1939/s
+chronos2 real Net Income__Quarterly: 6180 windows, 1927/s
+chronos2 real Net Income__Quarterly: 8254 windows, 1942/s
+chronos2 real Net Income__Quarterly: done, 9974 new windows
+chronos2 real Operating Income__Quarterly: 2048 windows, 1993/s
+chronos2 real Operating Income__Quarterly: 4108 windows, 1936/s
+chronos2 real Operating Income__Quarterly: 6157 windows, 1924/s
+chronos2 real Operating Income__Quarterly: 8229 windows, 1557/s
+chronos2 real Operating Income__Quarterly: done, 8791 new windows
+chronos2 real Portfolio Flows__Quarterly: done, 182 new windows
+chronos2 real Productivity__Quarterly: done, 81 new windows
+chronos2 real Regional Fed__Monthly: done, 165 new windows
+chronos2 real Regional Index__Business-daily: done, 246 new windows
+chronos2 real Revenue__Quarterly: 2053 windows, 1919/s
+chronos2 real Revenue__Quarterly: 4112 windows, 1939/s
+chronos2 real Revenue__Quarterly: 6168 windows, 1928/s
+chronos2 real Revenue__Quarterly: 8227 windows, 1928/s
+chronos2 real Revenue__Quarterly: done, 8991 new windows
+chronos2 real Saving__Monthly: done, 81 new windows
+chronos2 real Sentiment__Monthly: done, 180 new windows
+chronos2 real Spending__Monthly: done, 487 new windows
+chronos2 real Stress__Monthly: done, 82 new windows
+chronos2 real TIC Flows__Quarterly: done, 104 new windows
+chronos2 real TIPS Yield__Business-daily: done, 496 new windows
+chronos2 real Term Spread__Business-daily: done, 248 new windows
+chronos2 real Treasury Yield__Business-daily: done, 1364 new windows
+chronos2 real US Equity Index__Business-daily: done, 1114 new windows
+chronos2 real: finished, 259568 new windows

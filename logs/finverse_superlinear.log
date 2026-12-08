@@ -1,0 +1,864 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Creating complementary expert 0
+Creating complementary expert 1
+Creating complementary expert 2
+Creating complementary expert 3
+Creating complementary expert 4
+Creating complementary expert 5
+Creating complementary expert 6
+Creating complementary expert 7
+Creating complementary expert 8
+Creating complementary expert 9
+Creating complementary expert 10
+Creating complementary expert 11
+Experts: dict_keys(['mean', 'naive', '1/4', '1/6', '1/7', '1/8', '1/12', '1/14', '1/16', '1/21', '1/24', '1/28', '1/30', '1/32', '1/36', '1/42', '1/48', '1/52', '1/56', '1/60', '1/72', '1/84', '1/90', '1/96', '1/120', '1/144', '1/168', '1/180', '1/224', '1/252', '1/288', '1/336', '1/365', '1/504', '1/672', '1/1008', '1/1440', '1/2016', '1/3600', 'comp_0', 'comp_1', 'comp_2', 'comp_3', 'comp_4', 'comp_5', 'comp_6', 'comp_7', 'comp_8', 'comp_9', 'comp_10', 'comp_11'])
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 22947.28it/s]
+superlinear finverse Activity__Monthly: done, 120 new windows
+superlinear finverse Balance Sheet__Quarterly: 2049 windows, 6154/s
+superlinear finverse Balance Sheet__Quarterly: 4097 windows, 12022/s
+superlinear finverse Balance Sheet__Quarterly: 6146 windows, 10907/s
+superlinear finverse Balance Sheet__Quarterly: 8195 windows, 10836/s
+superlinear finverse Balance Sheet__Quarterly: 10243 windows, 11802/s
+superlinear finverse Balance Sheet__Quarterly: 12294 windows, 9944/s
+superlinear finverse Balance Sheet__Quarterly: 14344 windows, 10355/s
+superlinear finverse Balance Sheet__Quarterly: 16395 windows, 10725/s
+superlinear finverse Balance Sheet__Quarterly: 18445 windows, 10696/s
+superlinear finverse Balance Sheet__Quarterly: 20493 windows, 11386/s
+superlinear finverse Balance Sheet__Quarterly: 22542 windows, 10671/s
+superlinear finverse Balance Sheet__Quarterly: 24591 windows, 11051/s
+superlinear finverse Balance Sheet__Quarterly: 26640 windows, 10959/s
+superlinear finverse Balance Sheet__Quarterly: 28690 windows, 10750/s
+superlinear finverse Balance Sheet__Quarterly: 30739 windows, 10786/s
+superlinear finverse Balance Sheet__Quarterly: 32787 windows, 11709/s
+superlinear finverse Balance Sheet__Quarterly: 34838 windows, 10913/s
+superlinear finverse Balance Sheet__Quarterly: 36886 windows, 11703/s
+superlinear finverse Balance Sheet__Quarterly: 38934 windows, 11797/s
+superlinear finverse Balance Sheet__Quarterly: 40983 windows, 11031/s
+superlinear finverse Balance Sheet__Quarterly: 43033 windows, 10858/s
+superlinear finverse Balance Sheet__Quarterly: 45083 windows, 10984/s
+superlinear finverse Balance Sheet__Quarterly: 47132 windows, 11021/s
+superlinear finverse Balance Sheet__Quarterly: 49180 windows, 11630/s
+superlinear finverse Balance Sheet__Quarterly: 51229 windows, 11152/s
+superlinear finverse Balance Sheet__Quarterly: 53278 windows, 10585/s
+superlinear finverse Balance Sheet__Quarterly: 55329 windows, 10663/s
+superlinear finverse Balance Sheet__Quarterly: done, 56050 new windows
+superlinear finverse Banking__Monthly: done, 24 new windows
+superlinear finverse Bond Total Return Index__Business-daily: done, 0 new windows
+superlinear finverse Breakeven__Business-daily: done, 494 new windows
+superlinear finverse Breakeven__Monthly: done, 24 new windows
+superlinear finverse Capacity Utilization by Industry__Monthly: done, 132 new windows
+superlinear finverse Cash Flow__Quarterly: 2050 windows, 6833/s
+superlinear finverse Cash Flow__Quarterly: 4098 windows, 7708/s
+superlinear finverse Cash Flow__Quarterly: 6146 windows, 7767/s
+superlinear finverse Cash Flow__Quarterly: 8195 windows, 7544/s
+superlinear finverse Cash Flow__Quarterly: 10243 windows, 7941/s
+superlinear finverse Cash Flow__Quarterly: 12292 windows, 7655/s
+superlinear finverse Cash Flow__Quarterly: done, 13387 new windows
+superlinear finverse Commodity ETF Broad__Business-daily: done, 496 new windows
+superlinear finverse Commodity ETF Single__Business-daily: done, 1240 new windows
+superlinear finverse Commodity ETF Thematic__Business-daily: done, 496 new windows
+superlinear finverse Commodity Spot Bdaily__Business-daily: done, 744 new windows
+superlinear finverse Commodity Spot Monthly__Monthly: done, 156 new windows
+superlinear finverse Corporate Yield__Business-daily: done, 494 new windows
+superlinear finverse Corporate Yield__Monthly: done, 24 new windows
+superlinear finverse Country Index__Business-daily: 2207 windows, 8844/s
+superlinear finverse Country Index__Business-daily: 4415 windows, 8562/s
+superlinear finverse Country Index__Business-daily: done, 4415 new windows
+superlinear finverse Credit Spread__Business-daily: done, 0 new windows
+superlinear finverse Credit__Monthly: done, 24 new windows
+superlinear finverse Crypto Pair Close (Top 100)__Daily: 2185 windows, 6578/s
+superlinear finverse Crypto Pair Close (Top 100)__Daily: 4264 windows, 7619/s
+superlinear finverse Crypto Pair Close (Top 100)__Daily: 6338 windows, 6284/s
+superlinear finverse Crypto Pair Close (Top 100)__Daily: 8651 windows, 6818/s
+superlinear finverse Crypto Pair Close (Top 100)__Daily: 10733 windows, 7445/s
+superlinear finverse Crypto Pair Close (Top 100)__Daily: 12917 windows, 7749/s
+superlinear finverse Crypto Pair Close (Top 100)__Daily: 15055 windows, 6545/s
+superlinear finverse Crypto Pair Close (Top 100)__Daily: done, 15055 new windows
+superlinear finverse Current Account__Quarterly: done, 8 new windows
+superlinear finverse EPS Basic__Quarterly: 2050 windows, 7152/s
+superlinear finverse EPS Basic__Quarterly: 4100 windows, 7244/s
+superlinear finverse EPS Basic__Quarterly: 6148 windows, 7687/s
+superlinear finverse EPS Basic__Quarterly: done, 7159 new windows
+superlinear finverse EPS Diluted__Quarterly: 2048 windows, 7488/s
+superlinear finverse EPS Diluted__Quarterly: 4097 windows, 7177/s
+superlinear finverse EPS Diluted__Quarterly: 6146 windows, 7461/s
+superlinear finverse EPS Diluted__Quarterly: done, 6942 new windows
+superlinear finverse ETF OHLCV Close__Business-daily: 2110 windows, 7747/s
+superlinear finverse ETF OHLCV Close__Business-daily: 4220 windows, 8271/s
+superlinear finverse ETF OHLCV Close__Business-daily: 6483 windows, 8774/s
+superlinear finverse ETF OHLCV Close__Business-daily: 8581 windows, 8463/s
+superlinear finverse ETF OHLCV Close__Business-daily: 10753 windows, 8449/s
+superlinear finverse ETF OHLCV Close__Business-daily: 12923 windows, 8655/s
+superlinear finverse ETF OHLCV Close__Business-daily: 15079 windows, 8965/s
+superlinear finverse ETF OHLCV Close__Business-daily: 17199 windows, 8848/s
+superlinear finverse ETF OHLCV Close__Business-daily: 19311 windows, 8976/s
+superlinear finverse ETF OHLCV Close__Business-daily: 21389 windows, 9052/s
+superlinear finverse ETF OHLCV Close__Business-daily: 23499 windows, 8785/s
+superlinear finverse ETF OHLCV Close__Business-daily: 25674 windows, 8968/s
+superlinear finverse ETF OHLCV Close__Business-daily: 27906 windows, 9032/s
+superlinear finverse ETF OHLCV Close__Business-daily: 30096 windows, 8879/s
+superlinear finverse ETF OHLCV Close__Business-daily: 32269 windows, 8888/s
+superlinear finverse ETF OHLCV Close__Business-daily: 34320 windows, 8522/s
+superlinear finverse ETF OHLCV Close__Business-daily: 36432 windows, 8443/s
+superlinear finverse ETF OHLCV Close__Business-daily: 38605 windows, 9125/s
+superlinear finverse ETF OHLCV Close__Business-daily: 40808 windows, 8511/s
+superlinear finverse ETF OHLCV Close__Business-daily: 42979 windows, 8663/s
+superlinear finverse ETF OHLCV Close__Business-daily: 45151 windows, 9044/s
+superlinear finverse ETF OHLCV Close__Business-daily: 47199 windows, 9777/s
+superlinear finverse ETF OHLCV Close__Business-daily: 49403 windows, 8667/s
+superlinear finverse ETF OHLCV Close__Business-daily: 51562 windows, 8330/s
+superlinear finverse ETF OHLCV Close__Business-daily: 53763 windows, 8933/s
+superlinear finverse ETF OHLCV Close__Business-daily: 55831 windows, 8544/s
+superlinear finverse ETF OHLCV Close__Business-daily: 57882 windows, 8876/s
+superlinear finverse ETF OHLCV Close__Business-daily: 60115 windows, 8765/s
+superlinear finverse ETF OHLCV Close__Business-daily: 62335 windows, 8912/s
+superlinear finverse ETF OHLCV Close__Business-daily: 64507 windows, 8573/s
+superlinear finverse ETF OHLCV Close__Business-daily: 66570 windows, 8637/s
+superlinear finverse ETF OHLCV Close__Business-daily: 68680 windows, 9078/s
+superlinear finverse ETF OHLCV Close__Business-daily: 70919 windows, 8904/s
+superlinear finverse ETF OHLCV Close__Business-daily: 73073 windows, 9188/s
+superlinear finverse ETF OHLCV Close__Business-daily: 75218 windows, 8648/s
+superlinear finverse ETF OHLCV Close__Business-daily: 77314 windows, 8868/s
+superlinear finverse ETF OHLCV Close__Business-daily: 79609 windows, 8299/s
+superlinear finverse ETF OHLCV Close__Business-daily: 81672 windows, 8749/s
+superlinear finverse ETF OHLCV Close__Business-daily: 83816 windows, 8549/s
+superlinear finverse ETF OHLCV Close__Business-daily: 85990 windows, 8904/s
+superlinear finverse ETF OHLCV Close__Business-daily: 88126 windows, 8777/s
+superlinear finverse ETF OHLCV Close__Business-daily: 90299 windows, 8792/s
+superlinear finverse ETF OHLCV Close__Business-daily: 92563 windows, 9065/s
+superlinear finverse ETF OHLCV Close__Business-daily: 94795 windows, 8482/s
+superlinear finverse ETF OHLCV Close__Business-daily: 96910 windows, 8735/s
+superlinear finverse ETF OHLCV Close__Business-daily: 98961 windows, 8831/s
+superlinear finverse ETF OHLCV Close__Business-daily: 101074 windows, 8759/s
+superlinear finverse ETF OHLCV Close__Business-daily: 103201 windows, 8198/s
+superlinear finverse ETF OHLCV Close__Business-daily: 105492 windows, 7923/s
+superlinear finverse ETF OHLCV Close__Business-daily: 107570 windows, 7807/s
+superlinear finverse ETF OHLCV Close__Business-daily: 109682 windows, 9039/s
+superlinear finverse ETF OHLCV Close__Business-daily: 111854 windows, 8221/s
+superlinear finverse ETF OHLCV Close__Business-daily: 114086 windows, 8198/s
+superlinear finverse ETF OHLCV Close__Business-daily: 116367 windows, 9078/s
+superlinear finverse ETF OHLCV Close__Business-daily: 118590 windows, 8896/s
+superlinear finverse ETF OHLCV Close__Business-daily: 120764 windows, 9043/s
+superlinear finverse ETF OHLCV Close__Business-daily: 122827 windows, 8652/s
+superlinear finverse ETF OHLCV Close__Business-daily: 124912 windows, 8652/s
+superlinear finverse ETF OHLCV Close__Business-daily: 127089 windows, 8847/s
+superlinear finverse ETF OHLCV Close__Business-daily: 129319 windows, 8942/s
+superlinear finverse ETF OHLCV Close__Business-daily: 131492 windows, 8389/s
+superlinear finverse ETF OHLCV Close__Business-daily: 133731 windows, 8866/s
+superlinear finverse ETF OHLCV Close__Business-daily: 135841 windows, 8911/s
+superlinear finverse ETF OHLCV Close__Business-daily: 138074 windows, 8891/s
+superlinear finverse ETF OHLCV Close__Business-daily: 140180 windows, 8599/s
+superlinear finverse ETF OHLCV Close__Business-daily: 142425 windows, 8996/s
+superlinear finverse ETF OHLCV Close__Business-daily: 144475 windows, 8691/s
+superlinear finverse ETF OHLCV Close__Business-daily: 146556 windows, 8608/s
+superlinear finverse ETF OHLCV Close__Business-daily: 148716 windows, 8331/s
+superlinear finverse ETF OHLCV Close__Business-daily: 151011 windows, 9215/s
+superlinear finverse ETF OHLCV Close__Business-daily: 153257 windows, 9202/s
+superlinear finverse ETF OHLCV Close__Business-daily: 155306 windows, 9072/s
+superlinear finverse ETF OHLCV Close__Business-daily: 157425 windows, 8490/s
+superlinear finverse ETF OHLCV Close__Business-daily: 159480 windows, 8797/s
+superlinear finverse ETF OHLCV Close__Business-daily: 161692 windows, 9102/s
+superlinear finverse ETF OHLCV Close__Business-daily: 163750 windows, 8731/s
+superlinear finverse ETF OHLCV Close__Business-daily: 165984 windows, 8753/s
+superlinear finverse ETF OHLCV Close__Business-daily: 168054 windows, 8972/s
+superlinear finverse ETF OHLCV Close__Business-daily: 170324 windows, 9052/s
+superlinear finverse ETF OHLCV Close__Business-daily: 172373 windows, 8758/s
+superlinear finverse ETF OHLCV Close__Business-daily: 174485 windows, 9266/s
+superlinear finverse ETF OHLCV Close__Business-daily: 176606 windows, 8618/s
+superlinear finverse ETF OHLCV Close__Business-daily: 178667 windows, 8062/s
+superlinear finverse ETF OHLCV Close__Business-daily: 180830 windows, 8434/s
+superlinear finverse ETF OHLCV Close__Business-daily: 183000 windows, 9152/s
+superlinear finverse ETF OHLCV Close__Business-daily: 185157 windows, 9077/s
+superlinear finverse ETF OHLCV Close__Business-daily: 187262 windows, 8828/s
+superlinear finverse ETF OHLCV Close__Business-daily: 189435 windows, 9026/s
+superlinear finverse ETF OHLCV Close__Business-daily: 191596 windows, 8949/s
+superlinear finverse ETF OHLCV Close__Business-daily: 193683 windows, 8809/s
+superlinear finverse ETF OHLCV Close__Business-daily: 195880 windows, 8686/s
+superlinear finverse ETF OHLCV Close__Business-daily: 198172 windows, 9143/s
+superlinear finverse ETF OHLCV Close__Business-daily: 200438 windows, 8511/s
+superlinear finverse ETF OHLCV Close__Business-daily: 202551 windows, 7786/s
+superlinear finverse ETF OHLCV Close__Business-daily: 204784 windows, 8071/s
+superlinear finverse ETF OHLCV Close__Business-daily: 207020 windows, 8960/s
+superlinear finverse ETF OHLCV Close__Business-daily: 209258 windows, 9036/s
+superlinear finverse ETF OHLCV Close__Business-daily: 211487 windows, 9014/s
+superlinear finverse ETF OHLCV Close__Business-daily: 213700 windows, 8706/s
+superlinear finverse ETF OHLCV Close__Business-daily: 215808 windows, 8228/s
+superlinear finverse ETF OHLCV Close__Business-daily: 217918 windows, 8726/s
+superlinear finverse ETF OHLCV Close__Business-daily: 220124 windows, 8587/s
+superlinear finverse ETF OHLCV Close__Business-daily: 222296 windows, 9110/s
+superlinear finverse ETF OHLCV Close__Business-daily: 224533 windows, 8646/s
+superlinear finverse ETF OHLCV Close__Business-daily: 226759 windows, 8760/s
+superlinear finverse ETF OHLCV Close__Business-daily: 228881 windows, 8211/s
+superlinear finverse ETF OHLCV Close__Business-daily: 231118 windows, 9187/s
+superlinear finverse ETF OHLCV Close__Business-daily: 233286 windows, 8891/s
+superlinear finverse ETF OHLCV Close__Business-daily: 235395 windows, 8914/s
+superlinear finverse ETF OHLCV Close__Business-daily: 237632 windows, 9048/s
+superlinear finverse ETF OHLCV Close__Business-daily: 239804 windows, 8863/s
+superlinear finverse ETF OHLCV Close__Business-daily: 241917 windows, 9074/s
+superlinear finverse ETF OHLCV Close__Business-daily: 243981 windows, 8744/s
+superlinear finverse ETF OHLCV Close__Business-daily: 246171 windows, 8008/s
+superlinear finverse ETF OHLCV Close__Business-daily: 248396 windows, 8998/s
+superlinear finverse ETF OHLCV Close__Business-daily: 250446 windows, 9014/s
+superlinear finverse ETF OHLCV Close__Business-daily: 252559 windows, 8532/s
+superlinear finverse ETF OHLCV Close__Business-daily: 254707 windows, 8383/s
+superlinear finverse ETF OHLCV Close__Business-daily: 256880 windows, 8761/s
+superlinear finverse ETF OHLCV Close__Business-daily: 259142 windows, 7973/s
+superlinear finverse ETF OHLCV Close__Business-daily: 261280 windows, 8472/s
+superlinear finverse ETF OHLCV Close__Business-daily: 263425 windows, 8776/s
+superlinear finverse ETF OHLCV Close__Business-daily: 265594 windows, 8833/s
+superlinear finverse ETF OHLCV Close__Business-daily: 267644 windows, 8982/s
+superlinear finverse ETF OHLCV Close__Business-daily: 269820 windows, 8283/s
+superlinear finverse ETF OHLCV Close__Business-daily: 271992 windows, 9330/s
+superlinear finverse ETF OHLCV Close__Business-daily: 274042 windows, 8560/s
+superlinear finverse ETF OHLCV Close__Business-daily: 276330 windows, 9139/s
+superlinear finverse ETF OHLCV Close__Business-daily: 278439 windows, 9175/s
+superlinear finverse ETF OHLCV Close__Business-daily: 280674 windows, 8687/s
+superlinear finverse ETF OHLCV Close__Business-daily: 282908 windows, 8172/s
+superlinear finverse ETF OHLCV Close__Business-daily: 285080 windows, 9471/s
+superlinear finverse ETF OHLCV Close__Business-daily: 287178 windows, 8365/s
+superlinear finverse ETF OHLCV Close__Business-daily: 289410 windows, 9204/s
+superlinear finverse ETF OHLCV Close__Business-daily: 291522 windows, 8981/s
+superlinear finverse ETF OHLCV Close__Business-daily: 293692 windows, 8596/s
+superlinear finverse ETF OHLCV Close__Business-daily: 295740 windows, 9552/s
+superlinear finverse ETF OHLCV Close__Business-daily: 297832 windows, 8838/s
+superlinear finverse ETF OHLCV Close__Business-daily: 299941 windows, 9163/s
+superlinear finverse ETF OHLCV Close__Business-daily: 302001 windows, 8629/s
+superlinear finverse ETF OHLCV Close__Business-daily: 304147 windows, 8888/s
+superlinear finverse ETF OHLCV Close__Business-daily: 306301 windows, 9088/s
+superlinear finverse ETF OHLCV Close__Business-daily: 308399 windows, 8160/s
+superlinear finverse ETF OHLCV Close__Business-daily: 310464 windows, 8547/s
+superlinear finverse ETF OHLCV Close__Business-daily: 312557 windows, 8647/s
+superlinear finverse ETF OHLCV Close__Business-daily: 314607 windows, 9027/s
+superlinear finverse ETF OHLCV Close__Business-daily: 316673 windows, 7637/s
+superlinear finverse ETF OHLCV Close__Business-daily: 318954 windows, 8761/s
+superlinear finverse ETF OHLCV Close__Business-daily: 321062 windows, 9001/s
+superlinear finverse ETF OHLCV Close__Business-daily: 323245 windows, 8625/s
+superlinear finverse ETF OHLCV Close__Business-daily: 325354 windows, 7920/s
+superlinear finverse ETF OHLCV Close__Business-daily: 327464 windows, 8671/s
+superlinear finverse ETF OHLCV Close__Business-daily: 329705 windows, 8400/s
+superlinear finverse ETF OHLCV Close__Business-daily: 331773 windows, 9035/s
+superlinear finverse ETF OHLCV Close__Business-daily: 333987 windows, 8633/s
+superlinear finverse ETF OHLCV Close__Business-daily: 336247 windows, 9116/s
+superlinear finverse ETF OHLCV Close__Business-daily: 338437 windows, 9014/s
+superlinear finverse ETF OHLCV Close__Business-daily: 340579 windows, 8843/s
+superlinear finverse ETF OHLCV Close__Business-daily: 342751 windows, 8971/s
+superlinear finverse ETF OHLCV Close__Business-daily: 344985 windows, 8749/s
+superlinear finverse ETF OHLCV Close__Business-daily: 347150 windows, 8596/s
+superlinear finverse ETF OHLCV Close__Business-daily: 349445 windows, 9478/s
+superlinear finverse ETF OHLCV Close__Business-daily: 351674 windows, 9125/s
+superlinear finverse ETF OHLCV Close__Business-daily: 353910 windows, 8916/s
+superlinear finverse ETF OHLCV Close__Business-daily: 356019 windows, 9017/s
+superlinear finverse ETF OHLCV Close__Business-daily: 358129 windows, 9165/s
+superlinear finverse ETF OHLCV Close__Business-daily: 360322 windows, 8804/s
+superlinear finverse ETF OHLCV Close__Business-daily: 362523 windows, 8305/s
+superlinear finverse ETF OHLCV Close__Business-daily: 364651 windows, 8568/s
+superlinear finverse ETF OHLCV Close__Business-daily: 366826 windows, 8104/s
+superlinear finverse ETF OHLCV Close__Business-daily: 368940 windows, 8933/s
+superlinear finverse ETF OHLCV Close__Business-daily: 371151 windows, 8720/s
+superlinear finverse ETF OHLCV Close__Business-daily: 373235 windows, 8866/s
+superlinear finverse ETF OHLCV Close__Business-daily: 375285 windows, 8819/s
+superlinear finverse ETF OHLCV Close__Business-daily: 377442 windows, 9163/s
+superlinear finverse ETF OHLCV Close__Business-daily: 379585 windows, 8610/s
+superlinear finverse ETF OHLCV Close__Business-daily: 381692 windows, 8911/s
+superlinear finverse ETF OHLCV Close__Business-daily: 383917 windows, 9075/s
+superlinear finverse ETF OHLCV Close__Business-daily: 386210 windows, 8284/s
+superlinear finverse ETF OHLCV Close__Business-daily: 388325 windows, 9054/s
+superlinear finverse ETF OHLCV Close__Business-daily: 390496 windows, 9081/s
+superlinear finverse ETF OHLCV Close__Business-daily: 392733 windows, 9079/s
+superlinear finverse ETF OHLCV Close__Business-daily: 394848 windows, 9018/s
+superlinear finverse ETF OHLCV Close__Business-daily: 396958 windows, 8825/s
+superlinear finverse ETF OHLCV Close__Business-daily: 399179 windows, 8537/s
+superlinear finverse ETF OHLCV Close__Business-daily: 401251 windows, 8929/s
+superlinear finverse ETF OHLCV Close__Business-daily: 403363 windows, 8998/s
+superlinear finverse ETF OHLCV Close__Business-daily: 405653 windows, 8713/s
+superlinear finverse ETF OHLCV Close__Business-daily: 407913 windows, 8588/s
+superlinear finverse ETF OHLCV Close__Business-daily: 410109 windows, 8629/s
+superlinear finverse ETF OHLCV Close__Business-daily: 412379 windows, 9318/s
+superlinear finverse ETF OHLCV Close__Business-daily: 414557 windows, 8658/s
+superlinear finverse ETF OHLCV Close__Business-daily: 416667 windows, 8304/s
+superlinear finverse ETF OHLCV Close__Business-daily: 418730 windows, 8934/s
+superlinear finverse ETF OHLCV Close__Business-daily: 420985 windows, 9167/s
+superlinear finverse ETF OHLCV Close__Business-daily: 423196 windows, 9218/s
+superlinear finverse ETF OHLCV Close__Business-daily: 425245 windows, 8635/s
+superlinear finverse ETF OHLCV Close__Business-daily: 427423 windows, 8730/s
+superlinear finverse ETF OHLCV Close__Business-daily: 429529 windows, 8038/s
+superlinear finverse ETF OHLCV Close__Business-daily: 431584 windows, 8193/s
+superlinear finverse ETF OHLCV Close__Business-daily: 433636 windows, 8585/s
+superlinear finverse ETF OHLCV Close__Business-daily: 435873 windows, 9078/s
+superlinear finverse ETF OHLCV Close__Business-daily: 438051 windows, 8445/s
+superlinear finverse ETF OHLCV Close__Business-daily: 440101 windows, 8998/s
+superlinear finverse ETF OHLCV Close__Business-daily: 442396 windows, 9380/s
+superlinear finverse ETF OHLCV Close__Business-daily: 444666 windows, 9291/s
+superlinear finverse ETF OHLCV Close__Business-daily: 446888 windows, 8563/s
+superlinear finverse ETF OHLCV Close__Business-daily: 448998 windows, 8194/s
+superlinear finverse ETF OHLCV Close__Business-daily: 451082 windows, 8716/s
+superlinear finverse ETF OHLCV Close__Business-daily: 453255 windows, 8904/s
+superlinear finverse ETF OHLCV Close__Business-daily: 455405 windows, 8444/s
+superlinear finverse ETF OHLCV Close__Business-daily: 457496 windows, 8688/s
+superlinear finverse ETF OHLCV Close__Business-daily: 459544 windows, 9506/s
+superlinear finverse ETF OHLCV Close__Business-daily: 461593 windows, 9220/s
+superlinear finverse ETF OHLCV Close__Business-daily: 463779 windows, 9107/s
+superlinear finverse ETF OHLCV Close__Business-daily: 465865 windows, 9241/s
+superlinear finverse ETF OHLCV Close__Business-daily: 467975 windows, 8259/s
+superlinear finverse ETF OHLCV Close__Business-daily: 470023 windows, 9370/s
+superlinear finverse ETF OHLCV Close__Business-daily: 472146 windows, 8788/s
+superlinear finverse ETF OHLCV Close__Business-daily: 474296 windows, 8593/s
+superlinear finverse ETF OHLCV Close__Business-daily: 476494 windows, 8861/s
+superlinear finverse ETF OHLCV Close__Business-daily: 478695 windows, 8752/s
+superlinear finverse ETF OHLCV Close__Business-daily: done, 480349 new windows
+superlinear finverse Energy Activity__Monthly: done, 66 new windows
+superlinear finverse Equity OHLCV Close__Business-daily: 2109 windows, 9431/s
+superlinear finverse Equity OHLCV Close__Business-daily: 4237 windows, 9222/s
+superlinear finverse Equity OHLCV Close__Business-daily: 6346 windows, 9236/s
+superlinear finverse Equity OHLCV Close__Business-daily: 8430 windows, 9477/s
+superlinear finverse Equity OHLCV Close__Business-daily: 10601 windows, 9316/s
+superlinear finverse Equity OHLCV Close__Business-daily: 12691 windows, 9080/s
+superlinear finverse Equity OHLCV Close__Business-daily: 14772 windows, 9328/s
+superlinear finverse Equity OHLCV Close__Business-daily: 17007 windows, 9351/s
+superlinear finverse Equity OHLCV Close__Business-daily: 19239 windows, 9318/s
+superlinear finverse Equity OHLCV Close__Business-daily: 21438 windows, 9313/s
+superlinear finverse Equity OHLCV Close__Business-daily: 23680 windows, 9365/s
+superlinear finverse Equity OHLCV Close__Business-daily: 25852 windows, 9499/s
+superlinear finverse Equity OHLCV Close__Business-daily: 27901 windows, 9425/s
+superlinear finverse Equity OHLCV Close__Business-daily: 29994 windows, 9149/s
+superlinear finverse Equity OHLCV Close__Business-daily: 32166 windows, 9225/s
+superlinear finverse Equity OHLCV Close__Business-daily: 34275 windows, 9389/s
+superlinear finverse Equity OHLCV Close__Business-daily: 36327 windows, 9379/s
+superlinear finverse Equity OHLCV Close__Business-daily: 38375 windows, 9839/s
+superlinear finverse Equity OHLCV Close__Business-daily: 40547 windows, 9446/s
+superlinear finverse Equity OHLCV Close__Business-daily: 42690 windows, 9206/s
+superlinear finverse Equity OHLCV Close__Business-daily: 44739 windows, 9253/s
+superlinear finverse Equity OHLCV Close__Business-daily: 46861 windows, 9592/s
+superlinear finverse Equity OHLCV Close__Business-daily: 48970 windows, 9261/s
+superlinear finverse Equity OHLCV Close__Business-daily: 51203 windows, 9374/s
+superlinear finverse Equity OHLCV Close__Business-daily: 53279 windows, 9132/s
+superlinear finverse Equity OHLCV Close__Business-daily: 55511 windows, 9300/s
+superlinear finverse Equity OHLCV Close__Business-daily: 57688 windows, 9382/s
+superlinear finverse Equity OHLCV Close__Business-daily: 59983 windows, 9434/s
+superlinear finverse Equity OHLCV Close__Business-daily: 62153 windows, 9378/s
+superlinear finverse Equity OHLCV Close__Business-daily: 64263 windows, 9164/s
+superlinear finverse Equity OHLCV Close__Business-daily: 66425 windows, 9269/s
+superlinear finverse Equity OHLCV Close__Business-daily: 68657 windows, 9380/s
+superlinear finverse Equity OHLCV Close__Business-daily: 70905 windows, 9388/s
+superlinear finverse Equity OHLCV Close__Business-daily: 73137 windows, 9424/s
+superlinear finverse Equity OHLCV Close__Business-daily: 75307 windows, 9631/s
+superlinear finverse Equity OHLCV Close__Business-daily: 77602 windows, 9583/s
+superlinear finverse Equity OHLCV Close__Business-daily: 79712 windows, 9461/s
+superlinear finverse Equity OHLCV Close__Business-daily: 81944 windows, 9086/s
+superlinear finverse Equity OHLCV Close__Business-daily: 84052 windows, 8909/s
+superlinear finverse Equity OHLCV Close__Business-daily: 86262 windows, 9316/s
+superlinear finverse Equity OHLCV Close__Business-daily: 88398 windows, 9300/s
+superlinear finverse Equity OHLCV Close__Business-daily: 90682 windows, 9216/s
+superlinear finverse Equity OHLCV Close__Business-daily: 92859 windows, 9388/s
+superlinear finverse Equity OHLCV Close__Business-daily: 95091 windows, 9495/s
+superlinear finverse Equity OHLCV Close__Business-daily: 97200 windows, 9301/s
+superlinear finverse Equity OHLCV Close__Business-daily: 99310 windows, 9386/s
+superlinear finverse Equity OHLCV Close__Business-daily: 101422 windows, 9329/s
+superlinear finverse Equity OHLCV Close__Business-daily: 103654 windows, 9368/s
+superlinear finverse Equity OHLCV Close__Business-daily: 105827 windows, 9510/s
+superlinear finverse Equity OHLCV Close__Business-daily: 108118 windows, 9344/s
+superlinear finverse Equity OHLCV Close__Business-daily: 110291 windows, 9449/s
+superlinear finverse Equity OHLCV Close__Business-daily: 112400 windows, 9463/s
+superlinear finverse Equity OHLCV Close__Business-daily: 114510 windows, 9453/s
+superlinear finverse Equity OHLCV Close__Business-daily: 116742 windows, 9387/s
+superlinear finverse Equity OHLCV Close__Business-daily: 118804 windows, 9277/s
+superlinear finverse Equity OHLCV Close__Business-daily: 121037 windows, 9532/s
+superlinear finverse Equity OHLCV Close__Business-daily: 123269 windows, 9492/s
+superlinear finverse Equity OHLCV Close__Business-daily: 125564 windows, 9429/s
+superlinear finverse Equity OHLCV Close__Business-daily: 127800 windows, 9471/s
+superlinear finverse Equity OHLCV Close__Business-daily: 129890 windows, 9229/s
+superlinear finverse Equity OHLCV Close__Business-daily: 132105 windows, 9308/s
+superlinear finverse Equity OHLCV Close__Business-daily: 134337 windows, 9347/s
+superlinear finverse Equity OHLCV Close__Business-daily: 136632 windows, 9440/s
+superlinear finverse Equity OHLCV Close__Business-daily: 138682 windows, 9465/s
+superlinear finverse Equity OHLCV Close__Business-daily: 140888 windows, 9136/s
+superlinear finverse Equity OHLCV Close__Business-daily: 143122 windows, 9287/s
+superlinear finverse Equity OHLCV Close__Business-daily: 145354 windows, 9572/s
+superlinear finverse Equity OHLCV Close__Business-daily: 147516 windows, 9024/s
+superlinear finverse Equity OHLCV Close__Business-daily: 149658 windows, 9207/s
+superlinear finverse Equity OHLCV Close__Business-daily: 151893 windows, 9297/s
+superlinear finverse Equity OHLCV Close__Business-daily: 154188 windows, 9452/s
+superlinear finverse Equity OHLCV Close__Business-daily: 156423 windows, 9176/s
+superlinear finverse Equity OHLCV Close__Business-daily: 158593 windows, 9318/s
+superlinear finverse Equity OHLCV Close__Business-daily: 160702 windows, 9478/s
+superlinear finverse Equity OHLCV Close__Business-daily: 162846 windows, 9571/s
+superlinear finverse Equity OHLCV Close__Business-daily: 164933 windows, 9266/s
+superlinear finverse Equity OHLCV Close__Business-daily: 167069 windows, 9438/s
+superlinear finverse Equity OHLCV Close__Business-daily: 169179 windows, 9166/s
+superlinear finverse Equity OHLCV Close__Business-daily: 171449 windows, 9401/s
+superlinear finverse Equity OHLCV Close__Business-daily: 173686 windows, 9365/s
+superlinear finverse Equity OHLCV Close__Business-daily: 175935 windows, 9260/s
+superlinear finverse Equity OHLCV Close__Business-daily: 178107 windows, 9351/s
+superlinear finverse Equity OHLCV Close__Business-daily: 180279 windows, 9521/s
+superlinear finverse Equity OHLCV Close__Business-daily: 182486 windows, 9350/s
+superlinear finverse Equity OHLCV Close__Business-daily: 184720 windows, 9356/s
+superlinear finverse Equity OHLCV Close__Business-daily: 186891 windows, 9630/s
+superlinear finverse Equity OHLCV Close__Business-daily: 189000 windows, 9487/s
+superlinear finverse Equity OHLCV Close__Business-daily: 191218 windows, 9250/s
+superlinear finverse Equity OHLCV Close__Business-daily: 193275 windows, 9330/s
+superlinear finverse Equity OHLCV Close__Business-daily: 195510 windows, 9440/s
+superlinear finverse Equity OHLCV Close__Business-daily: 197742 windows, 9306/s
+superlinear finverse Equity OHLCV Close__Business-daily: 199874 windows, 9321/s
+superlinear finverse Equity OHLCV Close__Business-daily: 202023 windows, 8886/s
+superlinear finverse Equity OHLCV Close__Business-daily: 204220 windows, 9177/s
+superlinear finverse Equity OHLCV Close__Business-daily: 206458 windows, 9495/s
+superlinear finverse Equity OHLCV Close__Business-daily: 208584 windows, 9071/s
+superlinear finverse Equity OHLCV Close__Business-daily: 210633 windows, 9177/s
+superlinear finverse Equity OHLCV Close__Business-daily: 212805 windows, 9330/s
+superlinear finverse Equity OHLCV Close__Business-daily: 215100 windows, 9463/s
+superlinear finverse Equity OHLCV Close__Business-daily: 217148 windows, 10163/s
+superlinear finverse Equity OHLCV Close__Business-daily: 219443 windows, 9439/s
+superlinear finverse Equity OHLCV Close__Business-daily: 221678 windows, 9551/s
+superlinear finverse Equity OHLCV Close__Business-daily: 223787 windows, 9322/s
+superlinear finverse Equity OHLCV Close__Business-daily: 225897 windows, 9469/s
+superlinear finverse Equity OHLCV Close__Business-daily: 228167 windows, 9319/s
+superlinear finverse Equity OHLCV Close__Business-daily: 230276 windows, 9372/s
+superlinear finverse Equity OHLCV Close__Business-daily: 232379 windows, 9005/s
+superlinear finverse Equity OHLCV Close__Business-daily: 234652 windows, 9184/s
+superlinear finverse Equity OHLCV Close__Business-daily: 236795 windows, 9384/s
+superlinear finverse Equity OHLCV Close__Business-daily: 238905 windows, 9021/s
+superlinear finverse Equity OHLCV Close__Business-daily: 241014 windows, 9120/s
+superlinear finverse Equity OHLCV Close__Business-daily: 243139 windows, 9435/s
+superlinear finverse Equity OHLCV Close__Business-daily: 245249 windows, 9313/s
+superlinear finverse Equity OHLCV Close__Business-daily: 247350 windows, 9010/s
+superlinear finverse Equity OHLCV Close__Business-daily: 249478 windows, 9367/s
+superlinear finverse Equity OHLCV Close__Business-daily: 251587 windows, 8850/s
+superlinear finverse Equity OHLCV Close__Business-daily: 253696 windows, 9220/s
+superlinear finverse Equity OHLCV Close__Business-daily: 255928 windows, 9380/s
+superlinear finverse Equity OHLCV Close__Business-daily: 258196 windows, 9191/s
+superlinear finverse Equity OHLCV Close__Business-daily: 260244 windows, 9929/s
+superlinear finverse Equity OHLCV Close__Business-daily: 262415 windows, 9245/s
+superlinear finverse Equity OHLCV Close__Business-daily: 264582 windows, 9380/s
+superlinear finverse Equity OHLCV Close__Business-daily: 266732 windows, 9533/s
+superlinear finverse Equity OHLCV Close__Business-daily: 268841 windows, 9447/s
+superlinear finverse Equity OHLCV Close__Business-daily: 270941 windows, 9284/s
+superlinear finverse Equity OHLCV Close__Business-daily: 273173 windows, 9473/s
+superlinear finverse Equity OHLCV Close__Business-daily: 275345 windows, 9466/s
+superlinear finverse Equity OHLCV Close__Business-daily: 277527 windows, 9222/s
+superlinear finverse Equity OHLCV Close__Business-daily: 279699 windows, 9426/s
+superlinear finverse Equity OHLCV Close__Business-daily: 281932 windows, 9565/s
+superlinear finverse Equity OHLCV Close__Business-daily: 284095 windows, 8920/s
+superlinear finverse Equity OHLCV Close__Business-daily: 286202 windows, 9419/s
+superlinear finverse Equity OHLCV Close__Business-daily: 288255 windows, 9375/s
+superlinear finverse Equity OHLCV Close__Business-daily: 290364 windows, 9178/s
+superlinear finverse Equity OHLCV Close__Business-daily: 292480 windows, 9400/s
+superlinear finverse Equity OHLCV Close__Business-daily: 294760 windows, 9414/s
+superlinear finverse Equity OHLCV Close__Business-daily: 297003 windows, 9471/s
+superlinear finverse Equity OHLCV Close__Business-daily: 299235 windows, 9172/s
+superlinear finverse Equity OHLCV Close__Business-daily: 301344 windows, 9089/s
+superlinear finverse Equity OHLCV Close__Business-daily: 303453 windows, 9200/s
+superlinear finverse Equity OHLCV Close__Business-daily: 305563 windows, 9296/s
+superlinear finverse Equity OHLCV Close__Business-daily: 307796 windows, 9281/s
+superlinear finverse Equity OHLCV Close__Business-daily: 310067 windows, 9573/s
+superlinear finverse Equity OHLCV Close__Business-daily: 312176 windows, 9397/s
+superlinear finverse Equity OHLCV Close__Business-daily: 314226 windows, 9271/s
+superlinear finverse Equity OHLCV Close__Business-daily: 316275 windows, 9239/s
+superlinear finverse Equity OHLCV Close__Business-daily: 318323 windows, 9756/s
+superlinear finverse Equity OHLCV Close__Business-daily: 320420 windows, 9374/s
+superlinear finverse Equity OHLCV Close__Business-daily: 322530 windows, 9442/s
+superlinear finverse Equity OHLCV Close__Business-daily: 324713 windows, 9138/s
+superlinear finverse Equity OHLCV Close__Business-daily: 326885 windows, 9238/s
+superlinear finverse Equity OHLCV Close__Business-daily: 328964 windows, 9491/s
+superlinear finverse Equity OHLCV Close__Business-daily: 331136 windows, 9448/s
+superlinear finverse Equity OHLCV Close__Business-daily: 333228 windows, 9098/s
+superlinear finverse Equity OHLCV Close__Business-daily: 335455 windows, 9367/s
+superlinear finverse Equity OHLCV Close__Business-daily: 337565 windows, 9120/s
+superlinear finverse Equity OHLCV Close__Business-daily: 339735 windows, 9499/s
+superlinear finverse Equity OHLCV Close__Business-daily: 341845 windows, 9001/s
+superlinear finverse Equity OHLCV Close__Business-daily: 344077 windows, 9282/s
+superlinear finverse Equity OHLCV Close__Business-daily: 346239 windows, 9141/s
+superlinear finverse Equity OHLCV Close__Business-daily: 348471 windows, 9038/s
+superlinear finverse Equity OHLCV Close__Business-daily: 350582 windows, 9176/s
+superlinear finverse Equity OHLCV Close__Business-daily: 352692 windows, 9363/s
+superlinear finverse Equity OHLCV Close__Business-daily: 354844 windows, 9353/s
+superlinear finverse Equity OHLCV Close__Business-daily: 356892 windows, 9711/s
+superlinear finverse Equity OHLCV Close__Business-daily: 359007 windows, 9306/s
+superlinear finverse Equity OHLCV Close__Business-daily: 361200 windows, 9338/s
+superlinear finverse Equity OHLCV Close__Business-daily: 363347 windows, 9128/s
+superlinear finverse Equity OHLCV Close__Business-daily: 365426 windows, 9192/s
+superlinear finverse Equity OHLCV Close__Business-daily: 367721 windows, 9417/s
+superlinear finverse Equity OHLCV Close__Business-daily: 369830 windows, 9406/s
+superlinear finverse Equity OHLCV Close__Business-daily: 372000 windows, 9416/s
+superlinear finverse Equity OHLCV Close__Business-daily: 374231 windows, 9456/s
+superlinear finverse Equity OHLCV Close__Business-daily: 376450 windows, 8470/s
+superlinear finverse Equity OHLCV Close__Business-daily: 378745 windows, 9456/s
+superlinear finverse Equity OHLCV Close__Business-daily: 381040 windows, 9182/s
+superlinear finverse Equity OHLCV Close__Business-daily: 383091 windows, 9216/s
+superlinear finverse Equity OHLCV Close__Business-daily: 385324 windows, 9482/s
+superlinear finverse Equity OHLCV Close__Business-daily: 387494 windows, 9514/s
+superlinear finverse Equity OHLCV Close__Business-daily: 389730 windows, 9302/s
+superlinear finverse Equity OHLCV Close__Business-daily: 391838 windows, 9342/s
+superlinear finverse Equity OHLCV Close__Business-daily: 394004 windows, 8969/s
+superlinear finverse Equity OHLCV Close__Business-daily: 396149 windows, 9414/s
+superlinear finverse Equity OHLCV Close__Business-daily: 398258 windows, 9095/s
+superlinear finverse Equity OHLCV Close__Business-daily: 400367 windows, 9144/s
+superlinear finverse Equity OHLCV Close__Business-daily: 402540 windows, 8899/s
+superlinear finverse Equity OHLCV Close__Business-daily: 404792 windows, 9103/s
+superlinear finverse Equity OHLCV Close__Business-daily: 406964 windows, 9509/s
+superlinear finverse Equity OHLCV Close__Business-daily: 409077 windows, 8810/s
+superlinear finverse Equity OHLCV Close__Business-daily: 411161 windows, 9361/s
+superlinear finverse Equity OHLCV Close__Business-daily: 413395 windows, 9265/s
+superlinear finverse Equity OHLCV Close__Business-daily: 415545 windows, 9465/s
+superlinear finverse Equity OHLCV Close__Business-daily: 417717 windows, 9505/s
+superlinear finverse Equity OHLCV Close__Business-daily: 419810 windows, 9200/s
+superlinear finverse Equity OHLCV Close__Business-daily: 421922 windows, 9469/s
+superlinear finverse Equity OHLCV Close__Business-daily: 424094 windows, 9496/s
+superlinear finverse Equity OHLCV Close__Business-daily: 426266 windows, 9596/s
+superlinear finverse Equity OHLCV Close__Business-daily: 428316 windows, 9130/s
+superlinear finverse Equity OHLCV Close__Business-daily: 430571 windows, 9237/s
+superlinear finverse Equity OHLCV Close__Business-daily: 432805 windows, 9498/s
+superlinear finverse Equity OHLCV Close__Business-daily: 434917 windows, 9515/s
+superlinear finverse Equity OHLCV Close__Business-daily: 437087 windows, 9620/s
+superlinear finverse Equity OHLCV Close__Business-daily: 439271 windows, 9403/s
+superlinear finverse Equity OHLCV Close__Business-daily: 441319 windows, 10069/s
+superlinear finverse Equity OHLCV Close__Business-daily: 443415 windows, 9416/s
+superlinear finverse Equity OHLCV Close__Business-daily: 445540 windows, 9361/s
+superlinear finverse Equity OHLCV Close__Business-daily: 447835 windows, 9551/s
+superlinear finverse Equity OHLCV Close__Business-daily: 449944 windows, 9372/s
+superlinear finverse Equity OHLCV Close__Business-daily: 452178 windows, 9508/s
+superlinear finverse Equity OHLCV Close__Business-daily: 454412 windows, 9340/s
+superlinear finverse Equity OHLCV Close__Business-daily: 456461 windows, 9005/s
+superlinear finverse Equity OHLCV Close__Business-daily: 458608 windows, 9447/s
+superlinear finverse Equity OHLCV Close__Business-daily: 460842 windows, 9404/s
+superlinear finverse Equity OHLCV Close__Business-daily: 463076 windows, 9284/s
+superlinear finverse Equity OHLCV Close__Business-daily: 465309 windows, 9426/s
+superlinear finverse Equity OHLCV Close__Business-daily: 467546 windows, 9298/s
+superlinear finverse Equity OHLCV Close__Business-daily: 469768 windows, 9404/s
+superlinear finverse Equity OHLCV Close__Business-daily: 471940 windows, 9352/s
+superlinear finverse Equity OHLCV Close__Business-daily: 474175 windows, 9526/s
+superlinear finverse Equity OHLCV Close__Business-daily: 476278 windows, 9404/s
+superlinear finverse Equity OHLCV Close__Business-daily: 478469 windows, 9379/s
+superlinear finverse Equity OHLCV Close__Business-daily: 480639 windows, 9229/s
+superlinear finverse Equity OHLCV Close__Business-daily: 482749 windows, 9232/s
+superlinear finverse Equity OHLCV Close__Business-daily: 484858 windows, 9311/s
+superlinear finverse Equity OHLCV Close__Business-daily: 487093 windows, 9275/s
+superlinear finverse Equity OHLCV Close__Business-daily: 489202 windows, 9415/s
+superlinear finverse Equity OHLCV Close__Business-daily: 491251 windows, 9376/s
+superlinear finverse Equity OHLCV Close__Business-daily: 493490 windows, 9329/s
+superlinear finverse Equity OHLCV Close__Business-daily: 495542 windows, 9341/s
+superlinear finverse Equity OHLCV Close__Business-daily: 497690 windows, 9059/s
+superlinear finverse Equity OHLCV Close__Business-daily: 499800 windows, 9336/s
+superlinear finverse Equity OHLCV Close__Business-daily: 502095 windows, 9475/s
+superlinear finverse Equity OHLCV Close__Business-daily: 504268 windows, 9431/s
+superlinear finverse Equity OHLCV Close__Business-daily: 506438 windows, 9382/s
+superlinear finverse Equity OHLCV Close__Business-daily: 508528 windows, 9265/s
+superlinear finverse Equity OHLCV Close__Business-daily: 510787 windows, 9329/s
+superlinear finverse Equity OHLCV Close__Business-daily: 513082 windows, 9491/s
+superlinear finverse Equity OHLCV Close__Business-daily: 515177 windows, 9355/s
+superlinear finverse Equity OHLCV Close__Business-daily: 517382 windows, 9323/s
+superlinear finverse Equity OHLCV Close__Business-daily: 519615 windows, 9589/s
+superlinear finverse Equity OHLCV Close__Business-daily: 521887 windows, 9337/s
+superlinear finverse Equity OHLCV Close__Business-daily: 524132 windows, 9461/s
+superlinear finverse Equity OHLCV Close__Business-daily: 526366 windows, 9337/s
+superlinear finverse Equity OHLCV Close__Business-daily: 528601 windows, 9373/s
+superlinear finverse Equity OHLCV Close__Business-daily: 530711 windows, 9382/s
+superlinear finverse Equity OHLCV Close__Business-daily: 532844 windows, 9310/s
+superlinear finverse Equity OHLCV Close__Business-daily: 534956 windows, 9444/s
+superlinear finverse Equity OHLCV Close__Business-daily: 537188 windows, 9426/s
+superlinear finverse Equity OHLCV Close__Business-daily: 539297 windows, 9203/s
+superlinear finverse Equity OHLCV Close__Business-daily: 541516 windows, 9642/s
+superlinear finverse Equity OHLCV Close__Business-daily: 543776 windows, 9453/s
+superlinear finverse Equity OHLCV Close__Business-daily: 545973 windows, 9393/s
+superlinear finverse Equity OHLCV Close__Business-daily: 548112 windows, 9362/s
+superlinear finverse Equity OHLCV Close__Business-daily: 550172 windows, 9301/s
+superlinear finverse Equity OHLCV Close__Business-daily: 552221 windows, 9302/s
+superlinear finverse Equity OHLCV Close__Business-daily: 554295 windows, 9270/s
+superlinear finverse Equity OHLCV Close__Business-daily: 556404 windows, 9372/s
+superlinear finverse Equity OHLCV Close__Business-daily: 558659 windows, 9253/s
+superlinear finverse Equity OHLCV Close__Business-daily: 560708 windows, 9335/s
+superlinear finverse Equity OHLCV Close__Business-daily: 562757 windows, 9249/s
+superlinear finverse Equity OHLCV Close__Business-daily: 564816 windows, 9444/s
+superlinear finverse Equity OHLCV Close__Business-daily: 567048 windows, 9492/s
+superlinear finverse Equity OHLCV Close__Business-daily: 569157 windows, 9439/s
+superlinear finverse Equity OHLCV Close__Business-daily: 571374 windows, 9254/s
+superlinear finverse Equity OHLCV Close__Business-daily: 573500 windows, 9402/s
+superlinear finverse Equity OHLCV Close__Business-daily: 575609 windows, 9389/s
+superlinear finverse Equity OHLCV Close__Business-daily: 577719 windows, 9250/s
+superlinear finverse Equity OHLCV Close__Business-daily: 579828 windows, 9342/s
+superlinear finverse Equity OHLCV Close__Business-daily: 581968 windows, 9409/s
+superlinear finverse Equity OHLCV Close__Business-daily: 584078 windows, 9416/s
+superlinear finverse Equity OHLCV Close__Business-daily: 586187 windows, 9441/s
+superlinear finverse Equity OHLCV Close__Business-daily: 588298 windows, 9116/s
+superlinear finverse Equity OHLCV Close__Business-daily: 590402 windows, 9373/s
+superlinear finverse Equity OHLCV Close__Business-daily: 592697 windows, 9483/s
+superlinear finverse Equity OHLCV Close__Business-daily: 594747 windows, 9002/s
+superlinear finverse Equity OHLCV Close__Business-daily: 597042 windows, 9484/s
+superlinear finverse Equity OHLCV Close__Business-daily: 599275 windows, 9392/s
+superlinear finverse Equity OHLCV Close__Business-daily: 601504 windows, 9499/s
+superlinear finverse Equity OHLCV Close__Business-daily: 603614 windows, 9001/s
+superlinear finverse Equity OHLCV Close__Business-daily: 605663 windows, 9224/s
+superlinear finverse Equity OHLCV Close__Business-daily: 607922 windows, 9239/s
+superlinear finverse Equity OHLCV Close__Business-daily: 610146 windows, 9284/s
+superlinear finverse Equity OHLCV Close__Business-daily: 612239 windows, 8628/s
+superlinear finverse Equity OHLCV Close__Business-daily: 614348 windows, 9335/s
+superlinear finverse Equity OHLCV Close__Business-daily: 616580 windows, 9276/s
+superlinear finverse Equity OHLCV Close__Business-daily: 618750 windows, 9607/s
+superlinear finverse Equity OHLCV Close__Business-daily: 620812 windows, 9354/s
+superlinear finverse Equity OHLCV Close__Business-daily: 622921 windows, 9314/s
+superlinear finverse Equity OHLCV Close__Business-daily: 625156 windows, 9030/s
+superlinear finverse Equity OHLCV Close__Business-daily: 627266 windows, 9278/s
+superlinear finverse Equity OHLCV Close__Business-daily: 629499 windows, 9498/s
+superlinear finverse Equity OHLCV Close__Business-daily: 631660 windows, 9352/s
+superlinear finverse Equity OHLCV Close__Business-daily: 633892 windows, 9334/s
+superlinear finverse Equity OHLCV Close__Business-daily: 636064 windows, 9160/s
+superlinear finverse Equity OHLCV Close__Business-daily: 638174 windows, 9150/s
+superlinear finverse Equity OHLCV Close__Business-daily: 640469 windows, 9270/s
+superlinear finverse Equity OHLCV Close__Business-daily: 642627 windows, 9356/s
+superlinear finverse Equity OHLCV Close__Business-daily: 644799 windows, 9453/s
+superlinear finverse Equity OHLCV Close__Business-daily: 647039 windows, 9315/s
+superlinear finverse Equity OHLCV Close__Business-daily: 649334 windows, 9438/s
+superlinear finverse Equity OHLCV Close__Business-daily: 651443 windows, 9182/s
+superlinear finverse Equity OHLCV Close__Business-daily: 653676 windows, 9360/s
+superlinear finverse Equity OHLCV Close__Business-daily: 655855 windows, 9159/s
+superlinear finverse Equity OHLCV Close__Business-daily: 657929 windows, 9423/s
+superlinear finverse Equity OHLCV Close__Business-daily: 660074 windows, 9407/s
+superlinear finverse Equity OHLCV Close__Business-daily: 662309 windows, 9342/s
+superlinear finverse Equity OHLCV Close__Business-daily: 664579 windows, 9490/s
+superlinear finverse Equity OHLCV Close__Business-daily: 666752 windows, 9245/s
+superlinear finverse Equity OHLCV Close__Business-daily: 668923 windows, 9423/s
+superlinear finverse Equity OHLCV Close__Business-daily: 671111 windows, 9373/s
+superlinear finverse Equity OHLCV Close__Business-daily: 673406 windows, 9416/s
+superlinear finverse Equity OHLCV Close__Business-daily: 675455 windows, 9373/s
+superlinear finverse Equity OHLCV Close__Business-daily: 677687 windows, 8887/s
+superlinear finverse Equity OHLCV Close__Business-daily: 679923 windows, 9476/s
+superlinear finverse Equity OHLCV Close__Business-daily: 682159 windows, 9361/s
+superlinear finverse Equity OHLCV Close__Business-daily: 684233 windows, 9296/s
+superlinear finverse Equity OHLCV Close__Business-daily: 686465 windows, 9468/s
+superlinear finverse Equity OHLCV Close__Business-daily: 688575 windows, 9149/s
+superlinear finverse Equity OHLCV Close__Business-daily: 690684 windows, 9166/s
+superlinear finverse Equity OHLCV Close__Business-daily: 692970 windows, 9306/s
+superlinear finverse Equity OHLCV Close__Business-daily: 695206 windows, 9171/s
+superlinear finverse Equity OHLCV Close__Business-daily: 697378 windows, 9288/s
+superlinear finverse Equity OHLCV Close__Business-daily: 699665 windows, 9422/s
+superlinear finverse Equity OHLCV Close__Business-daily: 701776 windows, 9411/s
+superlinear finverse Equity OHLCV Close__Business-daily: 703885 windows, 9255/s
+superlinear finverse Equity OHLCV Close__Business-daily: 705935 windows, 9354/s
+superlinear finverse Equity OHLCV Close__Business-daily: 708126 windows, 9390/s
+superlinear finverse Equity OHLCV Close__Business-daily: 710298 windows, 9389/s
+superlinear finverse Equity OHLCV Close__Business-daily: 712495 windows, 9479/s
+superlinear finverse Equity OHLCV Close__Business-daily: 714728 windows, 9237/s
+superlinear finverse Equity OHLCV Close__Business-daily: 716784 windows, 8918/s
+superlinear finverse Equity OHLCV Close__Business-daily: 719016 windows, 9171/s
+superlinear finverse Equity OHLCV Close__Business-daily: 721188 windows, 9339/s
+superlinear finverse Equity OHLCV Close__Business-daily: 723430 windows, 9326/s
+superlinear finverse Equity OHLCV Close__Business-daily: 725541 windows, 9214/s
+superlinear finverse Equity OHLCV Close__Business-daily: 727775 windows, 9453/s
+superlinear finverse Equity OHLCV Close__Business-daily: 730021 windows, 9306/s
+superlinear finverse Equity OHLCV Close__Business-daily: 732284 windows, 9137/s
+superlinear finverse Equity OHLCV Close__Business-daily: 734393 windows, 9218/s
+superlinear finverse Equity OHLCV Close__Business-daily: 736688 windows, 9399/s
+superlinear finverse Equity OHLCV Close__Business-daily: 738894 windows, 9093/s
+superlinear finverse Equity OHLCV Close__Business-daily: 741076 windows, 9547/s
+superlinear finverse Equity OHLCV Close__Business-daily: 743246 windows, 9232/s
+superlinear finverse Equity OHLCV Close__Business-daily: 745416 windows, 9392/s
+superlinear finverse Equity OHLCV Close__Business-daily: 747660 windows, 9435/s
+superlinear finverse Equity OHLCV Close__Business-daily: 749765 windows, 9274/s
+superlinear finverse Equity OHLCV Close__Business-daily: 751813 windows, 9979/s
+superlinear finverse Equity OHLCV Close__Business-daily: 753871 windows, 9454/s
+superlinear finverse Equity OHLCV Close__Business-daily: 756166 windows, 8505/s
+superlinear finverse Equity OHLCV Close__Business-daily: 758214 windows, 10011/s
+superlinear finverse Equity OHLCV Close__Business-daily: 760509 windows, 9437/s
+superlinear finverse Equity OHLCV Close__Business-daily: 762619 windows, 9349/s
+superlinear finverse Equity OHLCV Close__Business-daily: 764729 windows, 9266/s
+superlinear finverse Equity OHLCV Close__Business-daily: 766906 windows, 9245/s
+superlinear finverse Equity OHLCV Close__Business-daily: 769138 windows, 9575/s
+superlinear finverse Equity OHLCV Close__Business-daily: 771433 windows, 9025/s
+superlinear finverse Equity OHLCV Close__Business-daily: 773728 windows, 9524/s
+superlinear finverse Equity OHLCV Close__Business-daily: 775777 windows, 8883/s
+superlinear finverse Equity OHLCV Close__Business-daily: 777951 windows, 9445/s
+superlinear finverse Equity OHLCV Close__Business-daily: 780072 windows, 9279/s
+superlinear finverse Equity OHLCV Close__Business-daily: 782131 windows, 9433/s
+superlinear finverse Equity OHLCV Close__Business-daily: 784304 windows, 9446/s
+superlinear finverse Equity OHLCV Close__Business-daily: 786359 windows, 9290/s
+superlinear finverse Equity OHLCV Close__Business-daily: 788592 windows, 9438/s
+superlinear finverse Equity OHLCV Close__Business-daily: 790641 windows, 9426/s
+superlinear finverse Equity OHLCV Close__Business-daily: 792873 windows, 9530/s
+superlinear finverse Equity OHLCV Close__Business-daily: 795045 windows, 9494/s
+superlinear finverse Equity OHLCV Close__Business-daily: 797279 windows, 9496/s
+superlinear finverse Equity OHLCV Close__Business-daily: 799328 windows, 9323/s
+superlinear finverse Equity OHLCV Close__Business-daily: 801379 windows, 9359/s
+superlinear finverse Equity OHLCV Close__Business-daily: 803674 windows, 9536/s
+superlinear finverse Equity OHLCV Close__Business-daily: 805969 windows, 9456/s
+superlinear finverse Equity OHLCV Close__Business-daily: 808081 windows, 9270/s
+superlinear finverse Equity OHLCV Close__Business-daily: 810340 windows, 9394/s
+superlinear finverse Equity OHLCV Close__Business-daily: 812475 windows, 9343/s
+superlinear finverse Equity OHLCV Close__Business-daily: 814591 windows, 9210/s
+superlinear finverse Equity OHLCV Close__Business-daily: 816886 windows, 9646/s
+superlinear finverse Equity OHLCV Close__Business-daily: 819038 windows, 9401/s
+superlinear finverse Equity OHLCV Close__Business-daily: 821086 windows, 9948/s
+superlinear finverse Equity OHLCV Close__Business-daily: 823320 windows, 9374/s
+superlinear finverse Equity OHLCV Close__Business-daily: 825421 windows, 9428/s
+superlinear finverse Equity OHLCV Close__Business-daily: 827506 windows, 9475/s
+superlinear finverse Equity OHLCV Close__Business-daily: 829689 windows, 9323/s
+superlinear finverse Equity OHLCV Close__Business-daily: 831867 windows, 9403/s
+superlinear finverse Equity OHLCV Close__Business-daily: 833977 windows, 9377/s
+superlinear finverse Equity OHLCV Close__Business-daily: 836078 windows, 9518/s
+superlinear finverse Equity OHLCV Close__Business-daily: 838128 windows, 9472/s
+superlinear finverse Equity OHLCV Close__Business-daily: 840241 windows, 9192/s
+superlinear finverse Equity OHLCV Close__Business-daily: 842310 windows, 9189/s
+superlinear finverse Equity OHLCV Close__Business-daily: 844542 windows, 9168/s
+superlinear finverse Equity OHLCV Close__Business-daily: 846774 windows, 9465/s
+superlinear finverse Equity OHLCV Close__Business-daily: 849018 windows, 9349/s
+superlinear finverse Equity OHLCV Close__Business-daily: 851165 windows, 9583/s
+superlinear finverse Equity OHLCV Close__Business-daily: 853384 windows, 9560/s
+superlinear finverse Equity OHLCV Close__Business-daily: 855492 windows, 9482/s
+superlinear finverse Equity OHLCV Close__Business-daily: 857727 windows, 9388/s
+superlinear finverse Equity OHLCV Close__Business-daily: 859836 windows, 8918/s
+superlinear finverse Equity OHLCV Close__Business-daily: 862073 windows, 9433/s
+superlinear finverse Equity OHLCV Close__Business-daily: 864200 windows, 8987/s
+superlinear finverse Equity OHLCV Close__Business-daily: 866250 windows, 9305/s
+superlinear finverse Equity OHLCV Close__Business-daily: 868545 windows, 9487/s
+superlinear finverse Equity OHLCV Close__Business-daily: 870715 windows, 9289/s
+superlinear finverse Equity OHLCV Close__Business-daily: 872839 windows, 9334/s
+superlinear finverse Equity OHLCV Close__Business-daily: 875065 windows, 9394/s
+superlinear finverse Equity OHLCV Close__Business-daily: 877188 windows, 9248/s
+superlinear finverse Equity OHLCV Close__Business-daily: 879273 windows, 9182/s
+superlinear finverse Equity OHLCV Close__Business-daily: 881508 windows, 9432/s
+superlinear finverse Equity OHLCV Close__Business-daily: 883617 windows, 9401/s
+superlinear finverse Equity OHLCV Close__Business-daily: 885906 windows, 9303/s
+superlinear finverse Equity OHLCV Close__Business-daily: 888014 windows, 9392/s
+superlinear finverse Equity OHLCV Close__Business-daily: 890134 windows, 9234/s
+superlinear finverse Equity OHLCV Close__Business-daily: 892235 windows, 9222/s
+superlinear finverse Equity OHLCV Close__Business-daily: 894499 windows, 8801/s
+superlinear finverse Equity OHLCV Close__Business-daily: 896548 windows, 8851/s
+superlinear finverse Equity OHLCV Close__Business-daily: 898719 windows, 9361/s
+superlinear finverse Equity OHLCV Close__Business-daily: 900828 windows, 9147/s
+superlinear finverse Equity OHLCV Close__Business-daily: 903000 windows, 9446/s
+superlinear finverse Equity OHLCV Close__Business-daily: 905110 windows, 9077/s
+superlinear finverse Equity OHLCV Close__Business-daily: 907180 windows, 9260/s
+superlinear finverse Equity OHLCV Close__Business-daily: 909364 windows, 9093/s
+superlinear finverse Equity OHLCV Close__Business-daily: 911452 windows, 9339/s
+superlinear finverse Equity OHLCV Close__Business-daily: 913747 windows, 9532/s
+superlinear finverse Equity OHLCV Close__Business-daily: 916042 windows, 9407/s
+superlinear finverse Equity OHLCV Close__Business-daily: 918240 windows, 9577/s
+superlinear finverse Equity OHLCV Close__Business-daily: 920503 windows, 9424/s
+superlinear finverse Equity OHLCV Close__Business-daily: 922696 windows, 9353/s
+superlinear finverse Equity OHLCV Close__Business-daily: 924868 windows, 9667/s
+superlinear finverse Equity OHLCV Close__Business-daily: 926972 windows, 9251/s
+superlinear finverse Equity OHLCV Close__Business-daily: 929073 windows, 9346/s
+superlinear finverse Equity OHLCV Close__Business-daily: 931295 windows, 9464/s
+superlinear finverse Equity OHLCV Close__Business-daily: 933467 windows, 9151/s
+superlinear finverse Equity OHLCV Close__Business-daily: 935548 windows, 9372/s
+superlinear finverse Equity OHLCV Close__Business-daily: 937799 windows, 9276/s
+superlinear finverse Equity OHLCV Close__Business-daily: 939879 windows, 9139/s
+superlinear finverse Equity OHLCV Close__Business-daily: 942021 windows, 9372/s
+superlinear finverse Equity OHLCV Close__Business-daily: 944255 windows, 9597/s
+superlinear finverse Equity OHLCV Close__Business-daily: 946427 windows, 9361/s
+superlinear finverse Equity OHLCV Close__Business-daily: 948659 windows, 9254/s
+superlinear finverse Equity OHLCV Close__Business-daily: 950768 windows, 9196/s
+superlinear finverse Equity OHLCV Close__Business-daily: 953000 windows, 9507/s
+superlinear finverse Equity OHLCV Close__Business-daily: 955235 windows, 9473/s
+superlinear finverse Equity OHLCV Close__Business-daily: 957345 windows, 9435/s
+superlinear finverse Equity OHLCV Close__Business-daily: 959640 windows, 9609/s
+superlinear finverse Equity OHLCV Close__Business-daily: 961935 windows, 9501/s
+superlinear finverse Equity OHLCV Close__Business-daily: 964018 windows, 9312/s
+superlinear finverse Equity OHLCV Close__Business-daily: 966208 windows, 9600/s
+superlinear finverse Equity OHLCV Close__Business-daily: 968441 windows, 9516/s
+superlinear finverse Equity OHLCV Close__Business-daily: 970736 windows, 9316/s
+superlinear finverse Equity OHLCV Close__Business-daily: 973031 windows, 9145/s
+superlinear finverse Equity OHLCV Close__Business-daily: 975326 windows, 9478/s
+superlinear finverse Equity OHLCV Close__Business-daily: 977498 windows, 9164/s
+superlinear finverse Equity OHLCV Close__Business-daily: 979730 windows, 9214/s
+superlinear finverse Equity OHLCV Close__Business-daily: 981965 windows, 9550/s
+superlinear finverse Equity OHLCV Close__Business-daily: 984181 windows, 8966/s
+superlinear finverse Equity OHLCV Close__Business-daily: 986292 windows, 9430/s
+superlinear finverse Equity OHLCV Close__Business-daily: 988385 windows, 9297/s
+superlinear finverse Equity OHLCV Close__Business-daily: 990559 windows, 9343/s
+superlinear finverse Equity OHLCV Close__Business-daily: 992671 windows, 9446/s
+superlinear finverse Equity OHLCV Close__Business-daily: 994761 windows, 9338/s
+superlinear finverse Equity OHLCV Close__Business-daily: 996849 windows, 9057/s
+superlinear finverse Equity OHLCV Close__Business-daily: 999081 windows, 9302/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1001314 windows, 9420/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1003364 windows, 9214/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1005474 windows, 9157/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1007610 windows, 9496/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1009681 windows, 9400/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1011731 windows, 9376/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1013833 windows, 9097/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1015885 windows, 9139/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1017994 windows, 9374/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1020105 windows, 9528/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1022400 windows, 9442/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1024465 windows, 9292/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1026748 windows, 9475/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1028857 windows, 9405/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1031089 windows, 9279/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1033181 windows, 9367/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1035414 windows, 9369/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1037497 windows, 9243/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1039711 windows, 9454/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1041883 windows, 9550/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1043932 windows, 9273/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1046227 windows, 8863/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1048459 windows, 9372/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1050631 windows, 9412/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1052741 windows, 9266/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1054975 windows, 9192/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1057087 windows, 9184/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1059321 windows, 9025/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1061553 windows, 9203/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1063615 windows, 9325/s
+superlinear finverse Equity OHLCV Close__Business-daily: 1065890 windows, 9481/s
+superlinear finverse Equity OHLCV Close__Business-daily: done, 1067874 new windows
+superlinear finverse External__Monthly: done, 72 new windows
+superlinear finverse External__Quarterly: done, 12 new windows
+superlinear finverse FDI Flows__Annual: done, 1 new windows
+superlinear finverse FDI Flows__Quarterly: done, 4 new windows
+superlinear finverse FX Pair__Business-daily: 2214 windows, 8017/s
+superlinear finverse FX Pair__Business-daily: 4428 windows, 7698/s
+superlinear finverse FX Pair__Business-daily: done, 5166 new windows
+superlinear finverse Financial Flows__Quarterly: done, 4 new windows
+superlinear finverse Fiscal__Annual: done, 2 new windows
+superlinear finverse Fiscal__Monthly: done, 12 new windows
+superlinear finverse Fiscal__Quarterly: done, 4 new windows
+superlinear finverse Forward Inflation__Business-daily: done, 247 new windows
+superlinear finverse Freight__Monthly: done, 12 new windows
+superlinear finverse Future Front__Business-daily: 2235 windows, 9163/s
+superlinear finverse Future Front__Business-daily: 4285 windows, 8888/s
+superlinear finverse Future Front__Business-daily: 6520 windows, 9166/s
+superlinear finverse Future Front__Business-daily: done, 6520 new windows
+superlinear finverse GDP__Quarterly: done, 8 new windows
+superlinear finverse Housing Price__Monthly: done, 120 new windows
+superlinear finverse Housing__Monthly: done, 36 new windows
+superlinear finverse Implied Volatility__Business-daily: 2107 windows, 9151/s
+superlinear finverse Implied Volatility__Business-daily: done, 2107 new windows
+superlinear finverse Income__Monthly: done, 36 new windows
+superlinear finverse Industrial Production by Industry__Monthly: done, 336 new windows
+superlinear finverse Inflation Expectation__Monthly: done, 84 new windows
+superlinear finverse Inflation__Monthly: done, 108 new windows
+superlinear finverse International Investment Position__Annual: done, 1 new windows
+superlinear finverse International Investment Position__Quarterly: done, 20 new windows
+superlinear finverse Inventory Stock__Weekly: done, 371 new windows
+superlinear finverse Inventory__Monthly: done, 84 new windows
+superlinear finverse Labor by Industry__Monthly: done, 192 new windows
+superlinear finverse Labor__Monthly: done, 168 new windows
+superlinear finverse Money Market__Business-daily: done, 1796 new windows
+superlinear finverse Money__Monthly: done, 60 new windows
+superlinear finverse Mortgage Rate__Weekly: done, 145 new windows
+superlinear finverse Net Income__Quarterly: 2048 windows, 7932/s
+superlinear finverse Net Income__Quarterly: 4097 windows, 7419/s
+superlinear finverse Net Income__Quarterly: 6146 windows, 7595/s
+superlinear finverse Net Income__Quarterly: done, 7532 new windows
+superlinear finverse Operating Income__Quarterly: 2050 windows, 7475/s
+superlinear finverse Operating Income__Quarterly: 4100 windows, 7620/s
+superlinear finverse Operating Income__Quarterly: 6148 windows, 7942/s
+superlinear finverse Operating Income__Quarterly: done, 6299 new windows
+superlinear finverse Portfolio Flows__Quarterly: done, 28 new windows
+superlinear finverse Productivity__Quarterly: done, 12 new windows
+superlinear finverse Regional Fed__Monthly: done, 24 new windows
+superlinear finverse Regional Index__Business-daily: done, 496 new windows
+superlinear finverse Revenue__Quarterly: 2049 windows, 7151/s
+superlinear finverse Revenue__Quarterly: 4097 windows, 7711/s
+superlinear finverse Revenue__Quarterly: done, 5548 new windows
+superlinear finverse Saving__Monthly: done, 12 new windows
+superlinear finverse Sentiment__Monthly: done, 36 new windows
+superlinear finverse Spending__Monthly: done, 72 new windows
+superlinear finverse Stress__Monthly: done, 12 new windows
+superlinear finverse TIC Flows__Quarterly: done, 16 new windows
+superlinear finverse TIPS Yield__Business-daily: done, 988 new windows
+superlinear finverse Term Spread__Business-daily: done, 494 new windows
+superlinear finverse Treasury Yield__Business-daily: 2223 windows, 9557/s
+superlinear finverse Treasury Yield__Business-daily: done, 2717 new windows
+superlinear finverse US Equity Index__Business-daily: 2232 windows, 7832/s
+superlinear finverse US Equity Index__Business-daily: done, 2232 new windows
+superlinear finverse: finished, 1700019 new windows

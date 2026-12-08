@@ -1,0 +1,13 @@
+23:17:07 forecasting
+23:35:46 forecasting
+==> logs/finverse_lgfull_superlinear.log <==
+superlinear finverse_lgfull: finished, 0 new windows
+
+==> logs/finverse_lgfull_laptop_exaone.log <==
+exaone finverse_lgfull_laptop: finished, 6458185 new windows
+05:57:21 scoring Super-Linear
+05:57:21 convert superlinear
+finverse_lgfull/superlinear: 75 files, 12914902 forecasts
+05:58:48 evaluate superlinear
+06:03:09 done superlinear (exit 0)
+06:03:09 LAPTOP_DONE

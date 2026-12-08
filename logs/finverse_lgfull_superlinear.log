@@ -1,0 +1,86 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Creating complementary expert 0
+Creating complementary expert 1
+Creating complementary expert 2
+Creating complementary expert 3
+Creating complementary expert 4
+Creating complementary expert 5
+Creating complementary expert 6
+Creating complementary expert 7
+Creating complementary expert 8
+Creating complementary expert 9
+Creating complementary expert 10
+Creating complementary expert 11
+Experts: dict_keys(['mean', 'naive', '1/4', '1/6', '1/7', '1/8', '1/12', '1/14', '1/16', '1/21', '1/24', '1/28', '1/30', '1/32', '1/36', '1/42', '1/48', '1/52', '1/56', '1/60', '1/72', '1/84', '1/90', '1/96', '1/120', '1/144', '1/168', '1/180', '1/224', '1/252', '1/288', '1/336', '1/365', '1/504', '1/672', '1/1008', '1/1440', '1/2016', '1/3600', 'comp_0', 'comp_1', 'comp_2', 'comp_3', 'comp_4', 'comp_5', 'comp_6', 'comp_7', 'comp_8', 'comp_9', 'comp_10', 'comp_11'])
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 65098.62it/s]
+superlinear finverse_lgfull Activity__Monthly: done, 0 new windows
+superlinear finverse_lgfull Balance Sheet__Quarterly: done, 0 new windows
+superlinear finverse_lgfull Banking__Monthly: done, 0 new windows
+superlinear finverse_lgfull Bond Total Return Index__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Breakeven__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Breakeven__Monthly: done, 0 new windows
+superlinear finverse_lgfull Capacity Utilization by Industry__Monthly: done, 0 new windows
+superlinear finverse_lgfull Cash Flow__Quarterly: done, 0 new windows
+superlinear finverse_lgfull Commodity ETF Broad__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Commodity ETF Single__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Commodity ETF Thematic__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Commodity Spot Bdaily__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Commodity Spot Monthly__Monthly: done, 0 new windows
+superlinear finverse_lgfull Corporate Yield__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Corporate Yield__Monthly: done, 0 new windows
+superlinear finverse_lgfull Country Index__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Credit Spread__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Credit__Monthly: done, 0 new windows
+superlinear finverse_lgfull Crypto Pair Close (Top 100)__Daily: done, 0 new windows
+superlinear finverse_lgfull Current Account__Quarterly: done, 0 new windows
+superlinear finverse_lgfull EPS Basic__Quarterly: done, 0 new windows
+superlinear finverse_lgfull EPS Diluted__Quarterly: done, 0 new windows
+superlinear finverse_lgfull ETF OHLCV Close__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Energy Activity__Monthly: done, 0 new windows
+superlinear finverse_lgfull Equity OHLCV Close__Business-daily: done, 0 new windows
+superlinear finverse_lgfull External__Monthly: done, 0 new windows
+superlinear finverse_lgfull External__Quarterly: done, 0 new windows
+superlinear finverse_lgfull FDI Flows__Annual: done, 0 new windows
+superlinear finverse_lgfull FDI Flows__Quarterly: done, 0 new windows
+superlinear finverse_lgfull FX Pair__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Financial Flows__Quarterly: done, 0 new windows
+superlinear finverse_lgfull Fiscal__Annual: done, 0 new windows
+superlinear finverse_lgfull Fiscal__Monthly: done, 0 new windows
+superlinear finverse_lgfull Fiscal__Quarterly: done, 0 new windows
+superlinear finverse_lgfull Forward Inflation__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Freight__Monthly: done, 0 new windows
+superlinear finverse_lgfull Future Front__Business-daily: done, 0 new windows
+superlinear finverse_lgfull GDP__Quarterly: done, 0 new windows
+superlinear finverse_lgfull Housing Price__Monthly: done, 0 new windows
+superlinear finverse_lgfull Housing__Monthly: done, 0 new windows
+superlinear finverse_lgfull Implied Volatility__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Income__Monthly: done, 0 new windows
+superlinear finverse_lgfull Industrial Production by Industry__Monthly: done, 0 new windows
+superlinear finverse_lgfull Inflation Expectation__Monthly: done, 0 new windows
+superlinear finverse_lgfull Inflation__Monthly: done, 0 new windows
+superlinear finverse_lgfull International Investment Position__Annual: done, 0 new windows
+superlinear finverse_lgfull International Investment Position__Quarterly: done, 0 new windows
+superlinear finverse_lgfull Inventory Stock__Weekly: done, 0 new windows
+superlinear finverse_lgfull Inventory__Monthly: done, 0 new windows
+superlinear finverse_lgfull Labor by Industry__Monthly: done, 0 new windows
+superlinear finverse_lgfull Labor__Monthly: done, 0 new windows
+superlinear finverse_lgfull Money Market__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Money__Monthly: done, 0 new windows
+superlinear finverse_lgfull Mortgage Rate__Weekly: done, 0 new windows
+superlinear finverse_lgfull Net Income__Quarterly: done, 0 new windows
+superlinear finverse_lgfull Operating Income__Quarterly: done, 0 new windows
+superlinear finverse_lgfull Portfolio Flows__Quarterly: done, 0 new windows
+superlinear finverse_lgfull Productivity__Quarterly: done, 0 new windows
+superlinear finverse_lgfull Regional Fed__Monthly: done, 0 new windows
+superlinear finverse_lgfull Regional Index__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Revenue__Quarterly: done, 0 new windows
+superlinear finverse_lgfull Saving__Monthly: done, 0 new windows
+superlinear finverse_lgfull Sentiment__Monthly: done, 0 new windows
+superlinear finverse_lgfull Spending__Monthly: done, 0 new windows
+superlinear finverse_lgfull Stress__Monthly: done, 0 new windows
+superlinear finverse_lgfull TIC Flows__Quarterly: done, 0 new windows
+superlinear finverse_lgfull TIPS Yield__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Term Spread__Business-daily: done, 0 new windows
+superlinear finverse_lgfull Treasury Yield__Business-daily: done, 0 new windows
+superlinear finverse_lgfull US Equity Index__Business-daily: done, 0 new windows
+superlinear finverse_lgfull: finished, 0 new windows
