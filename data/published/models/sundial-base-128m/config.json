@@ -1,0 +1,8 @@
+{
+  "model": "sundial-base-128m",
+  "model_type": "pretrained",
+  "model_size": "128M",
+  "submit_time": "2025-05-13",
+  "model_link": "https://huggingface.co/thuml/sundial-base-128m",
+  "org": "Tsinghua University"
+}

@@ -1,0 +1,356 @@
+% EXAONE Finance 1.0: independent test of the technical report's claims.
+% Build:  pdflatex REPORT.tex  (twice, for the table of contents and cross-references)
+% Needs plots/*.png (make_plots.py) and tables/*.tex (scripts/make_latex_tables.py). Standard TeX Live packages only.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[table]{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black,citecolor=blue!50!black]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\renewcommand{\arraystretch}{1.12}
+\setlist{itemsep=0.15em,topsep=0.3em}
+\graphicspath{{plots/}}
+
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\figfull}[3]{%
+  \begin{figure}[H]\centering
+    \includegraphics[width=\textwidth]{#1}
+    \caption{#2}\label{#3}
+  \end{figure}}
+
+\title{\textbf{EXAONE Finance 1.0: an independent test of the technical report's claims}\\[0.3em]
+\large Zero-shot forecasts on public daily market data, baselines, bootstrap intervals, and LG's own published rankings}
+\author{Independent evaluation}
+\date{Report date: 22 November 2026}
+
+\begin{document}
+\maketitle
+\tableofcontents
+\newpage
+
+%==========================================================================================================
+\section{Summary}
+
+We tested the technical report of EXAONE Finance 1.0 (arXiv:2609.04239) in three ways: (i) we ran the released checkpoint, unmodified, on a panel of 761 real public daily series and scored it with a FinVerse-style protocol; (ii) we ran two baselines, TiRex and Chronos-Bolt-base, on identical windows; (iii) we re-aggregated LG's own published per-cell results for 45 models from the public FinVerse leaderboard. Every claim in the report was classified as supported, contradicted, or untestable, with numbers. All confidence intervals are 95\% block-bootstrap intervals (resampling unit: origin month).
+
+\paragraph{Bottom line.} On our public-data panel EXAONE Finance runs well (fast, small memory, no NaN outputs, tolerant of gaps), but it does \textbf{not} show the accuracy leadership the report claims, and its quantile bands are \textbf{too narrow} beyond a one-week horizon.
+\begin{itemize}
+  \item Against TiRex and Chronos-Bolt-base on identical windows, EXAONE has the \emph{worst} point error at every horizon (RelMAE worse than TiRex by 0.04 to 0.18, intervals exclude 0), a hit rate of about 0.50 on forward change, and a forward information coefficient (IC) near 0, like the baselines (Tables~\ref{tab:ci-forward}, \ref{tab:perdataset}).
+  \item The paper-style change target (Eq.~11, base $x(t-h)$) mostly contains known history. Plain momentum scores IC 0.59 to 0.67 and hit rate 0.72 to 0.77, and EXAONE is \emph{below} momentum on both (IC gap $-0.07$ to $-0.19$, intervals exclude 0; Table~\ref{tab:ci-paper}).
+  \item The "\#1 of 44 models" headline cannot be tested on our own data: the FinVerse series and 41 of the 44 models are unavailable to us. LG's \emph{published} per-cell results do show EXAONE first in all three tiers, but with a thin margin over the TiRex family and an unstable position when the evaluated categories are resampled (Section~\ref{sec:published}).
+  \item At a one-week horizon EXAONE's intervals are close to nominal (80\% interval covers 78\%); at one year they cover 52\% (Table~\ref{tab:ci-full}, Figures~\ref{fig:cal-exaone}--\ref{fig:cov-exaone}).
+\end{itemize}
+
+\begin{table}[H]\centering\small
+\begin{tabular}{p{4.2cm}p{10.3cm}}
+\toprule
+Verdict & Claims \\
+\midrule
+Contradicted (on our setup) & A1 (\#1 in Tier 1), A2 (\#1 in Tier 2), A5 (top-3 in 10 of 11 scope--tier panels; by analogy), D2 (``well calibrated'' beyond $h=5$) \\
+Not supported / inconclusive & A3 (Tier 3), A6 (beats larger models; our models only), C3 (skill sense), C4 \\
+Supported & B1 (weakly), B2, B3 (parameter count), C1, C6, D1 (shape; rare crossings found) \\
+Partly & C2, B4 (our numbers only; the report gives none) \\
+Cannot test on our data & A4, A7, A8, C5, D3 \\
+Testable only from LG's published numbers & A1, A4, A5, A6 (Section~\ref{sec:published}): reproduced there, with a thin margin and an unstable \#1 \\
+\bottomrule
+\end{tabular}
+\caption{Verdicts by claim. Claim numbers refer to \code{claims.md}: A accuracy, B efficiency, C robustness, D probabilistic.}
+\end{table}
+
+%==========================================================================================================
+\section{What EXAONE Finance is}
+
+\begin{table}[H]\centering\small
+\begin{tabular}{p{3.2cm}p{12.3cm}}
+\toprule
+Item & Value \\
+\midrule
+Paper & EXAONE Finance 1.0 technical report, arXiv:2609.04239 \\
+Weights & \code{LG-AI-Research/EXAONE-Finance-1.0}, 772 MB, non-commercial licence \\
+Code & Official repository, used unmodified (BSD-3). Installed editable with the \code{finance} extra \\
+Size & 202,319,520 parameters, 12 blocks, width 1024, feed-forward 4096 \\
+Mixing & No attention. Time: causal convolution (512 channels, kernel 7, 2 layers). Series: group-aware MLP (width 512, up to 16 groups) \\
+Context & Up to 512 observations, patches of 16. Shorter series are left-padded with NaN \\
+Horizon & 1 to 2048 steps in one forward pass (128 output patches of 16) \\
+Normalisation & Inside the model: per-series mean and standard deviation over observed values, then arcsinh; outputs are inverted. Inputs stay in natural units \\
+Missing values & NaN is masked and excluded from the normalisation statistics; no imputation needed \\
+Output & 21 quantiles: 0.01, 0.05, 0.10, \ldots, 0.95, 0.99. The point forecast (all report metrics) is the median \\
+Training data & Synthetic, according to the report (not verifiable) \\
+Grouping & The wrapper gives every series its own group; the released checkpoint was not trained with real groups \\
+\bottomrule
+\end{tabular}
+\caption{Model facts used in this study (from the report, the repository, and the checkpoint configuration).}
+\end{table}
+
+\begin{verbatim}
+from exaone_forecast.finance import from_pretrained
+fc = from_pretrained(device="cuda:0")
+q = fc.predict(list_of_histories, horizon=260, batch_size=128)   # (n, 21, 260)
+\end{verbatim}
+
+Hardware: Intel i7-10750H, 7.6 GB RAM, NVIDIA GTX 1650 (4 GB), Python 3.12, PyTorch 2.15.0 (CUDA 13.2). The model loads in about 5 s using 0.81 GB.
+
+%==========================================================================================================
+\section{Data and setup}
+
+\subsection{Data}
+
+The FinVerse benchmark data used in the report is not available to us (the paper says it will be released on acceptance). We therefore built a panel of public daily series: Yahoo Finance (stocks, ETFs, indices, FX, continuous futures), Binance spot (crypto) and FRED (rates and macro). Raw files are untouched in \code{data/raw/}; \code{data/processed/} holds closing prices on the series' own calendar with NaN kept, and every transformation is logged. Download day 2026-11-20 was dropped (a possibly incomplete last bar), so the data end on 2026-11-19. Test origins start on 2020-01-01; contexts may use earlier data.
+
+\input{tables/datasets.tex}
+
+\figfull{01_input_raw.png}{Input data as downloaded: raw close for the 12 showcase series, full history. The dashed line marks the first test origin (2020-01-01).}{fig:raw}
+
+\figfull{02_processed_vs_raw.png}{Processed data (blue) over the raw download (grey). The two are identical by construction: close only, truncated at 2026-11-19, no fill, FRED weekends dropped. The shaded band is the 365-row context the model sees at the origin marked by the black line (2024-01); panel titles give the number of NaNs inside that context (for example DGS10: 16 of 365, \textasciicircum{}GSPC: 14 of 365).}{fig:processed}
+
+\subsection{Evaluation geometry}
+
+\begin{itemize}
+  \item \textbf{Context:} 365 rows ending \emph{at} the origin (the FinVerse daily minimum lookback; the report's Table~5 uses 260). Targets are rows $t+h$, strictly after the origin, so there is no future leakage.
+  \item \textbf{Horizons:} $h\in\{5,20,65,130,260\}$ rows (one week, month, quarter, half-year, year).
+  \item \textbf{Origins:} the first row of each month from 2020-01 (up to 83). A window is kept if $x(t)$ is observed and at least 90\% of the context is observed. NaNs are passed to the model; nothing is filled.
+  \item \textbf{Scale:} 300,325 forecast rows (283,122 with a realised target) across 11 datasets. Each series is its own channel; the median (q50) is the point forecast.
+  \item \textbf{Two change targets:} \emph{paper} change $\Delta=y/x(t-h)-1$ (Eq.~11), which contains $h$ rows of known history, and \emph{forward} change $y/x(t)-1$, which is pure future.
+  \item \textbf{Metrics:} RelMAE = MAE of the model's change forecast divided by MAE of persistence ($<1$ beats persistence); hit rate (HR) = share of correct signs of change; IC = mean over origins of the cross-sectional Spearman correlation between forecast and realised change (at least 10 series per origin); weighted quantile loss (WQL); central-interval coverage.
+  \item \textbf{Portfolios (Tier-3 analogue):} top 10\% (at least 10 names) by signal, equal weight, long only, hold $h$ rows, no costs, Sharpe without a risk-free rate, only datasets with at least 30 series (S\&P 500, country ETFs, crypto).
+\end{itemize}
+
+\subsection{Baselines and the common subset}
+
+TiRex (\code{NX-AI/TiRex}, v1.1 not verified) and Chronos-Bolt-base (\code{amazon/chronos-bolt-base}, Apache-2.0) are 10 to 20 times slower than EXAONE on this GPU, so they ran on a subset: every second monthly origin, and 50 randomly chosen S\&P 500 stocks (seed 0), about 10.7k windows (53,376 window--horizon rows). EXAONE is scored on exactly the same rows. Both baselines output only q10 to q90 (9 levels); Chronos-Bolt is autoregressive beyond 64 steps. The baselines may have seen 2015--2025 market data in pretraining, whereas EXAONE's corpus is synthetic according to the report; this could advantage them.
+
+\subsection{Where our setup differs from the authors' (and how that could change results)}
+
+\begin{table}[H]\centering\scriptsize
+\begin{tabular}{p{2.2cm}p{4.3cm}p{4.3cm}p{4.8cm}}
+\toprule
+Item & Authors (FinVerse / report) & Ours & Possible effect \\
+\midrule
+Data & 116,897 series, 60,232 targets; FRED, EIA and others; not public yet & 761 public daily series, 11 datasets, 2020-01 to 2026-11, current S\&P 500 list & Different assets and regime; one 2020--26 path, mostly rising equities. Rank claims cannot be tested \\
+Frequency & Daily, business-daily, weekly, monthly, quarterly, annual & Daily only & Weekly to annual claims are untested \\
+Context & FinVerse 365 / report Table~5: 260 (they differ) & 365; 260 as a check & Small: RelMAE 1.123 (260) vs 1.139 (365) \\
+Origins & Stride not stated & Monthly from 2020-01 & Windows overlap for $h>21$; handled by the block bootstrap \\
+Tier-1 metric & RelMAE-type (MAE / naive MAE); the report says MASE & RelMAE vs persistence; HR; no MASE, dHR, d2HR & If their naive differs, levels shift; the ordering between models should not \\
+Change target & Eq.~11, base $x(t-p)$ & Both paper and forward variants & The paper variant flatters every model, momentum most \\
+Tier 2 / 3 & Spearman by subgroup; top 10\% long-only, all start offsets & IC per origin per dataset; monthly origins; no costs; datasets with $\geq 30$ series & Details differ; no baselines were run in Tier 3 \\
+Baselines & 43 models & TiRex and Chronos-Bolt on a subset & Subset noise is handled by the bootstrap; only two baselines \\
+Missing data & Not stated & $\geq 90\%$ of context observed; NaN passed; no fill & Affects only series with gaps \\
+\bottomrule
+\end{tabular}
+\caption{Differences between the authors' protocol and ours. Statements about FinVerse come from a model-written summary of the paper's HTML and are not verbatim.}
+\end{table}
+
+Other caveats: survivorship bias (current S\&P 500 list); Yahoo futures are not roll-adjusted; closes are not dividend-adjusted; no trading costs; a single regime; the baseline comparison has 38 to 42 origin months, so differences of a few hundredths are inside the noise (see the intervals).
+
+%==========================================================================================================
+\section{Results on our public-data panel}
+
+\subsection{A. Accuracy}
+
+\input{tables/ci_forward_common.tex}
+
+\paragraph{A1 (\#1 of 44 in Tier 1): contradicted on our setup; the exact claim is untestable.} EXAONE is the worst of the three models at every horizon (Table~\ref{tab:ci-forward}). Its RelMAE exceeds TiRex's by 0.04 to 0.18 with intervals that exclude 0 at all five horizons; against Chronos-Bolt the gap is significant at $h=65,130,260$ and borderline at $h=20$. EXAONE is best of the three in only 3 of 55 dataset$\times$horizon cells and last in 10 of 11 datasets (crypto is a tie with Chronos-Bolt; Table~\ref{tab:perdataset}). The forward hit rate is a coin flip for EXAONE (0.48 to 0.51; every interval contains 0.5) and 0.51 to 0.52 (TiRex) and 0.48 to 0.55 (Chronos-Bolt). RelMAE below 1 beats persistence: none of the three models clearly does on this panel, and only Chronos-Bolt at $h=260$ comes close.
+
+\input{tables/perdataset.tex}
+
+\input{tables/ci_paper_common.tex}
+
+\paragraph{A2 (\#1 in Tier 2, IC): contradicted on our setup.} With the paper-style change (Table~\ref{tab:ci-paper}), EXAONE's IC is 0.46 to 0.56, against TiRex 0.56 to 0.60, Chronos-Bolt 0.53 to 0.61, and persistence (momentum) 0.59 to 0.67. EXAONE minus TiRex is $-0.04$ ($h=5$), $-0.09$, $-0.11$, $-0.13$ and $-0.03$ ($h=260$), all intervals excluding 0. The forward IC, which excludes known history, is about 0 for every model (EXAONE $-0.008$ to $0.052$); the only EXAONE intervals excluding 0 on the common windows are $h=65$ [0.023, 0.081] and $h=260$ [0.016, 0.061], and TiRex at $h=260$ is 0.045 [0.016, 0.079]. Any IC near 0.5 is therefore mainly the known past. Paper-variant hit rates tell the same story: EXAONE 0.68 to 0.72 against persistence 0.72 to 0.77 (difference $-0.02$ to $-0.07$, all intervals exclude 0).
+
+\paragraph{A3 (\#1 in Tier 3, top-10\% portfolio): not supported / inconclusive.} Across 3 datasets with at least 30 series and 5 horizons (30 comparisons, Table~\ref{tab:tier3} in the appendix) only 4 intervals on the Sharpe difference exclude 0, about what chance gives at the 95\% level (about 1.5). EXAONE beats equal-weight in S\&P 500 at $h=5$ ($+1.10$ [0.17, 2.09]) and in crypto at $h=260$ ($+0.11$ [0.03, 0.45]); against momentum it is worse in S\&P 500 at $h=260$ ($-0.15$ [$-0.32$, $-0.06$]) and better in crypto at $h=260$ ($+0.07$ [0.01, 0.20]). EXAONE's portfolio behaves like momentum (S\&P 500, $h=5$: Sharpe 2.53 vs 2.60 for momentum and 1.42 for equal weight). We did not run Tier 3 for TiRex or Chronos-Bolt, and costs, $K$ and the rebalancing rule were our choices.
+
+\paragraph{A4 (rank sum 3; win rate above 0.5 against all 43):} cannot be tested on our data (it needs the 44 models on FinVerse). In our three-model comparison EXAONE does not beat TiRex or Chronos-Bolt on point error. LG's published numbers are analysed in Section~\ref{sec:published}.
+
+\paragraph{A5 (top-3 in 10 of 11 scope--tier panels): contradicted by analogy.} By RelMAE (forward, mean over horizons; EXAONE / TiRex / Chronos-Bolt): single stocks 1.112 / 1.004 / 1.030, sector ETFs 1.136 / 0.987 / 1.023, indices 1.141 / 1.046 / 1.053, country ETFs 1.123 / 1.013 / 1.036. EXAONE is third in all four. On LG's own published cells the picture differs (Section~\ref{sec:published}).
+
+\paragraph{A6 (beats billion-scale models with 202M parameters; larger does not reliably help): not supported on our data, partly untestable.} We cannot run billion-scale models on 4 GB. Of the two we could run, EXAONE (202M) is worse than TiRex (141 MB checkpoint, roughly 35M parameters; not verified) and than Chronos-Bolt-base (821 MB, roughly 205M). ``Larger does not reliably help'' is consistent with this, but ``EXAONE beats larger models'' is not shown by our runs. LG's published numbers do support it (Section~\ref{sec:published}).
+
+\paragraph{A7 (synthetic-only pretraining transfers to real data):} provenance cannot be tested. Transfer is real in a weak sense: at $h=5$ EXAONE's error is within 7\% of persistence and its 80\% interval covers 0.78. It does not transfer to skill beyond persistence (A1, A2).
+
+\paragraph{A8 (forecast plots track truth better than Chronos-2 (Synthetic)):} not tested; Chronos-2 (Synthetic) was not run. Figure~\ref{fig:qb-base} shows all three models we ran tracking similarly on one stock.
+
+\subsection{Forecast paths and quantile bands}
+
+Figures~\ref{fig:pt2022}--\ref{fig:qb2024} show full 260-step trajectories from two origins for 12 series. They are two origins only, so they illustrate and do not prove: at the 2024 origin EXAONE's median drifts down while most of the series rose, and several (SPY, QQQ, JPM, GLD, GC=F) end the year above the q99 band, consistent with the median under-forecast reported in Section~\ref{sec:calib} for a rising 2020--26 market.
+
+\figfull{03_point_forecast_2022.png}{Point forecast (q50, blue) against realised values (black) over 260 rows from the first trading row of 2022; grey: the last 120 context rows. A falling market: the forecast continues the previous trend or stays flat.}{fig:pt2022}
+\figfull{03_point_forecast_2024.png}{As Figure~\ref{fig:pt2022}, origin first trading row of 2024.}{fig:pt2024}
+\figfull{04_quantile_bands_2022.png}{All 21 quantile heads as nested bands (q01--q99, q05--q95, \ldots, q45--q55, darker towards the median) around the forecast, with realised values (black); origin first trading row of 2022.}{fig:qb2022}
+\figfull{04_quantile_bands_2024.png}{As Figure~\ref{fig:qb2022}, origin first trading row of 2024.}{fig:qb2024}
+\figfull{04b_quantile_bands_vs_baselines.png}{AAPL, $h=20$ trading days, all 41 common origins: q10--q90 bands (nested q10--90, q20--80, q30--70, q40--60) of EXAONE, TiRex and Chronos-Bolt. q10--q90 covers 71\%, 68\% and 59\% of targets (nominal 80\%); one stock, anecdotal.}{fig:qb-base}
+
+\subsection{B. Efficiency}
+
+\input{tables/efficiency.tex}
+
+\paragraph{B1 (cost linear in length and variates): supported, weakly.} Latency against batch size (1 to 378 independent series) has log--log slope 0.90 and linear $R^2=1.000$ (0.024~s for 1 series, 0.77~s for 64, 4.6~s for 378). Against context length $L=64$ to 512 at batch 64 latency is essentially flat (0.742~s to 0.768~s, slope 0.02) and peak memory is 885~MB at every $L$: cost is no worse than linear in $L$, but the range is only $8\times$ and the dependence too small to confirm linearity. ``Variates'' here means separate series; grouped multivariate channels were not exercised (C5).
+
+\paragraph{B2 (one forward pass for the whole horizon, up to 2048): supported.} $H=16$ to 2048 all run ($H=2048$ uses 901~MB). Latency grows from 0.17~s to 0.84~s: about 0.16~s fixed plus 0.33~ms per extra step (linear $R^2=1.000$), i.e.\ linear in the number of output patches with no autoregressive blow-up. The wrapper makes a single model call per batch.
+
+\paragraph{B3 (202M parameters; Pareto frontier of size versus accuracy):} the parameter count is supported; the Pareto claim is not supported on our data, since a smaller model (TiRex) is more accurate.
+
+\paragraph{B4 (the report gives no numbers):} not applicable. Our measurement is about 0.015~s per window (batch 64, $H=260$) for EXAONE against 0.125~s (TiRex) and 0.2~s (Chronos-Bolt) on the same GPU, so EXAONE is roughly 8 to 13 times faster here (batching differs and Chronos-Bolt is autoregressive beyond 64 steps).
+
+\subsection{C. Robustness}
+
+\input{tables/gaps.tex}
+
+\paragraph{C1 (robust to contiguous missing spans): supported.} The error of EXAONE is unchanged up to 120 blank rows ($+2\%$) and rises 8\% at 240 rows; passing NaN is as good as forward-filling (Table~\ref{tab:gaps}). Its median forecast moves more than TiRex's, though (4.4\% of price against 1.9\% at 240 blank rows). Differences of about 0.001 (for example span 60 below span 0) show the noise level; no confidence intervals were computed.
+
+\paragraph{C2 (natural missingness): partly.} Contexts with genuine gaps (Figure~\ref{fig:processed}) produced finite forecasts: 0 NaN output rows in 520,025. We did not separate accuracy by missingness.
+
+\paragraph{C3 (zero-shot across asset classes): supported only in the weak sense.} Finite, sensible forecasts for all 11 datasets, but no skill over persistence in any class (forward RelMAE: crypto 1.063, S\&P 500 1.112, country ETFs 1.123, bond ETFs 1.188, FRED 1.269).
+
+\input{tables/vol.tex}
+
+\paragraph{C4 (arcsinh gives robustness to heavy tails): not supported; no ablation is possible} (the weights were trained with arcsinh on). By trailing 60-row volatility tercile (Table~\ref{tab:vol}) EXAONE's RelMAE rises with volatility (at $h=65$: 1.10, 1.16, 1.23) and its gap to TiRex widens in the high tercile (1.230 against 1.042; at low volatility 1.101 against 1.030). Coverage stays too narrow in every tercile ($h=20$: 0.66 to 0.71).
+
+\paragraph{C5 (grouped / multichannel):} cannot be tested. The released checkpoint was not trained with grouping (README) and we did not exercise it.
+
+\paragraph{C6 (maximum context 512): supported.} Prepending 88 very different values to a 512-value series changes the output by exactly 0.0.
+
+\subsection{D. Probabilistic forecasts}
+\label{sec:calib}
+
+\input{tables/crossing.tex}
+
+\paragraph{D1 (21 quantiles, 0.01 to 0.99): supported for shape and levels; quantile crossing exists but is rare.} The output shape is $(n,21,H)$ and the levels are asserted in \code{run\_inference.py}. Crossings occur in 79 of 520,025 saved forecast rows (0.015\%): 75 of 18,065 FRED rows (0.4\%), 2 of 203,435 S\&P 500 rows and 2 in the showcase trajectories; none elsewhere (Table~\ref{tab:cross}). The largest violation is $-0.21$ (price units, S\&P 500). The report does not claim non-crossing.
+
+\input{tables/ci_full.tex}
+
+\figfull{05a_calibration_exaone.png}{Calibration of all 21 EXAONE quantile heads on the full evaluation set: share of realised values at or below each forecast quantile, against the nominal level. Thick line: pooled over datasets (weighted by rows); thin lines: individual datasets. An S-shape steeper than the diagonal means bands that are too narrow.}{fig:cal-exaone}
+
+\figfull{05b_calibration_vs_baselines.png}{Top: hit rates of the nine common quantile levels for EXAONE, TiRex and Chronos-Bolt on identical windows. Bottom: q10--q90 coverage, nominal 0.80 (dashed). All three models are too narrow at longer horizons; Chronos-Bolt covers only 31\% at $h=260$.}{fig:cal-base}
+
+\begin{figure}[H]\centering
+  \includegraphics[width=0.72\textwidth]{05c_interval_coverage_exaone.png}
+  \caption{EXAONE central-interval coverage by horizon, pooled over rows (so it differs slightly from the equal-dataset-weight values in Table~\ref{tab:ci-full}, e.g.\ 0.77 against 0.783 for the 80\% interval at $h=5$). Dashed lines: nominal 50, 80, 90 and 98\%.}
+  \label{fig:cov-exaone}
+\end{figure}
+
+\input{tables/ci_calib_common.tex}
+
+\paragraph{D2 (``accurate and well calibrated''): contradicted beyond $h=5$.} At $h=5$ the intervals are close to nominal (80\% interval: 0.783 [0.752, 0.812]); at longer horizons they cover about half to 70\% of what they should (0.522 at $h=260$). The baselines are also too narrow (q10--q90 coverage TiRex 0.76 / 0.72 / 0.64 / 0.63 / 0.57, Chronos-Bolt 0.76 / 0.68 / 0.68 / 0.54 / 0.31), so this is a field-wide weakness, but EXAONE is below TiRex at $h=20$ to 260 (differences $-0.04$ to $-0.12$, intervals exclude 0; Table~\ref{tab:ci-calib}). Weighted quantile loss is level with the baselines at $h=5,20$ and worse at $h\geq 65$ (EXAONE $-$ TiRex $+0.005$ [0.003, 0.008] at $h=65$; $+0.012$ [0.008, 0.017] at $h=130$). The median is also biased at long horizons in this sample: at one year only 37.5\% of outcomes fell below q50 (the median forward one-year return in 2020--26 was $+10.9\%$ against the model's median of $-1.3\%$), because 2020--26 was a rising market.
+
+\paragraph{D3 (trained with pinball loss on all 21 quantiles):} cannot be tested (a training detail).
+
+%==========================================================================================================
+\section{LG's published results for all models}
+\label{sec:published}
+
+LG's public FinVerse leaderboard (a Hugging Face Space) hosts, for every model, a file with one score and rank per evaluation cell (1,934 cells over 70 categories). We downloaded all 45 files (17~MB) and recomputed the aggregation. \textbf{These are LG's numbers, not our reruns.} The ranks recomputed from the raw values agree with the published ranks in 94\% of records. The live leaderboard has 45 models (the report has 44) and slightly different averages from the report's Table~7 (EXAONE: 6.79 / 7.72 / 7.89 against 6.53 / 7.45 / 7.43), so it was updated after the report. We could not obtain the underlying FinVerse series, only these cell results.
+
+\input{tables/pub_aggregate.tex}
+
+\paragraph{What reproduces.} EXAONE is \#1 in all three tiers (rank sum 3; next: TimesFM-3.0 with 12). Its pairwise win rate against every other model lies between 0.507 and 0.897, matching the report's 0.51 to 0.90 (Table~\ref{tab:winrate} in the appendix). Model size has no relationship to rank (Spearman correlation $-0.03$ over 39 models with a stated size); the two billion-scale models (Toto-2.0 1B and 2.5B) place 17th to 24th in Tier 1. This supports A6 on LG's data.
+
+\paragraph{What is weaker than the headline.}
+\begin{itemize}
+  \item The win-rate margin over TiRex-1.1, TiRex-2-pretrain and TiRex-2-zs is within noise: resampling the 70 categories gives intervals that include 0.5 (Table~\ref{tab:winrate}).
+  \item The \#1 position is not stable (Table~\ref{tab:robust}): EXAONE stays first in Tier 1 in 78\% of resamples, in Tier 3 in 68\%, in Tier 2 in only 52\% (few categories), and first in all three tiers in 37.5\%. It keeps the lowest rank sum in 92\% of resamples.
+  \item EXAONE is in the top three in 7 of the 8 scope--tier panels the data has (three scopes, not the report's four); for individual stocks in Tier 1 it is only seventh, behind TiRex-1.1 (Table~\ref{tab:scope}).
+\end{itemize}
+The resampling holds each cell's published rank fixed and resamples whole categories; it is an approximation, since Tier 2 and 3 rest on few categories.
+
+\input{tables/pub_robust.tex}
+\input{tables/pub_scope.tex}
+
+\paragraph{Reconciling the two sources.} Our own rerun finds EXAONE behind TiRex and Chronos-Bolt on public data, whereas LG's published numbers put EXAONE first by a narrow margin over the TiRex family. The two disagree in direction, not wildly in size. Likely reasons are different data (daily public series against FinVerse's six frequencies), different metrics (our RelMAE on daily series against LG's category-level scores), different windows, and possible pretraining overlap of the baselines with our test period. We cannot separate these without the FinVerse series.
+
+%==========================================================================================================
+\section{Conclusions}
+
+\begin{enumerate}
+  \item \textbf{No accuracy lead on our data.} Against TiRex and Chronos-Bolt, EXAONE has the worst point error at every horizon and the paper-style IC and hit rate are below plain momentum. On forward change, no model beats a coin flip by a meaningful margin.
+  \item \textbf{The paper-style target is dominated by known history,} so Tier-1 and Tier-2 levels near 0.7 hit rate and 0.5 IC say little about forecasting skill.
+  \item \textbf{Quantile bands are too narrow beyond one week} (80\% interval covering 52\% at one year); all models share this, EXAONE is worse than TiRex at $h=20$ to 260.
+  \item \textbf{Practical properties are good:} one forward pass up to $H=2048$ in under 1 GB, 8 to 13 times faster than the two baselines per window, tolerance of long gaps, exact context truncation. Rare quantile crossings exist.
+  \item \textbf{LG's own cell results reproduce the ranking headline} but with a thin margin over the TiRex family and an unstable \#1 under resampling.
+  \item \textbf{Not tested:} the rank among 43 other models on FinVerse data, weekly to annual frequencies, Chronos-2 and TimesFM-2.5, Tier 3 for baselines, grouped inputs, accuracy by missingness.
+\end{enumerate}
+
+``Contradicted'' means: on our panel and metrics, with 95\% intervals excluding ``no difference'' in the claim's direction. It does not show that the authors' benchmark numbers are wrong; their data and 41 of the 43 baselines are not available to us.
+
+%==========================================================================================================
+\section{Limitations}
+
+\begin{itemize}
+  \item Public stand-in data: 761 series against FinVerse's 60,232 evaluated targets; daily only; current S\&P 500 list (survivorship bias); unadjusted closes; non-adjusted futures.
+  \item One regime (2020--2026) and one path; 38 to 83 monthly origins; overlapping windows for $h>21$ (handled by block bootstrap).
+  \item Only two baselines, run on a subset (every second origin, 50 stocks); both may have seen the test period in pretraining.
+  \item Our metric definitions (RelMAE against persistence, Tier-2/3 analogues) are our reading of the report and may differ from LG's. Statements about FinVerse's protocol rest on a model-written summary.
+  \item Gap test: one random mask per window, no intervals. Efficiency numbers come from one GPU and one software version.
+  \item LG's published cells are taken at face value; we could not rerun them.
+\end{itemize}
+
+%==========================================================================================================
+\section{How to reproduce}
+
+\begin{table}[H]\centering\small
+\begin{tabular}{p{6.2cm}p{9cm}}
+\toprule
+Step & Output \\
+\midrule
+\code{python fetch\_data.py}; \code{python process\_data.py} & \code{data/raw}, \code{data/processed} \\
+\code{python run\_inference.py} (and \code{showcase}) & \code{outputs/forecasts\_*.parquet}, \code{showcase\_full.parquet} \\
+\code{python run\_baselines.py tirex|chronos} & \code{outputs/baseline\_*.parquet} \\
+\code{python evaluate.py}; \code{python evaluate\_baselines.py} & \code{metrics\_*.csv}, \code{compare\_*.csv} \\
+\code{python bootstrap\_ci.py} & \code{bootstrap\_ci.csv}, \code{bootstrap\_tier3.csv} \\
+\code{python claim\_tests.py} & \code{claim\_tests\_*.csv} \\
+\code{python fetch\_published.py}; \code{python published\_analysis.py} & \code{data/published}, \code{outputs/published\_*.csv} \\
+\code{python make\_plots.py} & \code{plots/*.png} (10 figures) \\
+\code{python make\_latex\_tables.py} & \code{tables/*.tex} \\
+\code{pdflatex REPORT.tex} (twice) & \code{REPORT.pdf} \\
+\bottomrule
+\end{tabular}
+\caption{Run from the \code{scripts/} directory inside the project virtual environment (Python 3.12, \code{requirements.txt}). \code{bash scripts/reproduce.sh} runs the first eight steps in order; weights are non-commercial use only.}
+\end{table}
+
+%==========================================================================================================
+\section{Terms}
+
+\begin{table}[H]\centering\small
+\begin{tabular}{p{3.2cm}p{12.3cm}}
+\toprule
+Term & Meaning \\
+\midrule
+Hit rate (HR) & Share of forecasts with the correct sign of change \\
+RelMAE & MAE of the change forecast divided by the MAE of the persistence (no-change) forecast. Below 1 beats persistence \\
+IC & Average rank correlation (Spearman) between forecast and realised changes across assets at the same origin. Zero means no ranking skill \\
+Paper / forward change & Change relative to $x(t-h)$ (includes known history) / relative to $x(t)$ (pure future) \\
+Persistence & Forecast $\hat y=x(t)$. In the paper variant its change equals the momentum signal $x(t)/x(t-h)-1$ \\
+Quantile, q50 & A level the outcome should fall below a stated share of the time; q50 is the median, our point forecast \\
+Coverage & Share of realised values inside a central interval, for example q10--q90 (nominal 0.80) \\
+WQL & Weighted quantile loss: average pinball loss over quantile levels divided by mean absolute realised value \\
+Sharpe & Mean return divided by its standard deviation, annualised, no risk-free rate \\
+Origin & The last date the model sees \\
+Cell, spec & One metric on one category (FinVerse: tier, scope, category, frequency, metric); a spec is a category--frequency pair \\
+Block bootstrap & Resampling consecutive months of origins together, so correlation across series and over time is kept \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%==========================================================================================================
+\appendix
+\section{Appendix: full tables}
+\FloatBarrier
+
+\input{tables/tier3.tex}
+
+\input{tables/pub_winrate.tex}
+
+\end{document}

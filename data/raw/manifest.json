@@ -1,0 +1,148 @@
+[
+ {
+  "dataset": "sp500_constituents_list",
+  "source": "Wikipedia",
+  "call": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
+  "downloaded_utc": "2026-11-20 19:58:38 UTC",
+  "file": "/home/pranavjay/EXAONE-Forecast/data/raw/sp500_constituents.csv",
+  "n_series": 503,
+  "first_date": "-",
+  "last_date": "-",
+  "failed": [],
+  "note": "CURRENT membership: survivorship bias (stocks removed from the index before today are absent)"
+ },
+ {
+  "dataset": "sp500_stocks",
+  "source": "Yahoo Finance via yfinance 1.8.0",
+  "call": "yfinance.download(tickers, start=2015-01-01, interval='1d', auto_adjust=False) in batches of 50",
+  "downloaded_utc": "2026-11-20 19:59:13 UTC",
+  "file": "/home/pranavjay/EXAONE-Forecast/data/raw/yf_sp500_stocks.parquet",
+  "n_series": 503,
+  "first_date": "2015-01-02",
+  "last_date": "2026-11-20",
+  "failed": [],
+  "note": "Close = unadjusted for dividends (split-adjusted by Yahoo); adj_close also saved [manifest rebuilt after an interrupted run; time = file mtime]"
+ },
+ {
+  "dataset": "sector_etf",
+  "source": "Yahoo Finance via yfinance 1.8.0",
+  "call": "yfinance.download(tickers, start=2015-01-01, interval='1d', auto_adjust=False) in batches of 50",
+  "downloaded_utc": "2026-11-20 19:59:15 UTC",
+  "file": "/home/pranavjay/EXAONE-Forecast/data/raw/yf_sector_etf.parquet",
+  "n_series": 11,
+  "first_date": "2015-01-02",
+  "last_date": "2026-11-20",
+  "failed": [],
+  "note": " [manifest rebuilt after an interrupted run; time = file mtime]"
+ },
+ {
+  "dataset": "country_etf",
+  "source": "Yahoo Finance via yfinance 1.8.0",
+  "call": "yfinance.download(tickers, start=2015-01-01, interval='1d', auto_adjust=False) in batches of 50",
+  "downloaded_utc": "2026-11-20 19:59:17 UTC",
+  "file": "/home/pranavjay/EXAONE-Forecast/data/raw/yf_country_etf.parquet",
+  "n_series": 31,
+  "first_date": "2015-01-02",
+  "last_date": "2026-11-20",
+  "failed": [],
+  "note": " [manifest rebuilt after an interrupted run; time = file mtime]"
+ },
+ {
+  "dataset": "commodity_etf",
+  "source": "Yahoo Finance via yfinance 1.8.0",
+  "call": "yfinance.download(tickers, start=2015-01-01, interval='1d', auto_adjust=False) in batches of 50",
+  "downloaded_utc": "2026-11-20 19:59:19 UTC",
+  "file": "/home/pranavjay/EXAONE-Forecast/data/raw/yf_commodity_etf.parquet",
+  "n_series": 15,
+  "first_date": "2015-01-02",
+  "last_date": "2026-11-20",
+  "failed": [],
+  "note": " [manifest rebuilt after an interrupted run; time = file mtime]"
+ },
+ {
+  "dataset": "bond_etf",
+  "source": "Yahoo Finance via yfinance 1.8.0",
+  "call": "yfinance.download(tickers, start=2015-01-01, interval='1d', auto_adjust=False) in batches of 50",
+  "downloaded_utc": "2026-11-20 19:59:21 UTC",
+  "file": "/home/pranavjay/EXAONE-Forecast/data/raw/yf_bond_etf.parquet",
+  "n_series": 15,
+  "first_date": "2015-01-02",
+  "last_date": "2026-11-20",
+  "failed": [],
+  "note": " [manifest rebuilt after an interrupted run; time = file mtime]"
+ },
+ {
+  "dataset": "broad_etf",
+  "source": "Yahoo Finance via yfinance 1.8.0",
+  "call": "yfinance.download(tickers, start=2015-01-01, interval='1d', auto_adjust=False) in batches of 50",
+  "downloaded_utc": "2026-11-20 19:59:23 UTC",
+  "file": "/home/pranavjay/EXAONE-Forecast/data/raw/yf_broad_etf.parquet",
+  "n_series": 11,
+  "first_date": "2015-01-02",
+  "last_date": "2026-11-20",
+  "failed": [],
+  "note": " [manifest rebuilt after an interrupted run; time = file mtime]"
+ },
+ {
+  "dataset": "indices",
+  "source": "Yahoo Finance via yfinance 1.8.0",
+  "call": "yfinance.download(tickers, start=2015-01-01, interval='1d', auto_adjust=False) in batches of 50",
+  "downloaded_utc": "2026-11-20 19:59:25 UTC",
+  "file": "/home/pranavjay/EXAONE-Forecast/data/raw/yf_indices.parquet",
+  "n_series": 22,
+  "first_date": "2015-01-02",
+  "last_date": "2026-11-20",
+  "failed": [],
+  "note": " [manifest rebuilt after an interrupted run; time = file mtime]"
+ },
+ {
+  "dataset": "fx",
+  "source": "Yahoo Finance via yfinance 1.8.0",
+  "call": "yfinance.download(tickers, start=2015-01-01, interval='1d', auto_adjust=False) in batches of 50",
+  "downloaded_utc": "2026-11-20 19:59:27 UTC",
+  "file": "/home/pranavjay/EXAONE-Forecast/data/raw/yf_fx.parquet",
+  "n_series": 23,
+  "first_date": "2015-01-01",
+  "last_date": "2026-11-20",
+  "failed": [],
+  "note": " [manifest rebuilt after an interrupted run; time = file mtime]"
+ },
+ {
+  "dataset": "commodity_futures",
+  "source": "Yahoo Finance via yfinance 1.8.0",
+  "call": "yfinance.download(tickers, start=2015-01-01, interval='1d', auto_adjust=False) in batches of 50",
+  "downloaded_utc": "2026-11-20 19:59:29 UTC",
+  "file": "/home/pranavjay/EXAONE-Forecast/data/raw/yf_commodity_futures.parquet",
+  "n_series": 24,
+  "first_date": "2015-01-02",
+  "last_date": "2026-11-20",
+  "failed": [],
+  "note": "Yahoo continuous front-month futures; roll gaps are not adjusted [manifest rebuilt after an interrupted run; time = file mtime]"
+ },
+ {
+  "dataset": "crypto",
+  "source": "Binance spot REST API",
+  "call": "GET https://api.binance.com/api/v3/klines?symbol=<SYM>USDT&interval=1d&startTime=2015-01-01 (paginated, limit=1000)",
+  "downloaded_utc": "2026-11-20 20:01:07 UTC",
+  "file": "/home/pranavjay/EXAONE-Forecast/data/raw/binance_klines_1d.parquet",
+  "n_series": 49,
+  "first_date": "2017-08-17",
+  "last_date": "2026-11-20",
+  "failed": [],
+  "note": "Pair list is a fixed list chosen by me (well-known large coins), not a point-in-time top-N [manifest rebuilt after an interrupted run; time = file mtime]"
+ },
+ {
+  "dataset": "fred_daily",
+  "source": "FRED (St. Louis Fed), public fredgraph CSV endpoint (no API key)",
+  "call": "GET https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES>&cosd=2015-01-01",
+  "downloaded_utc": "2026-11-20 20:16:26 UTC",
+  "file": "/home/pranavjay/EXAONE-Forecast/data/raw/fred",
+  "n_series": 57,
+  "first_date": "2015-01-01",
+  "last_date": "2026-11-19",
+  "failed": [
+   "WILL5000PR: 404 Client Error: Not Found for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=WILL5000PR&cosd=2015-01-01"
+  ],
+  "note": "Raw CSVs kept verbatim; '.' means no observation. Some FRED series are subject to revisions/licensing."
+ }
+]

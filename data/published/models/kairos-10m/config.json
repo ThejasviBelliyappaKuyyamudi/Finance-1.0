@@ -1,0 +1,8 @@
+{
+  "model": "kairos-10m",
+  "model_type": "pretrained",
+  "model_size": "10M",
+  "submit_time": "",
+  "model_link": "https://huggingface.co/mldi-lab/Kairos_10m",
+  "org": "MLDI Lab"
+}

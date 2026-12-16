@@ -1,0 +1,229 @@
+{
+  "models": [
+    {
+      "model": "chronos-2",
+      "path": "results/chronos-2/result.json",
+      "config_path": "results/chronos-2/config.json"
+    },
+    {
+      "model": "chronos-2-synth",
+      "path": "results/chronos-2-synth/result.json",
+      "config_path": "results/chronos-2-synth/config.json"
+    },
+    {
+      "model": "chronos-bolt-base",
+      "path": "results/chronos-bolt-base/result.json",
+      "config_path": "results/chronos-bolt-base/config.json"
+    },
+    {
+      "model": "chronos-bolt-small",
+      "path": "results/chronos-bolt-small/result.json",
+      "config_path": "results/chronos-bolt-small/config.json"
+    },
+    {
+      "model": "cleants-65m",
+      "path": "results/cleants-65m/result.json",
+      "config_path": "results/cleants-65m/config.json"
+    },
+    {
+      "model": "exaone-forecast",
+      "path": "results/exaone-forecast/result.json",
+      "config_path": "results/exaone-forecast/config.json"
+    },
+    {
+      "model": "flowstate",
+      "path": "results/flowstate/result.json",
+      "config_path": "results/flowstate/config.json"
+    },
+    {
+      "model": "granite-flowstate-r1",
+      "path": "results/granite-flowstate-r1/result.json",
+      "config_path": "results/granite-flowstate-r1/config.json"
+    },
+    {
+      "model": "granite-patchtst-fm-r1",
+      "path": "results/granite-patchtst-fm-r1/result.json",
+      "config_path": "results/granite-patchtst-fm-r1/config.json"
+    },
+    {
+      "model": "kairos-10m",
+      "path": "results/kairos-10m/result.json",
+      "config_path": "results/kairos-10m/config.json"
+    },
+    {
+      "model": "kairos-23m",
+      "path": "results/kairos-23m/result.json",
+      "config_path": "results/kairos-23m/config.json"
+    },
+    {
+      "model": "kairos-50m",
+      "path": "results/kairos-50m/result.json",
+      "config_path": "results/kairos-50m/config.json"
+    },
+    {
+      "model": "moirai-1.1-r-base",
+      "path": "results/moirai-1.1-r-base/result.json",
+      "config_path": "results/moirai-1.1-r-base/config.json"
+    },
+    {
+      "model": "moirai-1.1-r-large",
+      "path": "results/moirai-1.1-r-large/result.json",
+      "config_path": "results/moirai-1.1-r-large/config.json"
+    },
+    {
+      "model": "moirai-1.1-r-small",
+      "path": "results/moirai-1.1-r-small/result.json",
+      "config_path": "results/moirai-1.1-r-small/config.json"
+    },
+    {
+      "model": "moirai-2.0-r-small",
+      "path": "results/moirai-2.0-r-small/result.json",
+      "config_path": "results/moirai-2.0-r-small/config.json"
+    },
+    {
+      "model": "patchfm",
+      "path": "results/patchfm/result.json",
+      "config_path": "results/patchfm/config.json"
+    },
+    {
+      "model": "patchtst-fm-r1",
+      "path": "results/patchtst-fm-r1/result.json",
+      "config_path": "results/patchtst-fm-r1/config.json"
+    },
+    {
+      "model": "reverso-small",
+      "path": "results/reverso-small/result.json",
+      "config_path": "results/reverso-small/config.json"
+    },
+    {
+      "model": "sundial-base-128m",
+      "path": "results/sundial-base-128m/result.json",
+      "config_path": "results/sundial-base-128m/config.json"
+    },
+    {
+      "model": "super-linear",
+      "path": "results/super-linear/result.json",
+      "config_path": "results/super-linear/config.json"
+    },
+    {
+      "model": "t0-alpha",
+      "path": "results/t0-alpha/result.json",
+      "config_path": "results/t0-alpha/config.json"
+    },
+    {
+      "model": "tempopfn",
+      "path": "results/tempopfn/result.json",
+      "config_path": "results/tempopfn/config.json"
+    },
+    {
+      "model": "timer-s1",
+      "path": "results/timer-s1/result.json",
+      "config_path": "results/timer-s1/config.json"
+    },
+    {
+      "model": "timesfm-1.0-200m",
+      "path": "results/timesfm-1.0-200m/result.json",
+      "config_path": "results/timesfm-1.0-200m/config.json"
+    },
+    {
+      "model": "timesfm-2.0-500m-pytorch",
+      "path": "results/timesfm-2.0-500m-pytorch/result.json",
+      "config_path": "results/timesfm-2.0-500m-pytorch/config.json"
+    },
+    {
+      "model": "timesfm-2.5-200m-pytorch",
+      "path": "results/timesfm-2.5-200m-pytorch/result.json",
+      "config_path": "results/timesfm-2.5-200m-pytorch/config.json"
+    },
+    {
+      "model": "timesfm-3.0-pytorch",
+      "path": "results/timesfm-3.0-pytorch/result.json",
+      "config_path": "results/timesfm-3.0-pytorch/config.json"
+    },
+    {
+      "model": "tirex-1.1",
+      "path": "results/tirex-1.1/result.json",
+      "config_path": "results/tirex-1.1/config.json"
+    },
+    {
+      "model": "tirex-2-pretrain",
+      "path": "results/tirex-2-pretrain/result.json",
+      "config_path": "results/tirex-2-pretrain/config.json"
+    },
+    {
+      "model": "tirex-2-zs",
+      "path": "results/tirex-2-zs/result.json",
+      "config_path": "results/tirex-2-zs/config.json"
+    },
+    {
+      "model": "toto-2.0-1b",
+      "path": "results/toto-2.0-1b/result.json",
+      "config_path": "results/toto-2.0-1b/config.json"
+    },
+    {
+      "model": "toto-2.0-2.5b",
+      "path": "results/toto-2.0-2.5b/result.json",
+      "config_path": "results/toto-2.0-2.5b/config.json"
+    },
+    {
+      "model": "toto-2.0-22m",
+      "path": "results/toto-2.0-22m/result.json",
+      "config_path": "results/toto-2.0-22m/config.json"
+    },
+    {
+      "model": "toto-2.0-313m",
+      "path": "results/toto-2.0-313m/result.json",
+      "config_path": "results/toto-2.0-313m/config.json"
+    },
+    {
+      "model": "toto-2.0-4m",
+      "path": "results/toto-2.0-4m/result.json",
+      "config_path": "results/toto-2.0-4m/config.json"
+    },
+    {
+      "model": "toto-open-base-1.0",
+      "path": "results/toto-open-base-1.0/result.json",
+      "config_path": "results/toto-open-base-1.0/config.json"
+    },
+    {
+      "model": "ttm-r1",
+      "path": "results/ttm-r1/result.json",
+      "config_path": "results/ttm-r1/config.json"
+    },
+    {
+      "model": "ttm-r2",
+      "path": "results/ttm-r2/result.json",
+      "config_path": "results/ttm-r2/config.json"
+    },
+    {
+      "model": "ttm-r3",
+      "path": "results/ttm-r3/result.json",
+      "config_path": "results/ttm-r3/config.json"
+    },
+    {
+      "model": "visionts",
+      "path": "results/visionts/result.json",
+      "config_path": "results/visionts/config.json"
+    },
+    {
+      "model": "yinglong-110m",
+      "path": "results/yinglong-110m/result.json",
+      "config_path": "results/yinglong-110m/config.json"
+    },
+    {
+      "model": "yinglong-300m",
+      "path": "results/yinglong-300m/result.json",
+      "config_path": "results/yinglong-300m/config.json"
+    },
+    {
+      "model": "yinglong-50m",
+      "path": "results/yinglong-50m/result.json",
+      "config_path": "results/yinglong-50m/config.json"
+    },
+    {
+      "model": "yinglong-6m",
+      "path": "results/yinglong-6m/result.json",
+      "config_path": "results/yinglong-6m/config.json"
+    }
+  ]
+}

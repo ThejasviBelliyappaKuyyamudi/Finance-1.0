@@ -1,0 +1,22 @@
+\begin{table}[H]\centering\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrr}
+\toprule
+Metric & Model & $h=5$ & $h=20$ & $h=65$ & $h=130$ & $h=260$ \\
+\midrule
+q10--q90 coverage (nominal 0.80) & EXAONE & 0.775\,{\scriptsize[0.727, 0.818]} & 0.683\,{\scriptsize[0.635, 0.729]} & 0.604\,{\scriptsize[0.562, 0.644]} & 0.517\,{\scriptsize[0.449, 0.589]} & 0.517\,{\scriptsize[0.440, 0.591]} \\
+ & TiRex & 0.759\,{\scriptsize[0.713, 0.801]} & 0.720\,{\scriptsize[0.667, 0.770]} & 0.643\,{\scriptsize[0.606, 0.679]} & 0.632\,{\scriptsize[0.583, 0.689]} & 0.573\,{\scriptsize[0.494, 0.651]} \\
+ & Chronos-Bolt & 0.755\,{\scriptsize[0.706, 0.799]} & 0.684\,{\scriptsize[0.633, 0.733]} & 0.681\,{\scriptsize[0.645, 0.714]} & 0.542\,{\scriptsize[0.488, 0.591]} & 0.305\,{\scriptsize[0.277, 0.337]} \\
+ & EXAONE $-$ TiRex & 0.016$^{*}$\,{\scriptsize[0.002, 0.031]} & $-$0.037$^{*}$\,{\scriptsize[$-$0.055, $-$0.018]} & $-$0.039$^{*}$\,{\scriptsize[$-$0.064, $-$0.017]} & $-$0.115$^{*}$\,{\scriptsize[$-$0.148, $-$0.090]} & $-$0.056$^{*}$\,{\scriptsize[$-$0.087, $-$0.026]} \\
+ & EXAONE $-$ Chronos-Bolt & 0.021$^{*}$\,{\scriptsize[0.005, 0.038]} & $-$0.002\,{\scriptsize[$-$0.029, 0.028]} & $-$0.076$^{*}$\,{\scriptsize[$-$0.104, $-$0.048]} & $-$0.025\,{\scriptsize[$-$0.082, 0.028]} & 0.212$^{*}$\,{\scriptsize[0.155, 0.270]} \\
+\midrule
+Weighted quantile loss & EXAONE & 0.012\,{\scriptsize[0.010, 0.013]} & 0.025\,{\scriptsize[0.023, 0.028]} & 0.044\,{\scriptsize[0.041, 0.048]} & 0.068\,{\scriptsize[0.059, 0.078]} & 0.093\,{\scriptsize[0.089, 0.100]} \\
+ & TiRex & 0.011\,{\scriptsize[0.010, 0.013]} & 0.024\,{\scriptsize[0.021, 0.026]} & 0.039\,{\scriptsize[0.036, 0.043]} & 0.056\,{\scriptsize[0.049, 0.065]} & 0.083\,{\scriptsize[0.077, 0.093]} \\
+ & Chronos-Bolt & 0.012\,{\scriptsize[0.010, 0.013]} & 0.024\,{\scriptsize[0.022, 0.027]} & 0.040\,{\scriptsize[0.036, 0.043]} & 0.057\,{\scriptsize[0.051, 0.065]} & 0.089\,{\scriptsize[0.083, 0.099]} \\
+ & EXAONE $-$ TiRex & 0.001$^{*}$\,{\scriptsize[0.000, 0.001]} & 0.002$^{*}$\,{\scriptsize[0.001, 0.003]} & 0.005$^{*}$\,{\scriptsize[0.003, 0.008]} & 0.012$^{*}$\,{\scriptsize[0.008, 0.017]} & 0.010$^{*}$\,{\scriptsize[0.003, 0.016]} \\
+ & EXAONE $-$ Chronos-Bolt & 0.000\,{\scriptsize[$-$0.000, 0.000]} & 0.001$^{*}$\,{\scriptsize[0.000, 0.002]} & 0.005$^{*}$\,{\scriptsize[0.002, 0.008]} & 0.011$^{*}$\,{\scriptsize[0.006, 0.018]} & 0.004\,{\scriptsize[$-$0.004, 0.010]} \\
+\bottomrule
+\end{tabular}}
+\caption{Interval coverage and weighted quantile loss on identical windows. Cells show the estimate and, in brackets, the 95\% block-bootstrap interval; $^{*}$ marks a paired difference whose interval excludes 0.}
+\label{tab:ci-calib}
+\end{table}

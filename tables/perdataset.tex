@@ -1,0 +1,22 @@
+\begin{table}[H]\centering\scriptsize
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Forward RelMAE (mean over $h$)} & \multicolumn{3}{c}{Paper IC (mean over $h$)} \\
+Dataset & EXAONE & TiRex & Chronos-Bolt & EXAONE & TiRex & Chronos-Bolt \\
+\midrule
+bond\_etf & 1.188 & 1.074 & 1.074 & 0.456 & 0.539 & 0.545 \\
+broad\_etf & 1.139 & 1.000 & 1.015 & 0.412 & 0.549 & 0.466 \\
+commodity\_etf & 1.121 & 1.025 & 1.043 & 0.528 & 0.584 & 0.586 \\
+commodity\_futures & 1.129 & 1.024 & 1.074 & 0.529 & 0.587 & 0.571 \\
+country\_etf & 1.123 & 1.013 & 1.036 & 0.490 & 0.597 & 0.564 \\
+crypto & 1.063 & 1.057 & 1.063 & 0.564 & 0.594 & 0.561 \\
+fred\_daily & 1.269 & 1.066 & 1.042 & 0.531 & 0.580 & 0.592 \\
+fx & 1.104 & 1.001 & 1.049 & 0.502 & 0.590 & 0.563 \\
+indices & 1.141 & 1.046 & 1.053 & 0.441 & 0.535 & 0.537 \\
+sector\_etf & 1.136 & 0.987 & 1.023 & 0.469 & 0.564 & 0.528 \\
+sp500\_stocks & 1.112 & 1.004 & 1.030 & 0.538 & 0.628 & 0.612 \\
+\bottomrule
+\end{tabular}
+\caption{Per-dataset comparison on identical windows (means over the five horizons, no intervals). EXAONE has the highest (worst) RelMAE in 10 of 11 datasets; crypto is a tie with Chronos-Bolt at 1.063.}
+\label{tab:perdataset}
+\end{table}

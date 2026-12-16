@@ -1,0 +1,24 @@
+\begin{table}[H]\centering\scriptsize
+\begin{tabular}{lrrr}
+\toprule
+Dataset & Rows & Rows with quantile crossing & Smallest gap between adjacent quantiles \\
+\midrule
+sp500\_stocks & 203,435 & 2 & $-$0.2068 \\
+sector\_etf & 4,565 & 0 & 0.03656 \\
+country\_etf & 12,865 & 0 & 0.0229 \\
+commodity\_etf & 6,225 & 0 & 0.02076 \\
+bond\_etf & 6,225 & 0 & 0.0006485 \\
+broad\_etf & 4,565 & 0 & 0.03797 \\
+indices & 7,590 & 0 & 0.09183 \\
+fx & 9,545 & 0 & 7.153e-05 \\
+commodity\_futures & 9,545 & 0 & 0.005053 \\
+crypto & 17,700 & 0 & 9.923e-06 \\
+fred\_daily & 18,065 & 75 & $-$0.0876 \\
+showcase\_full & 219,700 & 2 & $-$0.06665 \\
+\midrule
+Total & 520,025 & 79 & \\
+\bottomrule
+\end{tabular}
+\caption{Quantile crossing (D1) in every saved EXAONE forecast. A negative gap means a higher quantile level was forecast below a lower one.}
+\label{tab:cross}
+\end{table}

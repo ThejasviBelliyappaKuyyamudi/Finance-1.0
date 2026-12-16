@@ -1,0 +1,32 @@
+\begin{table}[H]\centering\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrr}
+\toprule
+Metric & Model & $h=5$ & $h=20$ & $h=65$ & $h=130$ & $h=260$ \\
+\midrule
+Hit rate & EXAONE & 0.706\,{\scriptsize[0.674, 0.736]} & 0.676\,{\scriptsize[0.645, 0.706]} & 0.699\,{\scriptsize[0.666, 0.730]} & 0.717\,{\scriptsize[0.690, 0.743]} & 0.722\,{\scriptsize[0.677, 0.760]} \\
+ & TiRex & 0.716\,{\scriptsize[0.683, 0.746]} & 0.705\,{\scriptsize[0.668, 0.741]} & 0.750\,{\scriptsize[0.716, 0.782]} & 0.760\,{\scriptsize[0.732, 0.789]} & 0.766\,{\scriptsize[0.745, 0.784]} \\
+ & Chronos-Bolt & 0.705\,{\scriptsize[0.672, 0.737]} & 0.699\,{\scriptsize[0.667, 0.731]} & 0.745\,{\scriptsize[0.710, 0.777]} & 0.764\,{\scriptsize[0.741, 0.793]} & 0.783\,{\scriptsize[0.770, 0.794]} \\
+ & Persistence & 0.723\,{\scriptsize[0.688, 0.753]} & 0.718\,{\scriptsize[0.681, 0.753]} & 0.765\,{\scriptsize[0.735, 0.794]} & 0.770\,{\scriptsize[0.741, 0.798]} & 0.763\,{\scriptsize[0.726, 0.787]} \\
+ & EXAONE $-$ TiRex & $-$0.010\,{\scriptsize[$-$0.021, 0.002]} & $-$0.029$^{*}$\,{\scriptsize[$-$0.046, $-$0.014]} & $-$0.052$^{*}$\,{\scriptsize[$-$0.084, $-$0.025]} & $-$0.042$^{*}$\,{\scriptsize[$-$0.072, $-$0.016]} & $-$0.044$^{*}$\,{\scriptsize[$-$0.074, $-$0.008]} \\
+ & EXAONE $-$ Chronos-Bolt & 0.001\,{\scriptsize[$-$0.014, 0.018]} & $-$0.023$^{*}$\,{\scriptsize[$-$0.037, $-$0.009]} & $-$0.047$^{*}$\,{\scriptsize[$-$0.075, $-$0.021]} & $-$0.047$^{*}$\,{\scriptsize[$-$0.079, $-$0.019]} & $-$0.061$^{*}$\,{\scriptsize[$-$0.099, $-$0.023]} \\
+ & EXAONE $-$ Persistence & $-$0.017$^{*}$\,{\scriptsize[$-$0.030, $-$0.003]} & $-$0.042$^{*}$\,{\scriptsize[$-$0.059, $-$0.024]} & $-$0.067$^{*}$\,{\scriptsize[$-$0.096, $-$0.043]} & $-$0.053$^{*}$\,{\scriptsize[$-$0.083, $-$0.024]} & $-$0.041$^{*}$\,{\scriptsize[$-$0.061, $-$0.018]} \\
+\midrule
+IC & EXAONE & 0.520\,{\scriptsize[0.475, 0.560]} & 0.467\,{\scriptsize[0.429, 0.507]} & 0.462\,{\scriptsize[0.424, 0.495]} & 0.476\,{\scriptsize[0.425, 0.518]} & 0.557\,{\scriptsize[0.508, 0.605]} \\
+ & TiRex & 0.560\,{\scriptsize[0.515, 0.600]} & 0.561\,{\scriptsize[0.521, 0.599]} & 0.570\,{\scriptsize[0.536, 0.605]} & 0.604\,{\scriptsize[0.577, 0.631]} & 0.591\,{\scriptsize[0.546, 0.636]} \\
+ & Chronos-Bolt & 0.525\,{\scriptsize[0.475, 0.568]} & 0.534\,{\scriptsize[0.492, 0.574]} & 0.532\,{\scriptsize[0.496, 0.570]} & 0.587\,{\scriptsize[0.560, 0.613]} & 0.606\,{\scriptsize[0.571, 0.648]} \\
+ & Persistence & 0.591\,{\scriptsize[0.545, 0.629]} & 0.613\,{\scriptsize[0.572, 0.653]} & 0.624\,{\scriptsize[0.592, 0.653]} & 0.666\,{\scriptsize[0.640, 0.690]} & 0.644\,{\scriptsize[0.606, 0.691]} \\
+ & EXAONE $-$ TiRex & $-$0.039$^{*}$\,{\scriptsize[$-$0.055, $-$0.024]} & $-$0.094$^{*}$\,{\scriptsize[$-$0.116, $-$0.070]} & $-$0.109$^{*}$\,{\scriptsize[$-$0.146, $-$0.078]} & $-$0.128$^{*}$\,{\scriptsize[$-$0.181, $-$0.085]} & $-$0.034$^{*}$\,{\scriptsize[$-$0.056, $-$0.010]} \\
+ & EXAONE $-$ Chronos-Bolt & $-$0.004\,{\scriptsize[$-$0.025, 0.018]} & $-$0.067$^{*}$\,{\scriptsize[$-$0.097, $-$0.034]} & $-$0.071$^{*}$\,{\scriptsize[$-$0.109, $-$0.035]} & $-$0.111$^{*}$\,{\scriptsize[$-$0.166, $-$0.064]} & $-$0.049$^{*}$\,{\scriptsize[$-$0.075, $-$0.023]} \\
+ & EXAONE $-$ Persistence & $-$0.070$^{*}$\,{\scriptsize[$-$0.085, $-$0.055]} & $-$0.146$^{*}$\,{\scriptsize[$-$0.170, $-$0.123]} & $-$0.162$^{*}$\,{\scriptsize[$-$0.194, $-$0.132]} & $-$0.190$^{*}$\,{\scriptsize[$-$0.235, $-$0.148]} & $-$0.087$^{*}$\,{\scriptsize[$-$0.103, $-$0.067]} \\
+\midrule
+RelMAE & EXAONE & 1.070\,{\scriptsize[1.047, 1.096]} & 1.117\,{\scriptsize[1.078, 1.160]} & 1.196\,{\scriptsize[1.114, 1.325]} & 1.217\,{\scriptsize[1.135, 1.314]} & 1.104\,{\scriptsize[1.057, 1.140]} \\
+ & TiRex & 1.027\,{\scriptsize[1.006, 1.048]} & 1.037\,{\scriptsize[1.003, 1.067]} & 1.043\,{\scriptsize[1.003, 1.087]} & 1.036\,{\scriptsize[0.998, 1.081]} & 0.995\,{\scriptsize[0.971, 1.022]} \\
+ & Chronos-Bolt & 1.075\,{\scriptsize[1.050, 1.098]} & 1.076\,{\scriptsize[1.042, 1.114]} & 1.080\,{\scriptsize[1.030, 1.135]} & 1.018\,{\scriptsize[0.960, 1.081]} & 0.991\,{\scriptsize[0.934, 1.048]} \\
+ & EXAONE $-$ TiRex & 0.043$^{*}$\,{\scriptsize[0.021, 0.068]} & 0.080$^{*}$\,{\scriptsize[0.042, 0.121]} & 0.153$^{*}$\,{\scriptsize[0.057, 0.308]} & 0.181$^{*}$\,{\scriptsize[0.107, 0.278]} & 0.109$^{*}$\,{\scriptsize[0.076, 0.140]} \\
+ & EXAONE $-$ Chronos-Bolt & $-$0.004\,{\scriptsize[$-$0.034, 0.026]} & 0.040\,{\scriptsize[$-$0.004, 0.089]} & 0.115$^{*}$\,{\scriptsize[0.024, 0.272]} & 0.199$^{*}$\,{\scriptsize[0.115, 0.305]} & 0.113$^{*}$\,{\scriptsize[0.065, 0.143]} \\
+\bottomrule
+\end{tabular}}
+\caption{Identical-window comparison, paper-style change (base $x(t-h)$, Eq.~11). Persistence here is the momentum signal. Cells show the estimate and, in brackets, the 95\% block-bootstrap interval; $^{*}$ marks a paired difference whose interval excludes 0.}
+\label{tab:ci-paper}
+\end{table}

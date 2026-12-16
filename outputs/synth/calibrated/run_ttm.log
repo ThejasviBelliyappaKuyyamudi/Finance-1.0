@@ -1,0 +1,11 @@
+Loading weights:   0%|          | 0/742 [00:00<?, ?it/s]Loading weights: 100%|██████████| 742/742 [00:00<00:00, 10668.32it/s]
+ttm cal_bond_etf: n=200 1s
+ttm cal_broad_etf: n=200 0s
+ttm cal_commodity_etf: n=200 0s
+ttm cal_commodity_futures: n=200 0s
+ttm cal_country_etf: n=200 0s
+ttm cal_crypto: n=200 0s
+ttm cal_fx: n=200 0s
+ttm cal_indices: n=200 0s
+ttm cal_sector_etf: n=200 0s
+ttm cal_sp500_stocks: n=200 0s

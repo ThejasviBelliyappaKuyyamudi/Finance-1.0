@@ -1,0 +1,1402 @@
+[
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLT",
+  "panel": 0,
+  "daily_vol": 0.009284284367746353,
+  "series_id": "cal_bond_etf-0-00000"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEF",
+  "panel": 0,
+  "daily_vol": 0.004145420410799295,
+  "series_id": "cal_bond_etf-0-00001"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "LQD",
+  "panel": 0,
+  "daily_vol": 0.005248098601483066,
+  "series_id": "cal_bond_etf-0-00002"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "EMB",
+  "panel": 0,
+  "daily_vol": 0.006047313338571168,
+  "series_id": "cal_bond_etf-0-00003"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BIL",
+  "panel": 0,
+  "daily_vol": 0.0005014848170074322,
+  "series_id": "cal_bond_etf-0-00004"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "AGG",
+  "panel": 0,
+  "daily_vol": 0.003303985334766433,
+  "series_id": "cal_bond_etf-0-00005"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "HYG",
+  "panel": 0,
+  "daily_vol": 0.005157594024150204,
+  "series_id": "cal_bond_etf-0-00006"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCIT",
+  "panel": 0,
+  "daily_vol": 0.0038573720878855755,
+  "series_id": "cal_bond_etf-0-00007"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BND",
+  "panel": 0,
+  "daily_vol": 0.003372334857699834,
+  "series_id": "cal_bond_etf-0-00008"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "SHY",
+  "panel": 0,
+  "daily_vol": 0.0010327888308629494,
+  "series_id": "cal_bond_etf-0-00009"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLH",
+  "panel": 0,
+  "daily_vol": 0.006806719199941926,
+  "series_id": "cal_bond_etf-0-00010"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEI",
+  "panel": 0,
+  "daily_vol": 0.0024613593341063604,
+  "series_id": "cal_bond_etf-0-00011"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "MUB",
+  "panel": 0,
+  "daily_vol": 0.0030083011134279013,
+  "series_id": "cal_bond_etf-0-00012"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TIP",
+  "panel": 0,
+  "daily_vol": 0.0036430740575378665,
+  "series_id": "cal_bond_etf-0-00013"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCSH",
+  "panel": 0,
+  "daily_vol": 0.0020574802417262904,
+  "series_id": "cal_bond_etf-0-00014"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "EMB",
+  "panel": 1,
+  "daily_vol": 0.006047313338571168,
+  "series_id": "cal_bond_etf-0-00015"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BND",
+  "panel": 1,
+  "daily_vol": 0.003372334857699834,
+  "series_id": "cal_bond_etf-0-00016"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEF",
+  "panel": 1,
+  "daily_vol": 0.004145420410799295,
+  "series_id": "cal_bond_etf-0-00017"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLT",
+  "panel": 1,
+  "daily_vol": 0.009284284367746353,
+  "series_id": "cal_bond_etf-0-00018"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCSH",
+  "panel": 1,
+  "daily_vol": 0.0020574802417262904,
+  "series_id": "cal_bond_etf-0-00019"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "SHY",
+  "panel": 1,
+  "daily_vol": 0.0010327888308629494,
+  "series_id": "cal_bond_etf-0-00020"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BIL",
+  "panel": 1,
+  "daily_vol": 0.0005014848170074322,
+  "series_id": "cal_bond_etf-0-00021"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "LQD",
+  "panel": 1,
+  "daily_vol": 0.005248098601483066,
+  "series_id": "cal_bond_etf-0-00022"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEI",
+  "panel": 1,
+  "daily_vol": 0.0024613593341063604,
+  "series_id": "cal_bond_etf-0-00023"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "MUB",
+  "panel": 1,
+  "daily_vol": 0.0030083011134279013,
+  "series_id": "cal_bond_etf-0-00024"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "AGG",
+  "panel": 1,
+  "daily_vol": 0.003303985334766433,
+  "series_id": "cal_bond_etf-0-00025"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "HYG",
+  "panel": 1,
+  "daily_vol": 0.005157594024150204,
+  "series_id": "cal_bond_etf-0-00026"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TIP",
+  "panel": 1,
+  "daily_vol": 0.0036430740575378665,
+  "series_id": "cal_bond_etf-0-00027"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCIT",
+  "panel": 1,
+  "daily_vol": 0.0038573720878855755,
+  "series_id": "cal_bond_etf-0-00028"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLH",
+  "panel": 1,
+  "daily_vol": 0.006806719199941926,
+  "series_id": "cal_bond_etf-0-00029"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEF",
+  "panel": 2,
+  "daily_vol": 0.004145420410799295,
+  "series_id": "cal_bond_etf-0-00030"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCIT",
+  "panel": 2,
+  "daily_vol": 0.0038573720878855755,
+  "series_id": "cal_bond_etf-0-00031"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BND",
+  "panel": 2,
+  "daily_vol": 0.003372334857699834,
+  "series_id": "cal_bond_etf-0-00032"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "EMB",
+  "panel": 2,
+  "daily_vol": 0.006047313338571168,
+  "series_id": "cal_bond_etf-0-00033"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "LQD",
+  "panel": 2,
+  "daily_vol": 0.005248098601483066,
+  "series_id": "cal_bond_etf-0-00034"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "AGG",
+  "panel": 2,
+  "daily_vol": 0.003303985334766433,
+  "series_id": "cal_bond_etf-0-00035"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCSH",
+  "panel": 2,
+  "daily_vol": 0.0020574802417262904,
+  "series_id": "cal_bond_etf-0-00036"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLH",
+  "panel": 2,
+  "daily_vol": 0.006806719199941926,
+  "series_id": "cal_bond_etf-0-00037"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "HYG",
+  "panel": 2,
+  "daily_vol": 0.005157594024150204,
+  "series_id": "cal_bond_etf-0-00038"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEI",
+  "panel": 2,
+  "daily_vol": 0.0024613593341063604,
+  "series_id": "cal_bond_etf-0-00039"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "SHY",
+  "panel": 2,
+  "daily_vol": 0.0010327888308629494,
+  "series_id": "cal_bond_etf-0-00040"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BIL",
+  "panel": 2,
+  "daily_vol": 0.0005014848170074322,
+  "series_id": "cal_bond_etf-0-00041"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "MUB",
+  "panel": 2,
+  "daily_vol": 0.0030083011134279013,
+  "series_id": "cal_bond_etf-0-00042"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TIP",
+  "panel": 2,
+  "daily_vol": 0.0036430740575378665,
+  "series_id": "cal_bond_etf-0-00043"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLT",
+  "panel": 2,
+  "daily_vol": 0.009284284367746353,
+  "series_id": "cal_bond_etf-0-00044"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TIP",
+  "panel": 3,
+  "daily_vol": 0.0036430740575378665,
+  "series_id": "cal_bond_etf-0-00045"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "MUB",
+  "panel": 3,
+  "daily_vol": 0.0030083011134279013,
+  "series_id": "cal_bond_etf-0-00046"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLT",
+  "panel": 3,
+  "daily_vol": 0.009284284367746353,
+  "series_id": "cal_bond_etf-0-00047"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "EMB",
+  "panel": 3,
+  "daily_vol": 0.006047313338571168,
+  "series_id": "cal_bond_etf-0-00048"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCSH",
+  "panel": 3,
+  "daily_vol": 0.0020574802417262904,
+  "series_id": "cal_bond_etf-0-00049"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "AGG",
+  "panel": 3,
+  "daily_vol": 0.003303985334766433,
+  "series_id": "cal_bond_etf-0-00050"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLH",
+  "panel": 3,
+  "daily_vol": 0.006806719199941926,
+  "series_id": "cal_bond_etf-0-00051"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "HYG",
+  "panel": 3,
+  "daily_vol": 0.005157594024150204,
+  "series_id": "cal_bond_etf-0-00052"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCIT",
+  "panel": 3,
+  "daily_vol": 0.0038573720878855755,
+  "series_id": "cal_bond_etf-0-00053"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BIL",
+  "panel": 3,
+  "daily_vol": 0.0005014848170074322,
+  "series_id": "cal_bond_etf-0-00054"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEF",
+  "panel": 3,
+  "daily_vol": 0.004145420410799295,
+  "series_id": "cal_bond_etf-0-00055"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "SHY",
+  "panel": 3,
+  "daily_vol": 0.0010327888308629494,
+  "series_id": "cal_bond_etf-0-00056"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEI",
+  "panel": 3,
+  "daily_vol": 0.0024613593341063604,
+  "series_id": "cal_bond_etf-0-00057"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "LQD",
+  "panel": 3,
+  "daily_vol": 0.005248098601483066,
+  "series_id": "cal_bond_etf-0-00058"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BND",
+  "panel": 3,
+  "daily_vol": 0.003372334857699834,
+  "series_id": "cal_bond_etf-0-00059"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEI",
+  "panel": 4,
+  "daily_vol": 0.0024613593341063604,
+  "series_id": "cal_bond_etf-0-00060"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLT",
+  "panel": 4,
+  "daily_vol": 0.009284284367746353,
+  "series_id": "cal_bond_etf-0-00061"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "EMB",
+  "panel": 4,
+  "daily_vol": 0.006047313338571168,
+  "series_id": "cal_bond_etf-0-00062"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLH",
+  "panel": 4,
+  "daily_vol": 0.006806719199941926,
+  "series_id": "cal_bond_etf-0-00063"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "MUB",
+  "panel": 4,
+  "daily_vol": 0.0030083011134279013,
+  "series_id": "cal_bond_etf-0-00064"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "SHY",
+  "panel": 4,
+  "daily_vol": 0.0010327888308629494,
+  "series_id": "cal_bond_etf-0-00065"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCSH",
+  "panel": 4,
+  "daily_vol": 0.0020574802417262904,
+  "series_id": "cal_bond_etf-0-00066"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BND",
+  "panel": 4,
+  "daily_vol": 0.003372334857699834,
+  "series_id": "cal_bond_etf-0-00067"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "HYG",
+  "panel": 4,
+  "daily_vol": 0.005157594024150204,
+  "series_id": "cal_bond_etf-0-00068"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCIT",
+  "panel": 4,
+  "daily_vol": 0.0038573720878855755,
+  "series_id": "cal_bond_etf-0-00069"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TIP",
+  "panel": 4,
+  "daily_vol": 0.0036430740575378665,
+  "series_id": "cal_bond_etf-0-00070"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "LQD",
+  "panel": 4,
+  "daily_vol": 0.005248098601483066,
+  "series_id": "cal_bond_etf-0-00071"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BIL",
+  "panel": 4,
+  "daily_vol": 0.0005014848170074322,
+  "series_id": "cal_bond_etf-0-00072"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "AGG",
+  "panel": 4,
+  "daily_vol": 0.003303985334766433,
+  "series_id": "cal_bond_etf-0-00073"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEF",
+  "panel": 4,
+  "daily_vol": 0.004145420410799295,
+  "series_id": "cal_bond_etf-0-00074"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEI",
+  "panel": 5,
+  "daily_vol": 0.0024613593341063604,
+  "series_id": "cal_bond_etf-0-00075"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLH",
+  "panel": 5,
+  "daily_vol": 0.006806719199941926,
+  "series_id": "cal_bond_etf-0-00076"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEF",
+  "panel": 5,
+  "daily_vol": 0.004145420410799295,
+  "series_id": "cal_bond_etf-0-00077"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCIT",
+  "panel": 5,
+  "daily_vol": 0.0038573720878855755,
+  "series_id": "cal_bond_etf-0-00078"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLT",
+  "panel": 5,
+  "daily_vol": 0.009284284367746353,
+  "series_id": "cal_bond_etf-0-00079"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "SHY",
+  "panel": 5,
+  "daily_vol": 0.0010327888308629494,
+  "series_id": "cal_bond_etf-0-00080"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TIP",
+  "panel": 5,
+  "daily_vol": 0.0036430740575378665,
+  "series_id": "cal_bond_etf-0-00081"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCSH",
+  "panel": 5,
+  "daily_vol": 0.0020574802417262904,
+  "series_id": "cal_bond_etf-0-00082"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "EMB",
+  "panel": 5,
+  "daily_vol": 0.006047313338571168,
+  "series_id": "cal_bond_etf-0-00083"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "HYG",
+  "panel": 5,
+  "daily_vol": 0.005157594024150204,
+  "series_id": "cal_bond_etf-0-00084"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BIL",
+  "panel": 5,
+  "daily_vol": 0.0005014848170074322,
+  "series_id": "cal_bond_etf-0-00085"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BND",
+  "panel": 5,
+  "daily_vol": 0.003372334857699834,
+  "series_id": "cal_bond_etf-0-00086"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "MUB",
+  "panel": 5,
+  "daily_vol": 0.0030083011134279013,
+  "series_id": "cal_bond_etf-0-00087"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "AGG",
+  "panel": 5,
+  "daily_vol": 0.003303985334766433,
+  "series_id": "cal_bond_etf-0-00088"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "LQD",
+  "panel": 5,
+  "daily_vol": 0.005248098601483066,
+  "series_id": "cal_bond_etf-0-00089"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BIL",
+  "panel": 6,
+  "daily_vol": 0.0005014848170074322,
+  "series_id": "cal_bond_etf-0-00090"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "EMB",
+  "panel": 6,
+  "daily_vol": 0.006047313338571168,
+  "series_id": "cal_bond_etf-0-00091"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "HYG",
+  "panel": 6,
+  "daily_vol": 0.005157594024150204,
+  "series_id": "cal_bond_etf-0-00092"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCIT",
+  "panel": 6,
+  "daily_vol": 0.0038573720878855755,
+  "series_id": "cal_bond_etf-0-00093"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "LQD",
+  "panel": 6,
+  "daily_vol": 0.005248098601483066,
+  "series_id": "cal_bond_etf-0-00094"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEI",
+  "panel": 6,
+  "daily_vol": 0.0024613593341063604,
+  "series_id": "cal_bond_etf-0-00095"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEF",
+  "panel": 6,
+  "daily_vol": 0.004145420410799295,
+  "series_id": "cal_bond_etf-0-00096"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCSH",
+  "panel": 6,
+  "daily_vol": 0.0020574802417262904,
+  "series_id": "cal_bond_etf-0-00097"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "AGG",
+  "panel": 6,
+  "daily_vol": 0.003303985334766433,
+  "series_id": "cal_bond_etf-0-00098"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLT",
+  "panel": 6,
+  "daily_vol": 0.009284284367746353,
+  "series_id": "cal_bond_etf-0-00099"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "SHY",
+  "panel": 6,
+  "daily_vol": 0.0010327888308629494,
+  "series_id": "cal_bond_etf-0-00100"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TIP",
+  "panel": 6,
+  "daily_vol": 0.0036430740575378665,
+  "series_id": "cal_bond_etf-0-00101"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BND",
+  "panel": 6,
+  "daily_vol": 0.003372334857699834,
+  "series_id": "cal_bond_etf-0-00102"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLH",
+  "panel": 6,
+  "daily_vol": 0.006806719199941926,
+  "series_id": "cal_bond_etf-0-00103"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "MUB",
+  "panel": 6,
+  "daily_vol": 0.0030083011134279013,
+  "series_id": "cal_bond_etf-0-00104"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLH",
+  "panel": 7,
+  "daily_vol": 0.006806719199941926,
+  "series_id": "cal_bond_etf-0-00105"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "HYG",
+  "panel": 7,
+  "daily_vol": 0.005157594024150204,
+  "series_id": "cal_bond_etf-0-00106"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "MUB",
+  "panel": 7,
+  "daily_vol": 0.0030083011134279013,
+  "series_id": "cal_bond_etf-0-00107"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "SHY",
+  "panel": 7,
+  "daily_vol": 0.0010327888308629494,
+  "series_id": "cal_bond_etf-0-00108"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "EMB",
+  "panel": 7,
+  "daily_vol": 0.006047313338571168,
+  "series_id": "cal_bond_etf-0-00109"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEI",
+  "panel": 7,
+  "daily_vol": 0.0024613593341063604,
+  "series_id": "cal_bond_etf-0-00110"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCSH",
+  "panel": 7,
+  "daily_vol": 0.0020574802417262904,
+  "series_id": "cal_bond_etf-0-00111"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLT",
+  "panel": 7,
+  "daily_vol": 0.009284284367746353,
+  "series_id": "cal_bond_etf-0-00112"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "AGG",
+  "panel": 7,
+  "daily_vol": 0.003303985334766433,
+  "series_id": "cal_bond_etf-0-00113"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCIT",
+  "panel": 7,
+  "daily_vol": 0.0038573720878855755,
+  "series_id": "cal_bond_etf-0-00114"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BIL",
+  "panel": 7,
+  "daily_vol": 0.0005014848170074322,
+  "series_id": "cal_bond_etf-0-00115"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEF",
+  "panel": 7,
+  "daily_vol": 0.004145420410799295,
+  "series_id": "cal_bond_etf-0-00116"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BND",
+  "panel": 7,
+  "daily_vol": 0.003372334857699834,
+  "series_id": "cal_bond_etf-0-00117"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "LQD",
+  "panel": 7,
+  "daily_vol": 0.005248098601483066,
+  "series_id": "cal_bond_etf-0-00118"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TIP",
+  "panel": 7,
+  "daily_vol": 0.0036430740575378665,
+  "series_id": "cal_bond_etf-0-00119"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "MUB",
+  "panel": 8,
+  "daily_vol": 0.0030083011134279013,
+  "series_id": "cal_bond_etf-0-00120"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLH",
+  "panel": 8,
+  "daily_vol": 0.006806719199941926,
+  "series_id": "cal_bond_etf-0-00121"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "AGG",
+  "panel": 8,
+  "daily_vol": 0.003303985334766433,
+  "series_id": "cal_bond_etf-0-00122"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "SHY",
+  "panel": 8,
+  "daily_vol": 0.0010327888308629494,
+  "series_id": "cal_bond_etf-0-00123"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "LQD",
+  "panel": 8,
+  "daily_vol": 0.005248098601483066,
+  "series_id": "cal_bond_etf-0-00124"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCSH",
+  "panel": 8,
+  "daily_vol": 0.0020574802417262904,
+  "series_id": "cal_bond_etf-0-00125"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEI",
+  "panel": 8,
+  "daily_vol": 0.0024613593341063604,
+  "series_id": "cal_bond_etf-0-00126"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TIP",
+  "panel": 8,
+  "daily_vol": 0.0036430740575378665,
+  "series_id": "cal_bond_etf-0-00127"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BIL",
+  "panel": 8,
+  "daily_vol": 0.0005014848170074322,
+  "series_id": "cal_bond_etf-0-00128"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLT",
+  "panel": 8,
+  "daily_vol": 0.009284284367746353,
+  "series_id": "cal_bond_etf-0-00129"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "EMB",
+  "panel": 8,
+  "daily_vol": 0.006047313338571168,
+  "series_id": "cal_bond_etf-0-00130"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCIT",
+  "panel": 8,
+  "daily_vol": 0.0038573720878855755,
+  "series_id": "cal_bond_etf-0-00131"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BND",
+  "panel": 8,
+  "daily_vol": 0.003372334857699834,
+  "series_id": "cal_bond_etf-0-00132"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "HYG",
+  "panel": 8,
+  "daily_vol": 0.005157594024150204,
+  "series_id": "cal_bond_etf-0-00133"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEF",
+  "panel": 8,
+  "daily_vol": 0.004145420410799295,
+  "series_id": "cal_bond_etf-0-00134"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "HYG",
+  "panel": 9,
+  "daily_vol": 0.005157594024150204,
+  "series_id": "cal_bond_etf-0-00135"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "MUB",
+  "panel": 9,
+  "daily_vol": 0.0030083011134279013,
+  "series_id": "cal_bond_etf-0-00136"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "LQD",
+  "panel": 9,
+  "daily_vol": 0.005248098601483066,
+  "series_id": "cal_bond_etf-0-00137"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "AGG",
+  "panel": 9,
+  "daily_vol": 0.003303985334766433,
+  "series_id": "cal_bond_etf-0-00138"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLT",
+  "panel": 9,
+  "daily_vol": 0.009284284367746353,
+  "series_id": "cal_bond_etf-0-00139"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEI",
+  "panel": 9,
+  "daily_vol": 0.0024613593341063604,
+  "series_id": "cal_bond_etf-0-00140"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BND",
+  "panel": 9,
+  "daily_vol": 0.003372334857699834,
+  "series_id": "cal_bond_etf-0-00141"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEF",
+  "panel": 9,
+  "daily_vol": 0.004145420410799295,
+  "series_id": "cal_bond_etf-0-00142"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BIL",
+  "panel": 9,
+  "daily_vol": 0.0005014848170074322,
+  "series_id": "cal_bond_etf-0-00143"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCIT",
+  "panel": 9,
+  "daily_vol": 0.0038573720878855755,
+  "series_id": "cal_bond_etf-0-00144"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "EMB",
+  "panel": 9,
+  "daily_vol": 0.006047313338571168,
+  "series_id": "cal_bond_etf-0-00145"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLH",
+  "panel": 9,
+  "daily_vol": 0.006806719199941926,
+  "series_id": "cal_bond_etf-0-00146"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TIP",
+  "panel": 9,
+  "daily_vol": 0.0036430740575378665,
+  "series_id": "cal_bond_etf-0-00147"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCSH",
+  "panel": 9,
+  "daily_vol": 0.0020574802417262904,
+  "series_id": "cal_bond_etf-0-00148"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "SHY",
+  "panel": 9,
+  "daily_vol": 0.0010327888308629494,
+  "series_id": "cal_bond_etf-0-00149"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BND",
+  "panel": 10,
+  "daily_vol": 0.003372334857699834,
+  "series_id": "cal_bond_etf-0-00150"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEI",
+  "panel": 10,
+  "daily_vol": 0.0024613593341063604,
+  "series_id": "cal_bond_etf-0-00151"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "LQD",
+  "panel": 10,
+  "daily_vol": 0.005248098601483066,
+  "series_id": "cal_bond_etf-0-00152"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "MUB",
+  "panel": 10,
+  "daily_vol": 0.0030083011134279013,
+  "series_id": "cal_bond_etf-0-00153"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BIL",
+  "panel": 10,
+  "daily_vol": 0.0005014848170074322,
+  "series_id": "cal_bond_etf-0-00154"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCSH",
+  "panel": 10,
+  "daily_vol": 0.0020574802417262904,
+  "series_id": "cal_bond_etf-0-00155"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "SHY",
+  "panel": 10,
+  "daily_vol": 0.0010327888308629494,
+  "series_id": "cal_bond_etf-0-00156"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "AGG",
+  "panel": 10,
+  "daily_vol": 0.003303985334766433,
+  "series_id": "cal_bond_etf-0-00157"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "HYG",
+  "panel": 10,
+  "daily_vol": 0.005157594024150204,
+  "series_id": "cal_bond_etf-0-00158"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEF",
+  "panel": 10,
+  "daily_vol": 0.004145420410799295,
+  "series_id": "cal_bond_etf-0-00159"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCIT",
+  "panel": 10,
+  "daily_vol": 0.0038573720878855755,
+  "series_id": "cal_bond_etf-0-00160"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TIP",
+  "panel": 10,
+  "daily_vol": 0.0036430740575378665,
+  "series_id": "cal_bond_etf-0-00161"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLH",
+  "panel": 10,
+  "daily_vol": 0.006806719199941926,
+  "series_id": "cal_bond_etf-0-00162"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "EMB",
+  "panel": 10,
+  "daily_vol": 0.006047313338571168,
+  "series_id": "cal_bond_etf-0-00163"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLT",
+  "panel": 10,
+  "daily_vol": 0.009284284367746353,
+  "series_id": "cal_bond_etf-0-00164"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "SHY",
+  "panel": 11,
+  "daily_vol": 0.0010327888308629494,
+  "series_id": "cal_bond_etf-0-00165"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BND",
+  "panel": 11,
+  "daily_vol": 0.003372334857699834,
+  "series_id": "cal_bond_etf-0-00166"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "HYG",
+  "panel": 11,
+  "daily_vol": 0.005157594024150204,
+  "series_id": "cal_bond_etf-0-00167"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEF",
+  "panel": 11,
+  "daily_vol": 0.004145420410799295,
+  "series_id": "cal_bond_etf-0-00168"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEI",
+  "panel": 11,
+  "daily_vol": 0.0024613593341063604,
+  "series_id": "cal_bond_etf-0-00169"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "AGG",
+  "panel": 11,
+  "daily_vol": 0.003303985334766433,
+  "series_id": "cal_bond_etf-0-00170"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCSH",
+  "panel": 11,
+  "daily_vol": 0.0020574802417262904,
+  "series_id": "cal_bond_etf-0-00171"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BIL",
+  "panel": 11,
+  "daily_vol": 0.0005014848170074322,
+  "series_id": "cal_bond_etf-0-00172"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "EMB",
+  "panel": 11,
+  "daily_vol": 0.006047313338571168,
+  "series_id": "cal_bond_etf-0-00173"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TIP",
+  "panel": 11,
+  "daily_vol": 0.0036430740575378665,
+  "series_id": "cal_bond_etf-0-00174"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "LQD",
+  "panel": 11,
+  "daily_vol": 0.005248098601483066,
+  "series_id": "cal_bond_etf-0-00175"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCIT",
+  "panel": 11,
+  "daily_vol": 0.0038573720878855755,
+  "series_id": "cal_bond_etf-0-00176"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLH",
+  "panel": 11,
+  "daily_vol": 0.006806719199941926,
+  "series_id": "cal_bond_etf-0-00177"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "MUB",
+  "panel": 11,
+  "daily_vol": 0.0030083011134279013,
+  "series_id": "cal_bond_etf-0-00178"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLT",
+  "panel": 11,
+  "daily_vol": 0.009284284367746353,
+  "series_id": "cal_bond_etf-0-00179"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "EMB",
+  "panel": 12,
+  "daily_vol": 0.006047313338571168,
+  "series_id": "cal_bond_etf-0-00180"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BND",
+  "panel": 12,
+  "daily_vol": 0.003372334857699834,
+  "series_id": "cal_bond_etf-0-00181"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLT",
+  "panel": 12,
+  "daily_vol": 0.009284284367746353,
+  "series_id": "cal_bond_etf-0-00182"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCSH",
+  "panel": 12,
+  "daily_vol": 0.0020574802417262904,
+  "series_id": "cal_bond_etf-0-00183"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "VCIT",
+  "panel": 12,
+  "daily_vol": 0.0038573720878855755,
+  "series_id": "cal_bond_etf-0-00184"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLH",
+  "panel": 12,
+  "daily_vol": 0.006806719199941926,
+  "series_id": "cal_bond_etf-0-00185"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "LQD",
+  "panel": 12,
+  "daily_vol": 0.005248098601483066,
+  "series_id": "cal_bond_etf-0-00186"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEI",
+  "panel": 12,
+  "daily_vol": 0.0024613593341063604,
+  "series_id": "cal_bond_etf-0-00187"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "AGG",
+  "panel": 12,
+  "daily_vol": 0.003303985334766433,
+  "series_id": "cal_bond_etf-0-00188"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BIL",
+  "panel": 12,
+  "daily_vol": 0.0005014848170074322,
+  "series_id": "cal_bond_etf-0-00189"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TIP",
+  "panel": 12,
+  "daily_vol": 0.0036430740575378665,
+  "series_id": "cal_bond_etf-0-00190"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "MUB",
+  "panel": 12,
+  "daily_vol": 0.0030083011134279013,
+  "series_id": "cal_bond_etf-0-00191"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "HYG",
+  "panel": 12,
+  "daily_vol": 0.005157594024150204,
+  "series_id": "cal_bond_etf-0-00192"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "IEF",
+  "panel": 12,
+  "daily_vol": 0.004145420410799295,
+  "series_id": "cal_bond_etf-0-00193"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "SHY",
+  "panel": 12,
+  "daily_vol": 0.0010327888308629494,
+  "series_id": "cal_bond_etf-0-00194"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "MUB",
+  "panel": 13,
+  "daily_vol": 0.0030083011134279013,
+  "series_id": "cal_bond_etf-0-00195"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BIL",
+  "panel": 13,
+  "daily_vol": 0.0005014848170074322,
+  "series_id": "cal_bond_etf-0-00196"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "BND",
+  "panel": 13,
+  "daily_vol": 0.003372334857699834,
+  "series_id": "cal_bond_etf-0-00197"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "TLT",
+  "panel": 13,
+  "daily_vol": 0.009284284367746353,
+  "series_id": "cal_bond_etf-0-00198"
+ },
+ {
+  "kind": "cal_bond_etf",
+  "ticker_profile": "HYG",
+  "panel": 13,
+  "daily_vol": 0.005157594024150204,
+  "series_id": "cal_bond_etf-0-00199"
+ }
+]

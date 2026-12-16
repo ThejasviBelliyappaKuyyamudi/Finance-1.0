@@ -1,0 +1,21 @@
+\begin{table}[H]\centering\scriptsize
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{Tier 1 (point)} & \multicolumn{2}{c}{Tier 2 (IC)} & \multicolumn{2}{c}{Tier 3 (portfolio)} & \\
+Model & Place & Avg.\ rank & Place & Avg.\ rank & Place & Avg.\ rank & Rank sum \\
+\midrule
+exaone-forecast & 1 & 6.79 & 1 & 7.72 & 1 & 7.89 & 3 \\
+timesfm-3.0-pytorch & 5 & 9.26 & 5 & 10.31 & 2 & 9.66 & 12 \\
+chronos-2-synth & 10 & 12.20 & 2 & 8.93 & 3 & 10.26 & 15 \\
+reverso-small & 7 & 10.02 & 3 & 9.16 & 7 & 13.91 & 17 \\
+tirex-1.1 & 2 & 7.30 & 4 & 10.05 & 15 & 16.41 & 21 \\
+chronos-2 & 9 & 10.62 & 15 & 16.85 & 10 & 15.86 & 34 \\
+timesfm-2.5-200m-pytorch & 8 & 10.45 & 6 & 10.97 & 21 & 17.83 & 35 \\
+chronos-bolt-base & 12 & 13.43 & 17 & 17.25 & 9 & 15.22 & 38 \\
+chronos-bolt-small & 13 & 13.48 & 14 & 16.84 & 16 & 16.75 & 43 \\
+t0-alpha & 14 & 14.07 & 26 & 19.22 & 4 & 11.39 & 44 \\
+\bottomrule
+\end{tabular}
+\caption{LG's published FinVerse results, 45 models, re-aggregated by me: average rank = geometric mean of per-cell ranks (report Eq.~13); place = position by that average; rank sum = sum of the three places. Top 10 shown.}
+\label{tab:pubagg}
+\end{table}

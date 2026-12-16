@@ -1,0 +1,1402 @@
+[
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "AOS",
+  "panel": 0,
+  "daily_vol": 0.017050208253224307,
+  "series_id": "cal_sp500_stocks-0-00000"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "AEP",
+  "panel": 0,
+  "daily_vol": 0.013061433923394468,
+  "series_id": "cal_sp500_stocks-0-00001"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "SNPS",
+  "panel": 0,
+  "daily_vol": 0.022044979309473373,
+  "series_id": "cal_sp500_stocks-0-00002"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "RDDT",
+  "panel": 0,
+  "daily_vol": 0.05109030224263537,
+  "series_id": "cal_sp500_stocks-0-00003"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "NWSA",
+  "panel": 0,
+  "daily_vol": 0.018655515892947692,
+  "series_id": "cal_sp500_stocks-0-00004"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "SO",
+  "panel": 0,
+  "daily_vol": 0.013390611173748634,
+  "series_id": "cal_sp500_stocks-0-00005"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ATO",
+  "panel": 0,
+  "daily_vol": 0.013081177591612295,
+  "series_id": "cal_sp500_stocks-0-00006"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "HUBB",
+  "panel": 0,
+  "daily_vol": 0.017737740450681834,
+  "series_id": "cal_sp500_stocks-0-00007"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "APP",
+  "panel": 0,
+  "daily_vol": 0.04793391292901961,
+  "series_id": "cal_sp500_stocks-0-00008"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CVS",
+  "panel": 0,
+  "daily_vol": 0.01805643135626356,
+  "series_id": "cal_sp500_stocks-0-00009"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "HWM",
+  "panel": 0,
+  "daily_vol": 0.025060908109097293,
+  "series_id": "cal_sp500_stocks-0-00010"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "PRU",
+  "panel": 0,
+  "daily_vol": 0.019800448911850236,
+  "series_id": "cal_sp500_stocks-0-00011"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "JBHT",
+  "panel": 0,
+  "daily_vol": 0.018419343317059432,
+  "series_id": "cal_sp500_stocks-0-00012"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "DECK",
+  "panel": 0,
+  "daily_vol": 0.026443798932218106,
+  "series_id": "cal_sp500_stocks-0-00013"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "PLTR",
+  "panel": 0,
+  "daily_vol": 0.042971547584867084,
+  "series_id": "cal_sp500_stocks-0-00014"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "FITB",
+  "panel": 0,
+  "daily_vol": 0.022112998934485064,
+  "series_id": "cal_sp500_stocks-0-00015"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "AJG",
+  "panel": 0,
+  "daily_vol": 0.01449872433133695,
+  "series_id": "cal_sp500_stocks-0-00016"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ADP",
+  "panel": 0,
+  "daily_vol": 0.015210679861396202,
+  "series_id": "cal_sp500_stocks-0-00017"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MET",
+  "panel": 0,
+  "daily_vol": 0.01886147315289832,
+  "series_id": "cal_sp500_stocks-0-00018"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "NSC",
+  "panel": 0,
+  "daily_vol": 0.017270363398965104,
+  "series_id": "cal_sp500_stocks-0-00019"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ADBE",
+  "panel": 0,
+  "daily_vol": 0.021447387474182643,
+  "series_id": "cal_sp500_stocks-0-00020"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "KHC",
+  "panel": 0,
+  "daily_vol": 0.017384160437705107,
+  "series_id": "cal_sp500_stocks-0-00021"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "REGN",
+  "panel": 0,
+  "daily_vol": 0.020710892052728785,
+  "series_id": "cal_sp500_stocks-0-00022"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "LYB",
+  "panel": 0,
+  "daily_vol": 0.022746553454477146,
+  "series_id": "cal_sp500_stocks-0-00023"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "NDAQ",
+  "panel": 0,
+  "daily_vol": 0.015305745647041253,
+  "series_id": "cal_sp500_stocks-0-00024"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "DDOG",
+  "panel": 0,
+  "daily_vol": 0.03772998927178004,
+  "series_id": "cal_sp500_stocks-0-00025"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "LNT",
+  "panel": 0,
+  "daily_vol": 0.013151488371127267,
+  "series_id": "cal_sp500_stocks-0-00026"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ABBV",
+  "panel": 0,
+  "daily_vol": 0.016901653730996325,
+  "series_id": "cal_sp500_stocks-0-00027"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CCI",
+  "panel": 0,
+  "daily_vol": 0.01631789851771394,
+  "series_id": "cal_sp500_stocks-0-00028"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "SYF",
+  "panel": 0,
+  "daily_vol": 0.024018363112858435,
+  "series_id": "cal_sp500_stocks-0-00029"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "BKNG",
+  "panel": 0,
+  "daily_vol": 0.02048042169647232,
+  "series_id": "cal_sp500_stocks-0-00030"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "AIG",
+  "panel": 0,
+  "daily_vol": 0.01968958857495717,
+  "series_id": "cal_sp500_stocks-0-00031"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "AAPL",
+  "panel": 0,
+  "daily_vol": 0.018033931750348713,
+  "series_id": "cal_sp500_stocks-0-00032"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "TRMB",
+  "panel": 0,
+  "daily_vol": 0.021569407892431718,
+  "series_id": "cal_sp500_stocks-0-00033"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "DOV",
+  "panel": 0,
+  "daily_vol": 0.016854787476728517,
+  "series_id": "cal_sp500_stocks-0-00034"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CEG",
+  "panel": 0,
+  "daily_vol": 0.030822459203418476,
+  "series_id": "cal_sp500_stocks-0-00035"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "UAL",
+  "panel": 0,
+  "daily_vol": 0.031553719835232086,
+  "series_id": "cal_sp500_stocks-0-00036"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MOS",
+  "panel": 0,
+  "daily_vol": 0.028113479950110366,
+  "series_id": "cal_sp500_stocks-0-00037"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "GDDY",
+  "panel": 0,
+  "daily_vol": 0.02348824244551788,
+  "series_id": "cal_sp500_stocks-0-00038"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "STZ",
+  "panel": 0,
+  "daily_vol": 0.016835244395094096,
+  "series_id": "cal_sp500_stocks-0-00039"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "KIM",
+  "panel": 0,
+  "daily_vol": 0.020268169435699437,
+  "series_id": "cal_sp500_stocks-0-00040"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "GNRC",
+  "panel": 0,
+  "daily_vol": 0.02865686714834931,
+  "series_id": "cal_sp500_stocks-0-00041"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "OXY",
+  "panel": 0,
+  "daily_vol": 0.0306056405886493,
+  "series_id": "cal_sp500_stocks-0-00042"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MCK",
+  "panel": 0,
+  "daily_vol": 0.01806612061722859,
+  "series_id": "cal_sp500_stocks-0-00043"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ABT",
+  "panel": 0,
+  "daily_vol": 0.015127139403254056,
+  "series_id": "cal_sp500_stocks-0-00044"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "DVA",
+  "panel": 0,
+  "daily_vol": 0.021264349134251237,
+  "series_id": "cal_sp500_stocks-0-00045"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "KEY",
+  "panel": 0,
+  "daily_vol": 0.024242142397332498,
+  "series_id": "cal_sp500_stocks-0-00046"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MSI",
+  "panel": 0,
+  "daily_vol": 0.015623817190659696,
+  "series_id": "cal_sp500_stocks-0-00047"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "KEYS",
+  "panel": 0,
+  "daily_vol": 0.020485044415701037,
+  "series_id": "cal_sp500_stocks-0-00048"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "IBM",
+  "panel": 0,
+  "daily_vol": 0.01753156765780101,
+  "series_id": "cal_sp500_stocks-0-00049"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ADBE",
+  "panel": 1,
+  "daily_vol": 0.021447387474182643,
+  "series_id": "cal_sp500_stocks-0-00050"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "HPQ",
+  "panel": 1,
+  "daily_vol": 0.02264205748574741,
+  "series_id": "cal_sp500_stocks-0-00051"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CRWD",
+  "panel": 1,
+  "daily_vol": 0.03550742305729902,
+  "series_id": "cal_sp500_stocks-0-00052"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "BBY",
+  "panel": 1,
+  "daily_vol": 0.02385692449263242,
+  "series_id": "cal_sp500_stocks-0-00053"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "WY",
+  "panel": 1,
+  "daily_vol": 0.019794161420955653,
+  "series_id": "cal_sp500_stocks-0-00054"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CFG",
+  "panel": 1,
+  "daily_vol": 0.023217431089252536,
+  "series_id": "cal_sp500_stocks-0-00055"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "TSN",
+  "panel": 1,
+  "daily_vol": 0.017634329229887485,
+  "series_id": "cal_sp500_stocks-0-00056"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "EBAY",
+  "panel": 1,
+  "daily_vol": 0.019449554723339386,
+  "series_id": "cal_sp500_stocks-0-00057"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MS",
+  "panel": 1,
+  "daily_vol": 0.01963221655008993,
+  "series_id": "cal_sp500_stocks-0-00058"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MRSH",
+  "panel": 1,
+  "daily_vol": 0.013061503706332495,
+  "series_id": "cal_sp500_stocks-0-00059"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "KEY",
+  "panel": 1,
+  "daily_vol": 0.024242142397332498,
+  "series_id": "cal_sp500_stocks-0-00060"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "HUM",
+  "panel": 1,
+  "daily_vol": 0.02191944748564914,
+  "series_id": "cal_sp500_stocks-0-00061"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CDW",
+  "panel": 1,
+  "daily_vol": 0.019770785436708876,
+  "series_id": "cal_sp500_stocks-0-00062"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "PODD",
+  "panel": 1,
+  "daily_vol": 0.02688406258835157,
+  "series_id": "cal_sp500_stocks-0-00063"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MMM",
+  "panel": 1,
+  "daily_vol": 0.016195591811108155,
+  "series_id": "cal_sp500_stocks-0-00064"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "PSA",
+  "panel": 1,
+  "daily_vol": 0.014571750609428558,
+  "series_id": "cal_sp500_stocks-0-00065"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "AME",
+  "panel": 1,
+  "daily_vol": 0.01529411138778309,
+  "series_id": "cal_sp500_stocks-0-00066"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "YUM",
+  "panel": 1,
+  "daily_vol": 0.015085982105423295,
+  "series_id": "cal_sp500_stocks-0-00067"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "APO",
+  "panel": 1,
+  "daily_vol": 0.023268050482609763,
+  "series_id": "cal_sp500_stocks-0-00068"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "SNPS",
+  "panel": 1,
+  "daily_vol": 0.022044979309473373,
+  "series_id": "cal_sp500_stocks-0-00069"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ROL",
+  "panel": 1,
+  "daily_vol": 0.01585015188617233,
+  "series_id": "cal_sp500_stocks-0-00070"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "LMT",
+  "panel": 1,
+  "daily_vol": 0.014893831760176937,
+  "series_id": "cal_sp500_stocks-0-00071"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MSCI",
+  "panel": 1,
+  "daily_vol": 0.01906852508376989,
+  "series_id": "cal_sp500_stocks-0-00072"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "NDSN",
+  "panel": 1,
+  "daily_vol": 0.017800134851793988,
+  "series_id": "cal_sp500_stocks-0-00073"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "BR",
+  "panel": 1,
+  "daily_vol": 0.014987495865178875,
+  "series_id": "cal_sp500_stocks-0-00074"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "RMD",
+  "panel": 1,
+  "daily_vol": 0.019783241553396225,
+  "series_id": "cal_sp500_stocks-0-00075"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "FISV",
+  "panel": 1,
+  "daily_vol": 0.02091119310847851,
+  "series_id": "cal_sp500_stocks-0-00076"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ARES",
+  "panel": 1,
+  "daily_vol": 0.022755201889808993,
+  "series_id": "cal_sp500_stocks-0-00077"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "DOC",
+  "panel": 1,
+  "daily_vol": 0.018495898433551244,
+  "series_id": "cal_sp500_stocks-0-00078"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MPWR",
+  "panel": 1,
+  "daily_vol": 0.02906742794301831,
+  "series_id": "cal_sp500_stocks-0-00079"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ROST",
+  "panel": 1,
+  "daily_vol": 0.019615490009313737,
+  "series_id": "cal_sp500_stocks-0-00080"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "IQV",
+  "panel": 1,
+  "daily_vol": 0.019542624915586403,
+  "series_id": "cal_sp500_stocks-0-00081"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "NEM",
+  "panel": 1,
+  "daily_vol": 0.02383422241461618,
+  "series_id": "cal_sp500_stocks-0-00082"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "GIS",
+  "panel": 1,
+  "daily_vol": 0.014064382193872911,
+  "series_id": "cal_sp500_stocks-0-00083"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "TKO",
+  "panel": 1,
+  "daily_vol": 0.024201162627167535,
+  "series_id": "cal_sp500_stocks-0-00084"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CINF",
+  "panel": 1,
+  "daily_vol": 0.017331929109496845,
+  "series_id": "cal_sp500_stocks-0-00085"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MO",
+  "panel": 1,
+  "daily_vol": 0.014541462263450778,
+  "series_id": "cal_sp500_stocks-0-00086"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MAR",
+  "panel": 1,
+  "daily_vol": 0.020066916122620293,
+  "series_id": "cal_sp500_stocks-0-00087"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "SNA",
+  "panel": 1,
+  "daily_vol": 0.016497461000062684,
+  "series_id": "cal_sp500_stocks-0-00088"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "EXPD",
+  "panel": 1,
+  "daily_vol": 0.01547605548797469,
+  "series_id": "cal_sp500_stocks-0-00089"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "PG",
+  "panel": 1,
+  "daily_vol": 0.011856933437460682,
+  "series_id": "cal_sp500_stocks-0-00090"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "NVR",
+  "panel": 1,
+  "daily_vol": 0.019330308101238522,
+  "series_id": "cal_sp500_stocks-0-00091"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ILMN",
+  "panel": 1,
+  "daily_vol": 0.027194880963212896,
+  "series_id": "cal_sp500_stocks-0-00092"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "A",
+  "panel": 1,
+  "daily_vol": 0.017382441763919086,
+  "series_id": "cal_sp500_stocks-0-00093"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ETR",
+  "panel": 1,
+  "daily_vol": 0.014834471019121357,
+  "series_id": "cal_sp500_stocks-0-00094"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CMS",
+  "panel": 1,
+  "daily_vol": 0.012902587202948195,
+  "series_id": "cal_sp500_stocks-0-00095"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "NKE",
+  "panel": 1,
+  "daily_vol": 0.0198835284246712,
+  "series_id": "cal_sp500_stocks-0-00096"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "GE",
+  "panel": 1,
+  "daily_vol": 0.021869499649292926,
+  "series_id": "cal_sp500_stocks-0-00097"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "BA",
+  "panel": 1,
+  "daily_vol": 0.02506709340231161,
+  "series_id": "cal_sp500_stocks-0-00098"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "SWK",
+  "panel": 1,
+  "daily_vol": 0.02222582741951124,
+  "series_id": "cal_sp500_stocks-0-00099"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ABBV",
+  "panel": 2,
+  "daily_vol": 0.016901653730996325,
+  "series_id": "cal_sp500_stocks-0-00100"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "UHS",
+  "panel": 2,
+  "daily_vol": 0.021442202338426457,
+  "series_id": "cal_sp500_stocks-0-00101"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "BLK",
+  "panel": 2,
+  "daily_vol": 0.01727635741443688,
+  "series_id": "cal_sp500_stocks-0-00102"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "DUK",
+  "panel": 2,
+  "daily_vol": 0.012714389798118222,
+  "series_id": "cal_sp500_stocks-0-00103"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ZBH",
+  "panel": 2,
+  "daily_vol": 0.0176481606961101,
+  "series_id": "cal_sp500_stocks-0-00104"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "PHM",
+  "panel": 2,
+  "daily_vol": 0.02261660616945109,
+  "series_id": "cal_sp500_stocks-0-00105"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "PH",
+  "panel": 2,
+  "daily_vol": 0.019336239995710377,
+  "series_id": "cal_sp500_stocks-0-00106"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "DGX",
+  "panel": 2,
+  "daily_vol": 0.0149160871412651,
+  "series_id": "cal_sp500_stocks-0-00107"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MTD",
+  "panel": 2,
+  "daily_vol": 0.018156133150895953,
+  "series_id": "cal_sp500_stocks-0-00108"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "EQIX",
+  "panel": 2,
+  "daily_vol": 0.01697143484180971,
+  "series_id": "cal_sp500_stocks-0-00109"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "NDAQ",
+  "panel": 2,
+  "daily_vol": 0.015305745647041253,
+  "series_id": "cal_sp500_stocks-0-00110"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "NRG",
+  "panel": 2,
+  "daily_vol": 0.026310471918878937,
+  "series_id": "cal_sp500_stocks-0-00111"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "BKR",
+  "panel": 2,
+  "daily_vol": 0.025797024768848036,
+  "series_id": "cal_sp500_stocks-0-00112"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "DPZ",
+  "panel": 2,
+  "daily_vol": 0.018709351459238976,
+  "series_id": "cal_sp500_stocks-0-00113"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "TKO",
+  "panel": 2,
+  "daily_vol": 0.024201162627167535,
+  "series_id": "cal_sp500_stocks-0-00114"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CPRT",
+  "panel": 2,
+  "daily_vol": 0.017153933789769843,
+  "series_id": "cal_sp500_stocks-0-00115"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "LUV",
+  "panel": 2,
+  "daily_vol": 0.023292311519492317,
+  "series_id": "cal_sp500_stocks-0-00116"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "HUBB",
+  "panel": 2,
+  "daily_vol": 0.017737740450681834,
+  "series_id": "cal_sp500_stocks-0-00117"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MRSH",
+  "panel": 2,
+  "daily_vol": 0.013061503706332495,
+  "series_id": "cal_sp500_stocks-0-00118"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "JNJ",
+  "panel": 2,
+  "daily_vol": 0.01169666489572837,
+  "series_id": "cal_sp500_stocks-0-00119"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "RL",
+  "panel": 2,
+  "daily_vol": 0.024276293713943683,
+  "series_id": "cal_sp500_stocks-0-00120"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "TDG",
+  "panel": 2,
+  "daily_vol": 0.02086157491593637,
+  "series_id": "cal_sp500_stocks-0-00121"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ED",
+  "panel": 2,
+  "daily_vol": 0.013060205858366746,
+  "series_id": "cal_sp500_stocks-0-00122"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "TPL",
+  "panel": 2,
+  "daily_vol": 0.028713658616075523,
+  "series_id": "cal_sp500_stocks-0-00123"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "IDXX",
+  "panel": 2,
+  "daily_vol": 0.020727464804860953,
+  "series_id": "cal_sp500_stocks-0-00124"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "PWR",
+  "panel": 2,
+  "daily_vol": 0.022680675682724204,
+  "series_id": "cal_sp500_stocks-0-00125"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "UDR",
+  "panel": 2,
+  "daily_vol": 0.015670074232629897,
+  "series_id": "cal_sp500_stocks-0-00126"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "LMT",
+  "panel": 2,
+  "daily_vol": 0.014893831760176937,
+  "series_id": "cal_sp500_stocks-0-00127"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "COO",
+  "panel": 2,
+  "daily_vol": 0.017636109061259387,
+  "series_id": "cal_sp500_stocks-0-00128"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "NVR",
+  "panel": 2,
+  "daily_vol": 0.019330308101238522,
+  "series_id": "cal_sp500_stocks-0-00129"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "NWS",
+  "panel": 2,
+  "daily_vol": 0.018727633648373987,
+  "series_id": "cal_sp500_stocks-0-00130"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "GE",
+  "panel": 2,
+  "daily_vol": 0.021869499649292926,
+  "series_id": "cal_sp500_stocks-0-00131"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "WYNN",
+  "panel": 2,
+  "daily_vol": 0.03000800246803163,
+  "series_id": "cal_sp500_stocks-0-00132"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CI",
+  "panel": 2,
+  "daily_vol": 0.01910440884053575,
+  "series_id": "cal_sp500_stocks-0-00133"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "OMC",
+  "panel": 2,
+  "daily_vol": 0.017599263567043947,
+  "series_id": "cal_sp500_stocks-0-00134"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "AMZN",
+  "panel": 2,
+  "daily_vol": 0.02076922203839976,
+  "series_id": "cal_sp500_stocks-0-00135"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CME",
+  "panel": 2,
+  "daily_vol": 0.015161715872855601,
+  "series_id": "cal_sp500_stocks-0-00136"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "WELL",
+  "panel": 2,
+  "daily_vol": 0.01945775773909817,
+  "series_id": "cal_sp500_stocks-0-00137"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "QCOM",
+  "panel": 2,
+  "daily_vol": 0.02449161946506417,
+  "series_id": "cal_sp500_stocks-0-00138"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "VRSK",
+  "panel": 2,
+  "daily_vol": 0.015523225288975782,
+  "series_id": "cal_sp500_stocks-0-00139"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "J",
+  "panel": 2,
+  "daily_vol": 0.01746746271422735,
+  "series_id": "cal_sp500_stocks-0-00140"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "HBAN",
+  "panel": 2,
+  "daily_vol": 0.020992267447752667,
+  "series_id": "cal_sp500_stocks-0-00141"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "EIX",
+  "panel": 2,
+  "daily_vol": 0.018043486853896524,
+  "series_id": "cal_sp500_stocks-0-00142"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "KMI",
+  "panel": 2,
+  "daily_vol": 0.01911726436682127,
+  "series_id": "cal_sp500_stocks-0-00143"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "APP",
+  "panel": 2,
+  "daily_vol": 0.04793391292901961,
+  "series_id": "cal_sp500_stocks-0-00144"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "BG",
+  "panel": 2,
+  "daily_vol": 0.01959433086065193,
+  "series_id": "cal_sp500_stocks-0-00145"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CTSH",
+  "panel": 2,
+  "daily_vol": 0.018775293806669504,
+  "series_id": "cal_sp500_stocks-0-00146"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "COIN",
+  "panel": 2,
+  "daily_vol": 0.05272747668370992,
+  "series_id": "cal_sp500_stocks-0-00147"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MGM",
+  "panel": 2,
+  "daily_vol": 0.028278009996847816,
+  "series_id": "cal_sp500_stocks-0-00148"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "INTC",
+  "panel": 2,
+  "daily_vol": 0.028267767224743275,
+  "series_id": "cal_sp500_stocks-0-00149"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "BG",
+  "panel": 3,
+  "daily_vol": 0.01959433086065193,
+  "series_id": "cal_sp500_stocks-0-00150"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ORCL",
+  "panel": 3,
+  "daily_vol": 0.0217352491457478,
+  "series_id": "cal_sp500_stocks-0-00151"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "APTV",
+  "panel": 3,
+  "daily_vol": 0.025559608300233495,
+  "series_id": "cal_sp500_stocks-0-00152"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ANET",
+  "panel": 3,
+  "daily_vol": 0.028580550517188705,
+  "series_id": "cal_sp500_stocks-0-00153"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MTB",
+  "panel": 3,
+  "daily_vol": 0.019810233949573552,
+  "series_id": "cal_sp500_stocks-0-00154"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CL",
+  "panel": 3,
+  "daily_vol": 0.012376476044458396,
+  "series_id": "cal_sp500_stocks-0-00155"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "SBUX",
+  "panel": 3,
+  "daily_vol": 0.017975756341834966,
+  "series_id": "cal_sp500_stocks-0-00156"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "AIZ",
+  "panel": 3,
+  "daily_vol": 0.016755922327816312,
+  "series_id": "cal_sp500_stocks-0-00157"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "BAC",
+  "panel": 3,
+  "daily_vol": 0.019053066970391885,
+  "series_id": "cal_sp500_stocks-0-00158"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MAA",
+  "panel": 3,
+  "daily_vol": 0.014971131118651282,
+  "series_id": "cal_sp500_stocks-0-00159"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ULTA",
+  "panel": 3,
+  "daily_vol": 0.02366909788842231,
+  "series_id": "cal_sp500_stocks-0-00160"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "DVN",
+  "panel": 3,
+  "daily_vol": 0.03168639708082294,
+  "series_id": "cal_sp500_stocks-0-00161"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "APO",
+  "panel": 3,
+  "daily_vol": 0.023268050482609763,
+  "series_id": "cal_sp500_stocks-0-00162"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CFG",
+  "panel": 3,
+  "daily_vol": 0.023217431089252536,
+  "series_id": "cal_sp500_stocks-0-00163"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "AES",
+  "panel": 3,
+  "daily_vol": 0.021941907296481405,
+  "series_id": "cal_sp500_stocks-0-00164"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "IEX",
+  "panel": 3,
+  "daily_vol": 0.014847750031948236,
+  "series_id": "cal_sp500_stocks-0-00165"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "BEN",
+  "panel": 3,
+  "daily_vol": 0.020213068115190393,
+  "series_id": "cal_sp500_stocks-0-00166"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "VMRK",
+  "panel": 3,
+  "daily_vol": 0.015504633420534977,
+  "series_id": "cal_sp500_stocks-0-00167"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "HRL",
+  "panel": 3,
+  "daily_vol": 0.01480858709568266,
+  "series_id": "cal_sp500_stocks-0-00168"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "VST",
+  "panel": 3,
+  "daily_vol": 0.02749425712156889,
+  "series_id": "cal_sp500_stocks-0-00169"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "RSG",
+  "panel": 3,
+  "daily_vol": 0.011903528870819927,
+  "series_id": "cal_sp500_stocks-0-00170"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "GEV",
+  "panel": 3,
+  "daily_vol": 0.03398237560298425,
+  "series_id": "cal_sp500_stocks-0-00171"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "LDOS",
+  "panel": 3,
+  "daily_vol": 0.01864464168348848,
+  "series_id": "cal_sp500_stocks-0-00172"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "WMT",
+  "panel": 3,
+  "daily_vol": 0.01384225261543314,
+  "series_id": "cal_sp500_stocks-0-00173"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "FAST",
+  "panel": 3,
+  "daily_vol": 0.016551165722987114,
+  "series_id": "cal_sp500_stocks-0-00174"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "NI",
+  "panel": 3,
+  "daily_vol": 0.014516826750318847,
+  "series_id": "cal_sp500_stocks-0-00175"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "GPC",
+  "panel": 3,
+  "daily_vol": 0.017438084347414118,
+  "series_id": "cal_sp500_stocks-0-00176"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "BR",
+  "panel": 3,
+  "daily_vol": 0.014987495865178875,
+  "series_id": "cal_sp500_stocks-0-00177"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "JBHT",
+  "panel": 3,
+  "daily_vol": 0.018419343317059432,
+  "series_id": "cal_sp500_stocks-0-00178"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "DHR",
+  "panel": 3,
+  "daily_vol": 0.015788115204986755,
+  "series_id": "cal_sp500_stocks-0-00179"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "EL",
+  "panel": 3,
+  "daily_vol": 0.02256627499733401,
+  "series_id": "cal_sp500_stocks-0-00180"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ZTS",
+  "panel": 3,
+  "daily_vol": 0.01754885718637833,
+  "series_id": "cal_sp500_stocks-0-00181"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "WYNN",
+  "panel": 3,
+  "daily_vol": 0.03000800246803163,
+  "series_id": "cal_sp500_stocks-0-00182"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "SNDK",
+  "panel": 3,
+  "daily_vol": 0.06598798135723971,
+  "series_id": "cal_sp500_stocks-0-00183"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ADI",
+  "panel": 3,
+  "daily_vol": 0.020690530726390866,
+  "series_id": "cal_sp500_stocks-0-00184"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "NOW",
+  "panel": 3,
+  "daily_vol": 0.026619493199481117,
+  "series_id": "cal_sp500_stocks-0-00185"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "COP",
+  "panel": 3,
+  "daily_vol": 0.0237600353767876,
+  "series_id": "cal_sp500_stocks-0-00186"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "HLT",
+  "panel": 3,
+  "daily_vol": 0.01795570120906069,
+  "series_id": "cal_sp500_stocks-0-00187"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "BKNG",
+  "panel": 3,
+  "daily_vol": 0.02048042169647232,
+  "series_id": "cal_sp500_stocks-0-00188"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "NTAP",
+  "panel": 3,
+  "daily_vol": 0.02243940565838044,
+  "series_id": "cal_sp500_stocks-0-00189"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "TDY",
+  "panel": 3,
+  "daily_vol": 0.01712875337315476,
+  "series_id": "cal_sp500_stocks-0-00190"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "TER",
+  "panel": 3,
+  "daily_vol": 0.02894480805716173,
+  "series_id": "cal_sp500_stocks-0-00191"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "DHI",
+  "panel": 3,
+  "daily_vol": 0.022304864448394728,
+  "series_id": "cal_sp500_stocks-0-00192"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "MO",
+  "panel": 3,
+  "daily_vol": 0.014541462263450778,
+  "series_id": "cal_sp500_stocks-0-00193"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "ED",
+  "panel": 3,
+  "daily_vol": 0.013060205858366746,
+  "series_id": "cal_sp500_stocks-0-00194"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CMI",
+  "panel": 3,
+  "daily_vol": 0.01780515326339228,
+  "series_id": "cal_sp500_stocks-0-00195"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "BLK",
+  "panel": 3,
+  "daily_vol": 0.01727635741443688,
+  "series_id": "cal_sp500_stocks-0-00196"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "GE",
+  "panel": 3,
+  "daily_vol": 0.021869499649292926,
+  "series_id": "cal_sp500_stocks-0-00197"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "WELL",
+  "panel": 3,
+  "daily_vol": 0.01945775773909817,
+  "series_id": "cal_sp500_stocks-0-00198"
+ },
+ {
+  "kind": "cal_sp500_stocks",
+  "ticker_profile": "CAT",
+  "panel": 3,
+  "daily_vol": 0.019660803182887175,
+  "series_id": "cal_sp500_stocks-0-00199"
+ }
+]

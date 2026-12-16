@@ -1,0 +1,8 @@
+{
+  "model": "yinglong-110m",
+  "model_type": "pretrained",
+  "model_size": "110M",
+  "submit_time": "2025-05-17",
+  "model_link": "https://huggingface.co/qcw2333/YingLong_110m",
+  "org": "Alibaba"
+}

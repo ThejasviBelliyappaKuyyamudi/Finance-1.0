@@ -1,0 +1,22 @@
+# Pinned versions used for the reported results (Python 3.12.16, Linux, CUDA build torch 2.15.0+cu132).
+# Install: python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt && pip install -e ".[finance]"
+torch==2.15.0
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+pyarrow==26.0.1
+matplotlib==3.11.2
+einops==0.8.2
+safetensors==0.8.0
+transformers==5.23.0
+huggingface_hub==2.4.0
+# data download
+yfinance==1.8.0
+requests==2.34.2
+lxml==6.1.3
+# baselines
+chronos-forecasting==2.3.2
+tirex-ts==1.4.2
+accelerate==1.16.0
+scikit-learn==1.9.1
+joblib==1.6.0

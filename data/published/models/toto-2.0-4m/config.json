@@ -1,0 +1,8 @@
+{
+  "model": "toto-2.0-4m",
+  "model_type": "pretrained",
+  "model_size": "4M",
+  "submit_time": "2025-04-30",
+  "model_link": "https://huggingface.co/Datadog/Toto-Open-Base-1.0",
+  "org": "Datadog"
+}

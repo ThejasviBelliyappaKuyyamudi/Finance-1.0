@@ -1,0 +1,8 @@
+{
+  "model": "ttm-r3",
+  "model_type": "pretrained",
+  "model_size": "1.4M",
+  "submit_time": "2026-05-21",
+  "model_link": "https://huggingface.co/ibm-granite/granite-timeseries-ttm-r3",
+  "org": "IBM Research"
+}

@@ -1,0 +1,26 @@
+\begin{table}[H]\centering\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+EXAONE, all windows & $h=5$ & $h=20$ & $h=65$ & $h=130$ & $h=260$ \\
+\midrule
+Forward RelMAE & 1.087\,{\scriptsize[1.063, 1.115]} & 1.151\,{\scriptsize[1.116, 1.194]} & 1.205\,{\scriptsize[1.129, 1.313]} & 1.211\,{\scriptsize[1.144, 1.317]} & 1.106\,{\scriptsize[1.070, 1.169]} \\
+Forward hit rate & 0.499\,{\scriptsize[0.483, 0.515]} & 0.496\,{\scriptsize[0.476, 0.516]} & 0.503\,{\scriptsize[0.471, 0.532]} & 0.490\,{\scriptsize[0.447, 0.539]} & 0.497\,{\scriptsize[0.465, 0.532]} \\
+Forward IC & $-$0.001\,{\scriptsize[$-$0.024, 0.022]} & 0.020\,{\scriptsize[$-$0.005, 0.046]} & 0.034\,{\scriptsize[0.005, 0.062]} & 0.006\,{\scriptsize[$-$0.047, 0.066]} & 0.038\,{\scriptsize[$-$0.015, 0.083]} \\
+\midrule
+Paper RelMAE & 1.086\,{\scriptsize[1.062, 1.115]} & 1.134\,{\scriptsize[1.097, 1.177]} & 1.193\,{\scriptsize[1.115, 1.308]} & 1.200\,{\scriptsize[1.098, 1.320]} & 1.115\,{\scriptsize[1.061, 1.165]} \\
+Paper hit rate & 0.718\,{\scriptsize[0.699, 0.738]} & 0.691\,{\scriptsize[0.669, 0.713]} & 0.695\,{\scriptsize[0.668, 0.722]} & 0.713\,{\scriptsize[0.686, 0.736]} & 0.720\,{\scriptsize[0.674, 0.756]} \\
+Paper IC & 0.539\,{\scriptsize[0.512, 0.565]} & 0.481\,{\scriptsize[0.454, 0.508]} & 0.464\,{\scriptsize[0.427, 0.497]} & 0.480\,{\scriptsize[0.440, 0.515]} & 0.560\,{\scriptsize[0.524, 0.599]} \\
+Hit rate $-$ persistence & $-$0.015$^{*}$\,{\scriptsize[$-$0.024, $-$0.005]} & $-$0.046$^{*}$\,{\scriptsize[$-$0.059, $-$0.033]} & $-$0.067$^{*}$\,{\scriptsize[$-$0.096, $-$0.044]} & $-$0.057$^{*}$\,{\scriptsize[$-$0.086, $-$0.032]} & $-$0.046$^{*}$\,{\scriptsize[$-$0.071, $-$0.025]} \\
+IC $-$ persistence & $-$0.071$^{*}$\,{\scriptsize[$-$0.083, $-$0.058]} & $-$0.155$^{*}$\,{\scriptsize[$-$0.172, $-$0.137]} & $-$0.174$^{*}$\,{\scriptsize[$-$0.207, $-$0.147]} & $-$0.190$^{*}$\,{\scriptsize[$-$0.235, $-$0.150]} & $-$0.095$^{*}$\,{\scriptsize[$-$0.117, $-$0.074]} \\
+\midrule
+50\% interval (q25--q75) & 0.480\,{\scriptsize[0.451, 0.507]} & 0.406\,{\scriptsize[0.382, 0.428]} & 0.335\,{\scriptsize[0.305, 0.365]} & 0.294\,{\scriptsize[0.256, 0.335]} & 0.300\,{\scriptsize[0.252, 0.358]} \\
+80\% interval (q10--q90) & 0.783\,{\scriptsize[0.752, 0.812]} & 0.700\,{\scriptsize[0.672, 0.726]} & 0.599\,{\scriptsize[0.557, 0.639]} & 0.524\,{\scriptsize[0.465, 0.583]} & 0.522\,{\scriptsize[0.455, 0.597]} \\
+90\% interval (q05--q95) & 0.883\,{\scriptsize[0.854, 0.907]} & 0.824\,{\scriptsize[0.797, 0.846]} & 0.726\,{\scriptsize[0.685, 0.763]} & 0.640\,{\scriptsize[0.579, 0.700]} & 0.629\,{\scriptsize[0.559, 0.707]} \\
+98\% interval (q01--q99) & 0.969\,{\scriptsize[0.949, 0.984]} & 0.951\,{\scriptsize[0.933, 0.965]} & 0.891\,{\scriptsize[0.863, 0.914]} & 0.826\,{\scriptsize[0.778, 0.869]} & 0.821\,{\scriptsize[0.771, 0.871]} \\
+Weighted quantile loss & 0.010\,{\scriptsize[0.009, 0.011]} & 0.021\,{\scriptsize[0.020, 0.023]} & 0.040\,{\scriptsize[0.036, 0.044]} & 0.060\,{\scriptsize[0.052, 0.068]} & 0.086\,{\scriptsize[0.079, 0.092]} \\
+\bottomrule
+\end{tabular}}
+\caption{EXAONE on all evaluation windows (about 300k forecast rows). Datasets are weighted equally within each horizon. Cells show the estimate and, in brackets, the 95\% block-bootstrap interval; $^{*}$ marks a paired difference whose interval excludes 0.}
+\label{tab:ci-full}
+\end{table}

@@ -1,0 +1,28 @@
+\begin{table}[H]\centering\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrr}
+\toprule
+Metric & Model & $h=5$ & $h=20$ & $h=65$ & $h=130$ & $h=260$ \\
+\midrule
+RelMAE & EXAONE & 1.069\,{\scriptsize[1.046, 1.094]} & 1.113\,{\scriptsize[1.074, 1.157]} & 1.202\,{\scriptsize[1.128, 1.310]} & 1.216\,{\scriptsize[1.161, 1.297]} & 1.095\,{\scriptsize[1.067, 1.132]} \\
+ & TiRex & 1.026\,{\scriptsize[1.006, 1.047]} & 1.035\,{\scriptsize[1.000, 1.065]} & 1.043\,{\scriptsize[1.002, 1.088]} & 1.033\,{\scriptsize[0.991, 1.085]} & 0.998\,{\scriptsize[0.966, 1.036]} \\
+ & Chronos-Bolt & 1.074\,{\scriptsize[1.049, 1.098]} & 1.069\,{\scriptsize[1.037, 1.104]} & 1.074\,{\scriptsize[1.023, 1.132]} & 1.022\,{\scriptsize[0.953, 1.095]} & 0.989\,{\scriptsize[0.921, 1.062]} \\
+ & EXAONE $-$ TiRex & 0.042$^{*}$\,{\scriptsize[0.020, 0.068]} & 0.078$^{*}$\,{\scriptsize[0.040, 0.120]} & 0.158$^{*}$\,{\scriptsize[0.067, 0.293]} & 0.183$^{*}$\,{\scriptsize[0.122, 0.273]} & 0.097$^{*}$\,{\scriptsize[0.064, 0.138]} \\
+ & EXAONE $-$ Chronos-Bolt & $-$0.005\,{\scriptsize[$-$0.035, 0.026]} & 0.044$^{*}$\,{\scriptsize[0.000, 0.092]} & 0.127$^{*}$\,{\scriptsize[0.034, 0.266]} & 0.194$^{*}$\,{\scriptsize[0.112, 0.313]} & 0.105$^{*}$\,{\scriptsize[0.042, 0.164]} \\
+\midrule
+Hit rate & EXAONE & 0.494\,{\scriptsize[0.472, 0.518]} & 0.496\,{\scriptsize[0.470, 0.521]} & 0.509\,{\scriptsize[0.483, 0.539]} & 0.482\,{\scriptsize[0.434, 0.531]} & 0.504\,{\scriptsize[0.482, 0.525]} \\
+ & TiRex & 0.519\,{\scriptsize[0.486, 0.551]} & 0.508\,{\scriptsize[0.473, 0.546]} & 0.511\,{\scriptsize[0.472, 0.554]} & 0.544\,{\scriptsize[0.492, 0.597]} & 0.538\,{\scriptsize[0.499, 0.570]} \\
+ & Chronos-Bolt & 0.479\,{\scriptsize[0.452, 0.506]} & 0.505\,{\scriptsize[0.470, 0.539]} & 0.514\,{\scriptsize[0.474, 0.557]} & 0.543\,{\scriptsize[0.488, 0.600]} & 0.550\,{\scriptsize[0.503, 0.600]} \\
+ & EXAONE $-$ TiRex & $-$0.024\,{\scriptsize[$-$0.051, 0.005]} & $-$0.012\,{\scriptsize[$-$0.042, 0.020]} & $-$0.002\,{\scriptsize[$-$0.045, 0.039]} & $-$0.062$^{*}$\,{\scriptsize[$-$0.105, $-$0.025]} & $-$0.034\,{\scriptsize[$-$0.066, 0.005]} \\
+ & EXAONE $-$ Chronos-Bolt & 0.015\,{\scriptsize[$-$0.009, 0.041]} & $-$0.008\,{\scriptsize[$-$0.049, 0.031]} & $-$0.005\,{\scriptsize[$-$0.042, 0.030]} & $-$0.061$^{*}$\,{\scriptsize[$-$0.119, $-$0.006]} & $-$0.046\,{\scriptsize[$-$0.105, 0.007]} \\
+\midrule
+IC & EXAONE & $-$0.008\,{\scriptsize[$-$0.040, 0.024]} & 0.024\,{\scriptsize[$-$0.020, 0.067]} & 0.052\,{\scriptsize[0.023, 0.081]} & 0.004\,{\scriptsize[$-$0.049, 0.064]} & 0.039\,{\scriptsize[0.016, 0.061]} \\
+ & TiRex & $-$0.014\,{\scriptsize[$-$0.055, 0.029]} & $-$0.000\,{\scriptsize[$-$0.047, 0.048]} & 0.012\,{\scriptsize[$-$0.034, 0.054]} & 0.024\,{\scriptsize[$-$0.024, 0.076]} & 0.045\,{\scriptsize[0.016, 0.079]} \\
+ & Chronos-Bolt & $-$0.049\,{\scriptsize[$-$0.090, $-$0.010]} & $-$0.018\,{\scriptsize[$-$0.055, 0.022]} & $-$0.009\,{\scriptsize[$-$0.051, 0.028]} & 0.029\,{\scriptsize[$-$0.003, 0.062]} & 0.052\,{\scriptsize[$-$0.015, 0.132]} \\
+ & EXAONE $-$ TiRex & 0.006\,{\scriptsize[$-$0.033, 0.046]} & 0.024\,{\scriptsize[$-$0.018, 0.068]} & 0.040\,{\scriptsize[$-$0.002, 0.082]} & $-$0.021\,{\scriptsize[$-$0.062, 0.025]} & $-$0.007\,{\scriptsize[$-$0.025, 0.016]} \\
+ & EXAONE $-$ Chronos-Bolt & 0.041$^{*}$\,{\scriptsize[0.000, 0.086]} & 0.041\,{\scriptsize[$-$0.013, 0.095]} & 0.061$^{*}$\,{\scriptsize[0.014, 0.112]} & $-$0.025\,{\scriptsize[$-$0.067, 0.021]} & $-$0.013\,{\scriptsize[$-$0.081, 0.048]} \\
+\bottomrule
+\end{tabular}}
+\caption{Identical-window comparison, forward change (base $x(t)$), pooled over datasets. RelMAE $<1$ beats persistence. Cells show the estimate and, in brackets, the 95\% block-bootstrap interval; $^{*}$ marks a paired difference whose interval excludes 0.}
+\label{tab:ci-forward}
+\end{table}

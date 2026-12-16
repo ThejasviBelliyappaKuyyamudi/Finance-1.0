@@ -1,0 +1,1402 @@
+[
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UNG",
+  "panel": 0,
+  "daily_vol": 0.03336918105770841,
+  "series_id": "cal_commodity_etf-0-00000"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBE",
+  "panel": 0,
+  "daily_vol": 0.01869705103911404,
+  "series_id": "cal_commodity_etf-0-00001"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PALL",
+  "panel": 0,
+  "daily_vol": 0.023572897439028684,
+  "series_id": "cal_commodity_etf-0-00002"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBB",
+  "panel": 0,
+  "daily_vol": 0.011779299302105395,
+  "series_id": "cal_commodity_etf-0-00003"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CPER",
+  "panel": 0,
+  "daily_vol": 0.018239315780542692,
+  "series_id": "cal_commodity_etf-0-00004"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CORN",
+  "panel": 0,
+  "daily_vol": 0.012233933392600095,
+  "series_id": "cal_commodity_etf-0-00005"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBC",
+  "panel": 0,
+  "daily_vol": 0.011458345963852746,
+  "series_id": "cal_commodity_etf-0-00006"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "USO",
+  "panel": 0,
+  "daily_vol": 0.02558051336594161,
+  "series_id": "cal_commodity_etf-0-00007"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBA",
+  "panel": 0,
+  "daily_vol": 0.00824854836276026,
+  "series_id": "cal_commodity_etf-0-00008"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SLV",
+  "panel": 0,
+  "daily_vol": 0.020179151185319995,
+  "series_id": "cal_commodity_etf-0-00009"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UGA",
+  "panel": 0,
+  "daily_vol": 0.023959486379738403,
+  "series_id": "cal_commodity_etf-0-00010"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "GLD",
+  "panel": 0,
+  "daily_vol": 0.010360839026898255,
+  "series_id": "cal_commodity_etf-0-00011"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PPLT",
+  "panel": 0,
+  "daily_vol": 0.01812549431937144,
+  "series_id": "cal_commodity_etf-0-00012"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SOYB",
+  "panel": 0,
+  "daily_vol": 0.010621344758820275,
+  "series_id": "cal_commodity_etf-0-00013"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "WEAT",
+  "panel": 0,
+  "daily_vol": 0.016640808862093404,
+  "series_id": "cal_commodity_etf-0-00014"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBB",
+  "panel": 1,
+  "daily_vol": 0.011779299302105395,
+  "series_id": "cal_commodity_etf-0-00015"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBA",
+  "panel": 1,
+  "daily_vol": 0.00824854836276026,
+  "series_id": "cal_commodity_etf-0-00016"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBE",
+  "panel": 1,
+  "daily_vol": 0.01869705103911404,
+  "series_id": "cal_commodity_etf-0-00017"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UNG",
+  "panel": 1,
+  "daily_vol": 0.03336918105770841,
+  "series_id": "cal_commodity_etf-0-00018"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "WEAT",
+  "panel": 1,
+  "daily_vol": 0.016640808862093404,
+  "series_id": "cal_commodity_etf-0-00019"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SLV",
+  "panel": 1,
+  "daily_vol": 0.020179151185319995,
+  "series_id": "cal_commodity_etf-0-00020"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CPER",
+  "panel": 1,
+  "daily_vol": 0.018239315780542692,
+  "series_id": "cal_commodity_etf-0-00021"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PALL",
+  "panel": 1,
+  "daily_vol": 0.023572897439028684,
+  "series_id": "cal_commodity_etf-0-00022"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "GLD",
+  "panel": 1,
+  "daily_vol": 0.010360839026898255,
+  "series_id": "cal_commodity_etf-0-00023"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PPLT",
+  "panel": 1,
+  "daily_vol": 0.01812549431937144,
+  "series_id": "cal_commodity_etf-0-00024"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CORN",
+  "panel": 1,
+  "daily_vol": 0.012233933392600095,
+  "series_id": "cal_commodity_etf-0-00025"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBC",
+  "panel": 1,
+  "daily_vol": 0.011458345963852746,
+  "series_id": "cal_commodity_etf-0-00026"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SOYB",
+  "panel": 1,
+  "daily_vol": 0.010621344758820275,
+  "series_id": "cal_commodity_etf-0-00027"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "USO",
+  "panel": 1,
+  "daily_vol": 0.02558051336594161,
+  "series_id": "cal_commodity_etf-0-00028"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UGA",
+  "panel": 1,
+  "daily_vol": 0.023959486379738403,
+  "series_id": "cal_commodity_etf-0-00029"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBE",
+  "panel": 2,
+  "daily_vol": 0.01869705103911404,
+  "series_id": "cal_commodity_etf-0-00030"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "USO",
+  "panel": 2,
+  "daily_vol": 0.02558051336594161,
+  "series_id": "cal_commodity_etf-0-00031"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBA",
+  "panel": 2,
+  "daily_vol": 0.00824854836276026,
+  "series_id": "cal_commodity_etf-0-00032"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBB",
+  "panel": 2,
+  "daily_vol": 0.011779299302105395,
+  "series_id": "cal_commodity_etf-0-00033"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PALL",
+  "panel": 2,
+  "daily_vol": 0.023572897439028684,
+  "series_id": "cal_commodity_etf-0-00034"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CORN",
+  "panel": 2,
+  "daily_vol": 0.012233933392600095,
+  "series_id": "cal_commodity_etf-0-00035"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "WEAT",
+  "panel": 2,
+  "daily_vol": 0.016640808862093404,
+  "series_id": "cal_commodity_etf-0-00036"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UGA",
+  "panel": 2,
+  "daily_vol": 0.023959486379738403,
+  "series_id": "cal_commodity_etf-0-00037"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBC",
+  "panel": 2,
+  "daily_vol": 0.011458345963852746,
+  "series_id": "cal_commodity_etf-0-00038"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "GLD",
+  "panel": 2,
+  "daily_vol": 0.010360839026898255,
+  "series_id": "cal_commodity_etf-0-00039"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SLV",
+  "panel": 2,
+  "daily_vol": 0.020179151185319995,
+  "series_id": "cal_commodity_etf-0-00040"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CPER",
+  "panel": 2,
+  "daily_vol": 0.018239315780542692,
+  "series_id": "cal_commodity_etf-0-00041"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PPLT",
+  "panel": 2,
+  "daily_vol": 0.01812549431937144,
+  "series_id": "cal_commodity_etf-0-00042"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SOYB",
+  "panel": 2,
+  "daily_vol": 0.010621344758820275,
+  "series_id": "cal_commodity_etf-0-00043"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UNG",
+  "panel": 2,
+  "daily_vol": 0.03336918105770841,
+  "series_id": "cal_commodity_etf-0-00044"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SOYB",
+  "panel": 3,
+  "daily_vol": 0.010621344758820275,
+  "series_id": "cal_commodity_etf-0-00045"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PPLT",
+  "panel": 3,
+  "daily_vol": 0.01812549431937144,
+  "series_id": "cal_commodity_etf-0-00046"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UNG",
+  "panel": 3,
+  "daily_vol": 0.03336918105770841,
+  "series_id": "cal_commodity_etf-0-00047"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBB",
+  "panel": 3,
+  "daily_vol": 0.011779299302105395,
+  "series_id": "cal_commodity_etf-0-00048"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "WEAT",
+  "panel": 3,
+  "daily_vol": 0.016640808862093404,
+  "series_id": "cal_commodity_etf-0-00049"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CORN",
+  "panel": 3,
+  "daily_vol": 0.012233933392600095,
+  "series_id": "cal_commodity_etf-0-00050"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UGA",
+  "panel": 3,
+  "daily_vol": 0.023959486379738403,
+  "series_id": "cal_commodity_etf-0-00051"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBC",
+  "panel": 3,
+  "daily_vol": 0.011458345963852746,
+  "series_id": "cal_commodity_etf-0-00052"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "USO",
+  "panel": 3,
+  "daily_vol": 0.02558051336594161,
+  "series_id": "cal_commodity_etf-0-00053"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CPER",
+  "panel": 3,
+  "daily_vol": 0.018239315780542692,
+  "series_id": "cal_commodity_etf-0-00054"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBE",
+  "panel": 3,
+  "daily_vol": 0.01869705103911404,
+  "series_id": "cal_commodity_etf-0-00055"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SLV",
+  "panel": 3,
+  "daily_vol": 0.020179151185319995,
+  "series_id": "cal_commodity_etf-0-00056"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "GLD",
+  "panel": 3,
+  "daily_vol": 0.010360839026898255,
+  "series_id": "cal_commodity_etf-0-00057"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PALL",
+  "panel": 3,
+  "daily_vol": 0.023572897439028684,
+  "series_id": "cal_commodity_etf-0-00058"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBA",
+  "panel": 3,
+  "daily_vol": 0.00824854836276026,
+  "series_id": "cal_commodity_etf-0-00059"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "GLD",
+  "panel": 4,
+  "daily_vol": 0.010360839026898255,
+  "series_id": "cal_commodity_etf-0-00060"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UNG",
+  "panel": 4,
+  "daily_vol": 0.03336918105770841,
+  "series_id": "cal_commodity_etf-0-00061"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBB",
+  "panel": 4,
+  "daily_vol": 0.011779299302105395,
+  "series_id": "cal_commodity_etf-0-00062"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UGA",
+  "panel": 4,
+  "daily_vol": 0.023959486379738403,
+  "series_id": "cal_commodity_etf-0-00063"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PPLT",
+  "panel": 4,
+  "daily_vol": 0.01812549431937144,
+  "series_id": "cal_commodity_etf-0-00064"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SLV",
+  "panel": 4,
+  "daily_vol": 0.020179151185319995,
+  "series_id": "cal_commodity_etf-0-00065"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "WEAT",
+  "panel": 4,
+  "daily_vol": 0.016640808862093404,
+  "series_id": "cal_commodity_etf-0-00066"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBA",
+  "panel": 4,
+  "daily_vol": 0.00824854836276026,
+  "series_id": "cal_commodity_etf-0-00067"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBC",
+  "panel": 4,
+  "daily_vol": 0.011458345963852746,
+  "series_id": "cal_commodity_etf-0-00068"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "USO",
+  "panel": 4,
+  "daily_vol": 0.02558051336594161,
+  "series_id": "cal_commodity_etf-0-00069"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SOYB",
+  "panel": 4,
+  "daily_vol": 0.010621344758820275,
+  "series_id": "cal_commodity_etf-0-00070"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PALL",
+  "panel": 4,
+  "daily_vol": 0.023572897439028684,
+  "series_id": "cal_commodity_etf-0-00071"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CPER",
+  "panel": 4,
+  "daily_vol": 0.018239315780542692,
+  "series_id": "cal_commodity_etf-0-00072"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CORN",
+  "panel": 4,
+  "daily_vol": 0.012233933392600095,
+  "series_id": "cal_commodity_etf-0-00073"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBE",
+  "panel": 4,
+  "daily_vol": 0.01869705103911404,
+  "series_id": "cal_commodity_etf-0-00074"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "GLD",
+  "panel": 5,
+  "daily_vol": 0.010360839026898255,
+  "series_id": "cal_commodity_etf-0-00075"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UGA",
+  "panel": 5,
+  "daily_vol": 0.023959486379738403,
+  "series_id": "cal_commodity_etf-0-00076"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBE",
+  "panel": 5,
+  "daily_vol": 0.01869705103911404,
+  "series_id": "cal_commodity_etf-0-00077"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "USO",
+  "panel": 5,
+  "daily_vol": 0.02558051336594161,
+  "series_id": "cal_commodity_etf-0-00078"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UNG",
+  "panel": 5,
+  "daily_vol": 0.03336918105770841,
+  "series_id": "cal_commodity_etf-0-00079"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SLV",
+  "panel": 5,
+  "daily_vol": 0.020179151185319995,
+  "series_id": "cal_commodity_etf-0-00080"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SOYB",
+  "panel": 5,
+  "daily_vol": 0.010621344758820275,
+  "series_id": "cal_commodity_etf-0-00081"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "WEAT",
+  "panel": 5,
+  "daily_vol": 0.016640808862093404,
+  "series_id": "cal_commodity_etf-0-00082"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBB",
+  "panel": 5,
+  "daily_vol": 0.011779299302105395,
+  "series_id": "cal_commodity_etf-0-00083"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBC",
+  "panel": 5,
+  "daily_vol": 0.011458345963852746,
+  "series_id": "cal_commodity_etf-0-00084"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CPER",
+  "panel": 5,
+  "daily_vol": 0.018239315780542692,
+  "series_id": "cal_commodity_etf-0-00085"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBA",
+  "panel": 5,
+  "daily_vol": 0.00824854836276026,
+  "series_id": "cal_commodity_etf-0-00086"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PPLT",
+  "panel": 5,
+  "daily_vol": 0.01812549431937144,
+  "series_id": "cal_commodity_etf-0-00087"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CORN",
+  "panel": 5,
+  "daily_vol": 0.012233933392600095,
+  "series_id": "cal_commodity_etf-0-00088"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PALL",
+  "panel": 5,
+  "daily_vol": 0.023572897439028684,
+  "series_id": "cal_commodity_etf-0-00089"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CPER",
+  "panel": 6,
+  "daily_vol": 0.018239315780542692,
+  "series_id": "cal_commodity_etf-0-00090"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBB",
+  "panel": 6,
+  "daily_vol": 0.011779299302105395,
+  "series_id": "cal_commodity_etf-0-00091"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBC",
+  "panel": 6,
+  "daily_vol": 0.011458345963852746,
+  "series_id": "cal_commodity_etf-0-00092"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "USO",
+  "panel": 6,
+  "daily_vol": 0.02558051336594161,
+  "series_id": "cal_commodity_etf-0-00093"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PALL",
+  "panel": 6,
+  "daily_vol": 0.023572897439028684,
+  "series_id": "cal_commodity_etf-0-00094"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "GLD",
+  "panel": 6,
+  "daily_vol": 0.010360839026898255,
+  "series_id": "cal_commodity_etf-0-00095"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBE",
+  "panel": 6,
+  "daily_vol": 0.01869705103911404,
+  "series_id": "cal_commodity_etf-0-00096"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "WEAT",
+  "panel": 6,
+  "daily_vol": 0.016640808862093404,
+  "series_id": "cal_commodity_etf-0-00097"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CORN",
+  "panel": 6,
+  "daily_vol": 0.012233933392600095,
+  "series_id": "cal_commodity_etf-0-00098"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UNG",
+  "panel": 6,
+  "daily_vol": 0.03336918105770841,
+  "series_id": "cal_commodity_etf-0-00099"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SLV",
+  "panel": 6,
+  "daily_vol": 0.020179151185319995,
+  "series_id": "cal_commodity_etf-0-00100"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SOYB",
+  "panel": 6,
+  "daily_vol": 0.010621344758820275,
+  "series_id": "cal_commodity_etf-0-00101"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBA",
+  "panel": 6,
+  "daily_vol": 0.00824854836276026,
+  "series_id": "cal_commodity_etf-0-00102"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UGA",
+  "panel": 6,
+  "daily_vol": 0.023959486379738403,
+  "series_id": "cal_commodity_etf-0-00103"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PPLT",
+  "panel": 6,
+  "daily_vol": 0.01812549431937144,
+  "series_id": "cal_commodity_etf-0-00104"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UGA",
+  "panel": 7,
+  "daily_vol": 0.023959486379738403,
+  "series_id": "cal_commodity_etf-0-00105"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBC",
+  "panel": 7,
+  "daily_vol": 0.011458345963852746,
+  "series_id": "cal_commodity_etf-0-00106"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PPLT",
+  "panel": 7,
+  "daily_vol": 0.01812549431937144,
+  "series_id": "cal_commodity_etf-0-00107"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SLV",
+  "panel": 7,
+  "daily_vol": 0.020179151185319995,
+  "series_id": "cal_commodity_etf-0-00108"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBB",
+  "panel": 7,
+  "daily_vol": 0.011779299302105395,
+  "series_id": "cal_commodity_etf-0-00109"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "GLD",
+  "panel": 7,
+  "daily_vol": 0.010360839026898255,
+  "series_id": "cal_commodity_etf-0-00110"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "WEAT",
+  "panel": 7,
+  "daily_vol": 0.016640808862093404,
+  "series_id": "cal_commodity_etf-0-00111"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UNG",
+  "panel": 7,
+  "daily_vol": 0.03336918105770841,
+  "series_id": "cal_commodity_etf-0-00112"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CORN",
+  "panel": 7,
+  "daily_vol": 0.012233933392600095,
+  "series_id": "cal_commodity_etf-0-00113"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "USO",
+  "panel": 7,
+  "daily_vol": 0.02558051336594161,
+  "series_id": "cal_commodity_etf-0-00114"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CPER",
+  "panel": 7,
+  "daily_vol": 0.018239315780542692,
+  "series_id": "cal_commodity_etf-0-00115"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBE",
+  "panel": 7,
+  "daily_vol": 0.01869705103911404,
+  "series_id": "cal_commodity_etf-0-00116"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBA",
+  "panel": 7,
+  "daily_vol": 0.00824854836276026,
+  "series_id": "cal_commodity_etf-0-00117"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PALL",
+  "panel": 7,
+  "daily_vol": 0.023572897439028684,
+  "series_id": "cal_commodity_etf-0-00118"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SOYB",
+  "panel": 7,
+  "daily_vol": 0.010621344758820275,
+  "series_id": "cal_commodity_etf-0-00119"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PPLT",
+  "panel": 8,
+  "daily_vol": 0.01812549431937144,
+  "series_id": "cal_commodity_etf-0-00120"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UGA",
+  "panel": 8,
+  "daily_vol": 0.023959486379738403,
+  "series_id": "cal_commodity_etf-0-00121"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CORN",
+  "panel": 8,
+  "daily_vol": 0.012233933392600095,
+  "series_id": "cal_commodity_etf-0-00122"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SLV",
+  "panel": 8,
+  "daily_vol": 0.020179151185319995,
+  "series_id": "cal_commodity_etf-0-00123"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PALL",
+  "panel": 8,
+  "daily_vol": 0.023572897439028684,
+  "series_id": "cal_commodity_etf-0-00124"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "WEAT",
+  "panel": 8,
+  "daily_vol": 0.016640808862093404,
+  "series_id": "cal_commodity_etf-0-00125"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "GLD",
+  "panel": 8,
+  "daily_vol": 0.010360839026898255,
+  "series_id": "cal_commodity_etf-0-00126"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SOYB",
+  "panel": 8,
+  "daily_vol": 0.010621344758820275,
+  "series_id": "cal_commodity_etf-0-00127"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CPER",
+  "panel": 8,
+  "daily_vol": 0.018239315780542692,
+  "series_id": "cal_commodity_etf-0-00128"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UNG",
+  "panel": 8,
+  "daily_vol": 0.03336918105770841,
+  "series_id": "cal_commodity_etf-0-00129"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBB",
+  "panel": 8,
+  "daily_vol": 0.011779299302105395,
+  "series_id": "cal_commodity_etf-0-00130"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "USO",
+  "panel": 8,
+  "daily_vol": 0.02558051336594161,
+  "series_id": "cal_commodity_etf-0-00131"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBA",
+  "panel": 8,
+  "daily_vol": 0.00824854836276026,
+  "series_id": "cal_commodity_etf-0-00132"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBC",
+  "panel": 8,
+  "daily_vol": 0.011458345963852746,
+  "series_id": "cal_commodity_etf-0-00133"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBE",
+  "panel": 8,
+  "daily_vol": 0.01869705103911404,
+  "series_id": "cal_commodity_etf-0-00134"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBC",
+  "panel": 9,
+  "daily_vol": 0.011458345963852746,
+  "series_id": "cal_commodity_etf-0-00135"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PPLT",
+  "panel": 9,
+  "daily_vol": 0.01812549431937144,
+  "series_id": "cal_commodity_etf-0-00136"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PALL",
+  "panel": 9,
+  "daily_vol": 0.023572897439028684,
+  "series_id": "cal_commodity_etf-0-00137"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CORN",
+  "panel": 9,
+  "daily_vol": 0.012233933392600095,
+  "series_id": "cal_commodity_etf-0-00138"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UNG",
+  "panel": 9,
+  "daily_vol": 0.03336918105770841,
+  "series_id": "cal_commodity_etf-0-00139"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "GLD",
+  "panel": 9,
+  "daily_vol": 0.010360839026898255,
+  "series_id": "cal_commodity_etf-0-00140"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBA",
+  "panel": 9,
+  "daily_vol": 0.00824854836276026,
+  "series_id": "cal_commodity_etf-0-00141"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBE",
+  "panel": 9,
+  "daily_vol": 0.01869705103911404,
+  "series_id": "cal_commodity_etf-0-00142"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CPER",
+  "panel": 9,
+  "daily_vol": 0.018239315780542692,
+  "series_id": "cal_commodity_etf-0-00143"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "USO",
+  "panel": 9,
+  "daily_vol": 0.02558051336594161,
+  "series_id": "cal_commodity_etf-0-00144"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBB",
+  "panel": 9,
+  "daily_vol": 0.011779299302105395,
+  "series_id": "cal_commodity_etf-0-00145"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UGA",
+  "panel": 9,
+  "daily_vol": 0.023959486379738403,
+  "series_id": "cal_commodity_etf-0-00146"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SOYB",
+  "panel": 9,
+  "daily_vol": 0.010621344758820275,
+  "series_id": "cal_commodity_etf-0-00147"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "WEAT",
+  "panel": 9,
+  "daily_vol": 0.016640808862093404,
+  "series_id": "cal_commodity_etf-0-00148"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SLV",
+  "panel": 9,
+  "daily_vol": 0.020179151185319995,
+  "series_id": "cal_commodity_etf-0-00149"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBA",
+  "panel": 10,
+  "daily_vol": 0.00824854836276026,
+  "series_id": "cal_commodity_etf-0-00150"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "GLD",
+  "panel": 10,
+  "daily_vol": 0.010360839026898255,
+  "series_id": "cal_commodity_etf-0-00151"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PALL",
+  "panel": 10,
+  "daily_vol": 0.023572897439028684,
+  "series_id": "cal_commodity_etf-0-00152"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PPLT",
+  "panel": 10,
+  "daily_vol": 0.01812549431937144,
+  "series_id": "cal_commodity_etf-0-00153"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CPER",
+  "panel": 10,
+  "daily_vol": 0.018239315780542692,
+  "series_id": "cal_commodity_etf-0-00154"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "WEAT",
+  "panel": 10,
+  "daily_vol": 0.016640808862093404,
+  "series_id": "cal_commodity_etf-0-00155"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SLV",
+  "panel": 10,
+  "daily_vol": 0.020179151185319995,
+  "series_id": "cal_commodity_etf-0-00156"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CORN",
+  "panel": 10,
+  "daily_vol": 0.012233933392600095,
+  "series_id": "cal_commodity_etf-0-00157"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBC",
+  "panel": 10,
+  "daily_vol": 0.011458345963852746,
+  "series_id": "cal_commodity_etf-0-00158"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBE",
+  "panel": 10,
+  "daily_vol": 0.01869705103911404,
+  "series_id": "cal_commodity_etf-0-00159"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "USO",
+  "panel": 10,
+  "daily_vol": 0.02558051336594161,
+  "series_id": "cal_commodity_etf-0-00160"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SOYB",
+  "panel": 10,
+  "daily_vol": 0.010621344758820275,
+  "series_id": "cal_commodity_etf-0-00161"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UGA",
+  "panel": 10,
+  "daily_vol": 0.023959486379738403,
+  "series_id": "cal_commodity_etf-0-00162"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBB",
+  "panel": 10,
+  "daily_vol": 0.011779299302105395,
+  "series_id": "cal_commodity_etf-0-00163"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UNG",
+  "panel": 10,
+  "daily_vol": 0.03336918105770841,
+  "series_id": "cal_commodity_etf-0-00164"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SLV",
+  "panel": 11,
+  "daily_vol": 0.020179151185319995,
+  "series_id": "cal_commodity_etf-0-00165"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBA",
+  "panel": 11,
+  "daily_vol": 0.00824854836276026,
+  "series_id": "cal_commodity_etf-0-00166"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBC",
+  "panel": 11,
+  "daily_vol": 0.011458345963852746,
+  "series_id": "cal_commodity_etf-0-00167"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBE",
+  "panel": 11,
+  "daily_vol": 0.01869705103911404,
+  "series_id": "cal_commodity_etf-0-00168"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "GLD",
+  "panel": 11,
+  "daily_vol": 0.010360839026898255,
+  "series_id": "cal_commodity_etf-0-00169"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CORN",
+  "panel": 11,
+  "daily_vol": 0.012233933392600095,
+  "series_id": "cal_commodity_etf-0-00170"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "WEAT",
+  "panel": 11,
+  "daily_vol": 0.016640808862093404,
+  "series_id": "cal_commodity_etf-0-00171"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CPER",
+  "panel": 11,
+  "daily_vol": 0.018239315780542692,
+  "series_id": "cal_commodity_etf-0-00172"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBB",
+  "panel": 11,
+  "daily_vol": 0.011779299302105395,
+  "series_id": "cal_commodity_etf-0-00173"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SOYB",
+  "panel": 11,
+  "daily_vol": 0.010621344758820275,
+  "series_id": "cal_commodity_etf-0-00174"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PALL",
+  "panel": 11,
+  "daily_vol": 0.023572897439028684,
+  "series_id": "cal_commodity_etf-0-00175"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "USO",
+  "panel": 11,
+  "daily_vol": 0.02558051336594161,
+  "series_id": "cal_commodity_etf-0-00176"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UGA",
+  "panel": 11,
+  "daily_vol": 0.023959486379738403,
+  "series_id": "cal_commodity_etf-0-00177"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PPLT",
+  "panel": 11,
+  "daily_vol": 0.01812549431937144,
+  "series_id": "cal_commodity_etf-0-00178"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UNG",
+  "panel": 11,
+  "daily_vol": 0.03336918105770841,
+  "series_id": "cal_commodity_etf-0-00179"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBB",
+  "panel": 12,
+  "daily_vol": 0.011779299302105395,
+  "series_id": "cal_commodity_etf-0-00180"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBA",
+  "panel": 12,
+  "daily_vol": 0.00824854836276026,
+  "series_id": "cal_commodity_etf-0-00181"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UNG",
+  "panel": 12,
+  "daily_vol": 0.03336918105770841,
+  "series_id": "cal_commodity_etf-0-00182"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "WEAT",
+  "panel": 12,
+  "daily_vol": 0.016640808862093404,
+  "series_id": "cal_commodity_etf-0-00183"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "USO",
+  "panel": 12,
+  "daily_vol": 0.02558051336594161,
+  "series_id": "cal_commodity_etf-0-00184"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UGA",
+  "panel": 12,
+  "daily_vol": 0.023959486379738403,
+  "series_id": "cal_commodity_etf-0-00185"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PALL",
+  "panel": 12,
+  "daily_vol": 0.023572897439028684,
+  "series_id": "cal_commodity_etf-0-00186"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "GLD",
+  "panel": 12,
+  "daily_vol": 0.010360839026898255,
+  "series_id": "cal_commodity_etf-0-00187"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CORN",
+  "panel": 12,
+  "daily_vol": 0.012233933392600095,
+  "series_id": "cal_commodity_etf-0-00188"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CPER",
+  "panel": 12,
+  "daily_vol": 0.018239315780542692,
+  "series_id": "cal_commodity_etf-0-00189"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SOYB",
+  "panel": 12,
+  "daily_vol": 0.010621344758820275,
+  "series_id": "cal_commodity_etf-0-00190"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PPLT",
+  "panel": 12,
+  "daily_vol": 0.01812549431937144,
+  "series_id": "cal_commodity_etf-0-00191"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBC",
+  "panel": 12,
+  "daily_vol": 0.011458345963852746,
+  "series_id": "cal_commodity_etf-0-00192"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBE",
+  "panel": 12,
+  "daily_vol": 0.01869705103911404,
+  "series_id": "cal_commodity_etf-0-00193"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "SLV",
+  "panel": 12,
+  "daily_vol": 0.020179151185319995,
+  "series_id": "cal_commodity_etf-0-00194"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "PPLT",
+  "panel": 13,
+  "daily_vol": 0.01812549431937144,
+  "series_id": "cal_commodity_etf-0-00195"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "CPER",
+  "panel": 13,
+  "daily_vol": 0.018239315780542692,
+  "series_id": "cal_commodity_etf-0-00196"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBA",
+  "panel": 13,
+  "daily_vol": 0.00824854836276026,
+  "series_id": "cal_commodity_etf-0-00197"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "UNG",
+  "panel": 13,
+  "daily_vol": 0.03336918105770841,
+  "series_id": "cal_commodity_etf-0-00198"
+ },
+ {
+  "kind": "cal_commodity_etf",
+  "ticker_profile": "DBC",
+  "panel": 13,
+  "daily_vol": 0.011458345963852746,
+  "series_id": "cal_commodity_etf-0-00199"
+ }
+]

@@ -1,0 +1,8 @@
+{
+  "model": "tirex-2-zs",
+  "model_type": "pretrained",
+  "model_size": "35M",
+  "submit_time": "",
+  "model_link": "https://huggingface.co/Salesforce/tirex",
+  "org": "Salesforce"
+}

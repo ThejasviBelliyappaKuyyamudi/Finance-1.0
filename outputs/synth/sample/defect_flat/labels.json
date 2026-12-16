@@ -1,0 +1,4802 @@
+[
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.019748420397658468,
+  "drift": -0.0005260895443721282,
+  "stressed_share": 0.5019230769230769,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 136,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 139,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 96,
+    "length": 20
+   }
+  ],
+  "series_id": "regime_sv-0-00000"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01317833354066365,
+  "drift": 0.0006243798310571491,
+  "stressed_share": 0.2230769230769231,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 180,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 53,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 21,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00001"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.018241160927628394,
+  "drift": -0.00016947918367750685,
+  "stressed_share": 0.36538461538461536,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 56,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 170,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 57,
+    "length": 8
+   }
+  ],
+  "series_id": "regime_sv-0-00002"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.013902058436596153,
+  "drift": 7.388739780217628e-05,
+  "stressed_share": 0.27115384615384613,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 179,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 93,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 37,
+    "length": 10
+   }
+  ],
+  "series_id": "regime_sv-0-00003"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.024848239182507177,
+  "drift": 0.0008318510586971914,
+  "stressed_share": 0.20961538461538462,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 112,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 77,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 4,
+    "length": 19
+   }
+  ],
+  "series_id": "regime_sv-0-00004"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.019343486367916243,
+  "drift": -0.0002656901132364433,
+  "stressed_share": 0.2903846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 107,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 182,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 71,
+    "length": 11
+   }
+  ],
+  "series_id": "regime_sv-0-00005"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.017798516476314176,
+  "drift": 0.00041567354475903473,
+  "stressed_share": 0.2173076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 15,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 133,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 192,
+    "length": 11
+   }
+  ],
+  "series_id": "regime_sv-0-00006"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01939546729832458,
+  "drift": -0.0006874071824206894,
+  "stressed_share": 0.3346153846153846,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 191,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 99,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 110,
+    "length": 7
+   }
+  ],
+  "series_id": "regime_sv-0-00007"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.03498497263575822,
+  "drift": 0.00010548462488035137,
+  "stressed_share": 0.19038461538461537,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 99,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 111,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 99,
+    "length": 9
+   }
+  ],
+  "series_id": "regime_sv-0-00008"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.020843024424115782,
+  "drift": 0.0006092552380620594,
+  "stressed_share": 0.2903846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 222,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 194,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 218,
+    "length": 7
+   }
+  ],
+  "series_id": "regime_sv-0-00009"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.020137116428932494,
+  "drift": -0.00014234970779477215,
+  "stressed_share": 0.09038461538461538,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 91,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 226,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 167,
+    "length": 16
+   }
+  ],
+  "series_id": "regime_sv-0-00010"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.016970556404375385,
+  "drift": -0.00012129877306111034,
+  "stressed_share": 0.36346153846153845,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 210,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 85,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 175,
+    "length": 18
+   }
+  ],
+  "series_id": "regime_sv-0-00011"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.0187941438687354,
+  "drift": 0.0008019664156343745,
+  "stressed_share": 0.11346153846153846,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 78,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 198,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 83,
+    "length": 16
+   }
+  ],
+  "series_id": "regime_sv-0-00012"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01348699021347796,
+  "drift": 0.00013682963084015785,
+  "stressed_share": 0.325,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 168,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 168,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 108,
+    "length": 19
+   }
+  ],
+  "series_id": "regime_sv-0-00013"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.014105140282045108,
+  "drift": 0.00036585246419726966,
+  "stressed_share": 0.43846153846153846,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 196,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 102,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 67,
+    "length": 16
+   }
+  ],
+  "series_id": "regime_sv-0-00014"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.031022761751966388,
+  "drift": 0.0003224995077163317,
+  "stressed_share": 0.2423076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 39,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 176,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 62,
+    "length": 11
+   }
+  ],
+  "series_id": "regime_sv-0-00015"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01974063472576275,
+  "drift": -0.0021041566949478257,
+  "stressed_share": 0.15384615384615385,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 201,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 36,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 234,
+    "length": 5
+   }
+  ],
+  "series_id": "regime_sv-0-00016"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.018514462691614986,
+  "drift": 0.00019420758236184923,
+  "stressed_share": 0.3403846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 71,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 49,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 120,
+    "length": 18
+   }
+  ],
+  "series_id": "regime_sv-0-00017"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.017175528536279048,
+  "drift": 0.0005457543825455582,
+  "stressed_share": 0.4269230769230769,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 227,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 40,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 71,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00018"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.028323266570048578,
+  "drift": 0.00021931306467442934,
+  "stressed_share": 0.575,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 64,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 117,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 18,
+    "length": 8
+   }
+  ],
+  "series_id": "regime_sv-0-00019"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.016584332849208974,
+  "drift": 0.0005300681248316512,
+  "stressed_share": 0.2173076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 30,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 199,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 169,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00020"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.021490849054653375,
+  "drift": 0.001017745467786778,
+  "stressed_share": 0.14423076923076922,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 181,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 113,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 144,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00021"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01701144664522219,
+  "drift": -0.0012745223481903305,
+  "stressed_share": 0.1673076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 184,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 186,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 138,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00022"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.016257364497807857,
+  "drift": -9.216093316860977e-05,
+  "stressed_share": 0.2,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 41,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 160,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 168,
+    "length": 16
+   }
+  ],
+  "series_id": "regime_sv-0-00023"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.014651123366340384,
+  "drift": 0.0008586537284753625,
+  "stressed_share": 0.2173076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 81,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 134,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 229,
+    "length": 7
+   }
+  ],
+  "series_id": "regime_sv-0-00024"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.013153887053170834,
+  "drift": 0.001204984249234405,
+  "stressed_share": 0.3057692307692308,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 13,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 37,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 53,
+    "length": 20
+   }
+  ],
+  "series_id": "regime_sv-0-00025"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.020389817463874724,
+  "drift": 0.000295273953153374,
+  "stressed_share": 0.4519230769230769,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 237,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 197,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 99,
+    "length": 6
+   }
+  ],
+  "series_id": "regime_sv-0-00026"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.013678179734165704,
+  "drift": 0.0019462753045909847,
+  "stressed_share": 0.2403846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 208,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 168,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 154,
+    "length": 5
+   }
+  ],
+  "series_id": "regime_sv-0-00027"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.019494371186127533,
+  "drift": -0.0005862031951221495,
+  "stressed_share": 0.4,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 162,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 137,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 74,
+    "length": 13
+   }
+  ],
+  "series_id": "regime_sv-0-00028"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.022304264266559723,
+  "drift": -0.00092284382481513,
+  "stressed_share": 0.33653846153846156,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 43,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 48,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 38,
+    "length": 5
+   }
+  ],
+  "series_id": "regime_sv-0-00029"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.016127336391996445,
+  "drift": -0.000258676611944655,
+  "stressed_share": 0.25,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 214,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 179,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 129,
+    "length": 10
+   }
+  ],
+  "series_id": "regime_sv-0-00030"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.013877385223494458,
+  "drift": 0.0008612828578993671,
+  "stressed_share": 0.34615384615384615,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 117,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 83,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 178,
+    "length": 20
+   }
+  ],
+  "series_id": "regime_sv-0-00031"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01383385592833853,
+  "drift": 0.00021432561788963696,
+  "stressed_share": 0.4673076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 171,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 211,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 98,
+    "length": 16
+   }
+  ],
+  "series_id": "regime_sv-0-00032"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.024459047028576878,
+  "drift": 0.00031265827602630305,
+  "stressed_share": 0.2903846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 221,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 157,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 220,
+    "length": 10
+   }
+  ],
+  "series_id": "regime_sv-0-00033"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.015092005032254802,
+  "drift": 0.0009367540766980374,
+  "stressed_share": 0.34423076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 97,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 24,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 161,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00034"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.0236308931229516,
+  "drift": 0.0008220276601603674,
+  "stressed_share": 0.1519230769230769,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 104,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 169,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 158,
+    "length": 19
+   }
+  ],
+  "series_id": "regime_sv-0-00035"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01641149128584236,
+  "drift": -0.0007186975137237389,
+  "stressed_share": 0.38461538461538464,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 236,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 41,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 239,
+    "length": 20
+   }
+  ],
+  "series_id": "regime_sv-0-00036"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.016159642762837458,
+  "drift": 0.0009902626307831837,
+  "stressed_share": 0.24423076923076922,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 124,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 59,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 149,
+    "length": 9
+   }
+  ],
+  "series_id": "regime_sv-0-00037"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.03128017241095579,
+  "drift": -0.0002750051987674627,
+  "stressed_share": 0.38076923076923075,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 39,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 225,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 103,
+    "length": 13
+   }
+  ],
+  "series_id": "regime_sv-0-00038"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02042330143170329,
+  "drift": 0.0011320209600961682,
+  "stressed_share": 0.3,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 33,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 117,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 234,
+    "length": 9
+   }
+  ],
+  "series_id": "regime_sv-0-00039"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.021961364109374375,
+  "drift": 0.00030280343183037477,
+  "stressed_share": 0.40192307692307694,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 121,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 97,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 29,
+    "length": 5
+   }
+  ],
+  "series_id": "regime_sv-0-00040"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.029736068798241238,
+  "drift": 0.0003999211008849951,
+  "stressed_share": 0.17884615384615385,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 127,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 44,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 16,
+    "length": 18
+   }
+  ],
+  "series_id": "regime_sv-0-00041"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.018678811054842665,
+  "drift": -0.00019495120208136953,
+  "stressed_share": 0.26346153846153847,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 96,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 31,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 224,
+    "length": 19
+   }
+  ],
+  "series_id": "regime_sv-0-00042"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.0251617765474439,
+  "drift": -0.0007734445739332465,
+  "stressed_share": 0.19807692307692307,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 185,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 105,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 122,
+    "length": 20
+   }
+  ],
+  "series_id": "regime_sv-0-00043"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.010516804318974754,
+  "drift": -0.001024357910044606,
+  "stressed_share": 0.2230769230769231,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 22,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 174,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 132,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00044"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.030816728500854748,
+  "drift": 0.0006128432817400283,
+  "stressed_share": 0.14423076923076922,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 140,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 1,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 145,
+    "length": 19
+   }
+  ],
+  "series_id": "regime_sv-0-00045"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.012439836639214033,
+  "drift": -0.0002420314517448002,
+  "stressed_share": 0.11730769230769231,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 193,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 4,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 158,
+    "length": 7
+   }
+  ],
+  "series_id": "regime_sv-0-00046"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.019050201175921776,
+  "drift": 0.001265353611405247,
+  "stressed_share": 0.25384615384615383,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 83,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 5,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 169,
+    "length": 7
+   }
+  ],
+  "series_id": "regime_sv-0-00047"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.016430846392557163,
+  "drift": -0.0006736909583477091,
+  "stressed_share": 0.11346153846153846,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 24,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 114,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 147,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00048"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.038817772693455,
+  "drift": -0.0004324434403139759,
+  "stressed_share": 0.05576923076923077,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 188,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 58,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 228,
+    "length": 7
+   }
+  ],
+  "series_id": "regime_sv-0-00049"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02454066742429746,
+  "drift": 0.00019273380948461928,
+  "stressed_share": 0.18076923076923077,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 126,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 111,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 50,
+    "length": 9
+   }
+  ],
+  "series_id": "regime_sv-0-00050"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01567357137629001,
+  "drift": 0.0012382421204537664,
+  "stressed_share": 0.18269230769230768,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 62,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 190,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 89,
+    "length": 11
+   }
+  ],
+  "series_id": "regime_sv-0-00051"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.013264047409666333,
+  "drift": -0.000286190267691102,
+  "stressed_share": 0.10384615384615385,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 210,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 151,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 159,
+    "length": 14
+   }
+  ],
+  "series_id": "regime_sv-0-00052"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.015179240776969917,
+  "drift": 0.0013854152468867362,
+  "stressed_share": 0.36153846153846153,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 140,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 221,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 162,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00053"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.026572236443284672,
+  "drift": 2.9515273429675004e-05,
+  "stressed_share": 0.35,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 162,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 173,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 203,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00054"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.023945821903531592,
+  "drift": 0.0005420440923204838,
+  "stressed_share": 0.17115384615384616,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 97,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 21,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 227,
+    "length": 9
+   }
+  ],
+  "series_id": "regime_sv-0-00055"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.014232782003916589,
+  "drift": -0.0005511527110030172,
+  "stressed_share": 0.04423076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 29,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 124,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 32,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00056"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02470191179699978,
+  "drift": 0.001707979433053269,
+  "stressed_share": 0.5269230769230769,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 90,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 213,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 53,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00057"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01854418121307822,
+  "drift": -0.0001436426246436212,
+  "stressed_share": 0.26346153846153847,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 220,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 127,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 203,
+    "length": 19
+   }
+  ],
+  "series_id": "regime_sv-0-00058"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.014253376744091047,
+  "drift": -0.00047044373072885885,
+  "stressed_share": 0.18269230769230768,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 76,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 20,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 71,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00059"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02489561904916986,
+  "drift": -0.0005397489762605232,
+  "stressed_share": 0.24807692307692308,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 153,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 31,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 4,
+    "length": 11
+   }
+  ],
+  "series_id": "regime_sv-0-00060"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.052136947186041796,
+  "drift": -0.0007900052396438891,
+  "stressed_share": 0.3153846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 133,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 220,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 207,
+    "length": 11
+   }
+  ],
+  "series_id": "regime_sv-0-00061"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.024250827216850825,
+  "drift": 0.0007666026683313971,
+  "stressed_share": 0.3057692307692308,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 199,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 17,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 60,
+    "length": 10
+   }
+  ],
+  "series_id": "regime_sv-0-00062"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.019267052698429068,
+  "drift": -0.00022512958019843966,
+  "stressed_share": 0.41346153846153844,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 23,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 232,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 224,
+    "length": 19
+   }
+  ],
+  "series_id": "regime_sv-0-00063"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01176736410720091,
+  "drift": -0.000802620152171744,
+  "stressed_share": 0.3153846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 139,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 71,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 140,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00064"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.022743379564455334,
+  "drift": 0.0012057018428957024,
+  "stressed_share": 0.3730769230769231,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 26,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 10,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 122,
+    "length": 5
+   }
+  ],
+  "series_id": "regime_sv-0-00065"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.018371628833622044,
+  "drift": -0.0005071316873395505,
+  "stressed_share": 0.25384615384615383,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 144,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 124,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 25,
+    "length": 9
+   }
+  ],
+  "series_id": "regime_sv-0-00066"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.00988230094279029,
+  "drift": 0.00023659021812163982,
+  "stressed_share": 0.2423076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 231,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 182,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 46,
+    "length": 9
+   }
+  ],
+  "series_id": "regime_sv-0-00067"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.018391367724110097,
+  "drift": 2.593445689282827e-05,
+  "stressed_share": 0.225,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 198,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 126,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 70,
+    "length": 10
+   }
+  ],
+  "series_id": "regime_sv-0-00068"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.029359113044044562,
+  "drift": -0.0009614084831705078,
+  "stressed_share": 0.25961538461538464,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 9,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 83,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 26,
+    "length": 11
+   }
+  ],
+  "series_id": "regime_sv-0-00069"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.04007641361410907,
+  "drift": -0.00010346850462967052,
+  "stressed_share": 0.23461538461538461,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 53,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 9,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 126,
+    "length": 6
+   }
+  ],
+  "series_id": "regime_sv-0-00070"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.031183963125570896,
+  "drift": 0.0007285794217904266,
+  "stressed_share": 0.16346153846153846,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 77,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 140,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 2,
+    "length": 11
+   }
+  ],
+  "series_id": "regime_sv-0-00071"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.012926914625787139,
+  "drift": -0.0005151933672869826,
+  "stressed_share": 0.25384615384615383,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 219,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 44,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 223,
+    "length": 9
+   }
+  ],
+  "series_id": "regime_sv-0-00072"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.014080195839998536,
+  "drift": 0.0006733636378705419,
+  "stressed_share": 0.4442307692307692,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 186,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 96,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 201,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00073"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02188181907665098,
+  "drift": 0.00045726024593665323,
+  "stressed_share": 0.22115384615384615,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 134,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 182,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 106,
+    "length": 18
+   }
+  ],
+  "series_id": "regime_sv-0-00074"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.0246643430816474,
+  "drift": 0.0007234772471332595,
+  "stressed_share": 0.17115384615384616,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 8,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 64,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 64,
+    "length": 9
+   }
+  ],
+  "series_id": "regime_sv-0-00075"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.016333499458934263,
+  "drift": -0.0008331563590055068,
+  "stressed_share": 0.12115384615384615,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 39,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 177,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 69,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00076"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02185914270689387,
+  "drift": 0.0006189071096806485,
+  "stressed_share": 0.5192307692307693,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 174,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 86,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 74,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00077"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.005301495645492341,
+  "drift": 0.0008645480394982363,
+  "stressed_share": 0.26346153846153847,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 167,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 172,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 71,
+    "length": 13
+   }
+  ],
+  "series_id": "regime_sv-0-00078"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.021810406889778144,
+  "drift": 0.00014420404451929235,
+  "stressed_share": 0.4403846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 169,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 4,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 155,
+    "length": 20
+   }
+  ],
+  "series_id": "regime_sv-0-00079"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.017349391780348097,
+  "drift": 0.000287868007876081,
+  "stressed_share": 0.03076923076923077,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 131,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 69,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 193,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00080"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.010832098863794886,
+  "drift": 0.0011152841050013711,
+  "stressed_share": 0.05384615384615385,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 22,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 199,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 193,
+    "length": 5
+   }
+  ],
+  "series_id": "regime_sv-0-00081"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.019053316046400218,
+  "drift": 0.00026626273799957797,
+  "stressed_share": 0.2076923076923077,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 236,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 64,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 21,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00082"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.026026179212163585,
+  "drift": 0.0010156476903000864,
+  "stressed_share": 0.3326923076923077,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 198,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 108,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 137,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00083"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01872733810483413,
+  "drift": -0.0002487468223827474,
+  "stressed_share": 0.16923076923076924,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 220,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 8,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 117,
+    "length": 11
+   }
+  ],
+  "series_id": "regime_sv-0-00084"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01846537144239033,
+  "drift": 0.00015816609610964322,
+  "stressed_share": 0.4230769230769231,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 58,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 212,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 152,
+    "length": 6
+   }
+  ],
+  "series_id": "regime_sv-0-00085"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02711233261236576,
+  "drift": 0.0006615992285149996,
+  "stressed_share": 0.4115384615384615,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 74,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 1,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 8,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00086"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.025665386018007306,
+  "drift": 0.0003780914439177648,
+  "stressed_share": 0.06538461538461539,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 34,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 220,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 116,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00087"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02314793710507872,
+  "drift": -6.388090682596805e-05,
+  "stressed_share": 0.275,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 155,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 230,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 194,
+    "length": 14
+   }
+  ],
+  "series_id": "regime_sv-0-00088"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01902400349508139,
+  "drift": -6.810574450983007e-05,
+  "stressed_share": 0.14615384615384616,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 121,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 147,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 227,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00089"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.025331137199655067,
+  "drift": 0.0009039102319843916,
+  "stressed_share": 0.16923076923076924,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 9,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 19,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 27,
+    "length": 6
+   }
+  ],
+  "series_id": "regime_sv-0-00090"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.011920830049922577,
+  "drift": 0.00015505234603538357,
+  "stressed_share": 0.3403846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 189,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 41,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 170,
+    "length": 20
+   }
+  ],
+  "series_id": "regime_sv-0-00091"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02457429911698151,
+  "drift": 2.035440212724413e-05,
+  "stressed_share": 0.33076923076923076,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 203,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 164,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 24,
+    "length": 11
+   }
+  ],
+  "series_id": "regime_sv-0-00092"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.019741875123057445,
+  "drift": 0.0013457153230623077,
+  "stressed_share": 0.19807692307692307,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 208,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 136,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 22,
+    "length": 16
+   }
+  ],
+  "series_id": "regime_sv-0-00093"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.019455222062985843,
+  "drift": 0.00010703390778132073,
+  "stressed_share": 0.43846153846153846,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 41,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 11,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 238,
+    "length": 9
+   }
+  ],
+  "series_id": "regime_sv-0-00094"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.010113090074895381,
+  "drift": 0.0015120065291343758,
+  "stressed_share": 0.24615384615384617,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 7,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 133,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 99,
+    "length": 20
+   }
+  ],
+  "series_id": "regime_sv-0-00095"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02583871178413856,
+  "drift": 0.00031551252953381117,
+  "stressed_share": 0.16538461538461538,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 223,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 168,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 184,
+    "length": 13
+   }
+  ],
+  "series_id": "regime_sv-0-00096"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02068862488227787,
+  "drift": -0.00033290049172531955,
+  "stressed_share": 0.18461538461538463,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 144,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 228,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 139,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00097"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.028047944725034735,
+  "drift": -0.0003984507776460573,
+  "stressed_share": 0.18846153846153846,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 220,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 229,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 13,
+    "length": 18
+   }
+  ],
+  "series_id": "regime_sv-0-00098"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02260141057523468,
+  "drift": 0.0007572864698934589,
+  "stressed_share": 0.2865384615384615,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 229,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 177,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 233,
+    "length": 8
+   }
+  ],
+  "series_id": "regime_sv-0-00099"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.014833283716848328,
+  "drift": -0.000495008660400761,
+  "stressed_share": 0.38653846153846155,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 145,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 70,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 39,
+    "length": 6
+   }
+  ],
+  "series_id": "regime_sv-0-00100"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.018206600233392253,
+  "drift": -0.0008606026603543466,
+  "stressed_share": 0.04807692307692308,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 36,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 75,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 150,
+    "length": 9
+   }
+  ],
+  "series_id": "regime_sv-0-00101"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.010018170358203932,
+  "drift": -0.0006845268531795979,
+  "stressed_share": 0.1423076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 215,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 144,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 62,
+    "length": 6
+   }
+  ],
+  "series_id": "regime_sv-0-00102"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.014743759428445101,
+  "drift": -0.0003436364373167859,
+  "stressed_share": 0.27692307692307694,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 155,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 184,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 235,
+    "length": 6
+   }
+  ],
+  "series_id": "regime_sv-0-00103"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.021498528277240275,
+  "drift": -0.0004581937128537814,
+  "stressed_share": 0.2423076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 163,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 213,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 19,
+    "length": 8
+   }
+  ],
+  "series_id": "regime_sv-0-00104"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.012319973503490882,
+  "drift": 0.0005471812903767897,
+  "stressed_share": 0.18653846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 155,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 217,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 172,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00105"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.016013436648805564,
+  "drift": -0.0006084783302756537,
+  "stressed_share": 0.19230769230769232,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 70,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 231,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 152,
+    "length": 8
+   }
+  ],
+  "series_id": "regime_sv-0-00106"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.03459832314244668,
+  "drift": 0.0016151629268300433,
+  "stressed_share": 0.28076923076923077,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 63,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 195,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 172,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00107"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.016521120287463383,
+  "drift": 0.0006830185208892662,
+  "stressed_share": 0.46923076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 216,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 174,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 109,
+    "length": 19
+   }
+  ],
+  "series_id": "regime_sv-0-00108"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.015853457511374913,
+  "drift": -0.00030049770228127485,
+  "stressed_share": 0.125,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 131,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 198,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 169,
+    "length": 10
+   }
+  ],
+  "series_id": "regime_sv-0-00109"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.015791411102442376,
+  "drift": -0.00011111101075260344,
+  "stressed_share": 0.2826923076923077,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 46,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 173,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 100,
+    "length": 14
+   }
+  ],
+  "series_id": "regime_sv-0-00110"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.016871277491277332,
+  "drift": 0.0004420650799929972,
+  "stressed_share": 0.4230769230769231,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 153,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 132,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 235,
+    "length": 19
+   }
+  ],
+  "series_id": "regime_sv-0-00111"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.014879762623643664,
+  "drift": -0.0003604063316560459,
+  "stressed_share": 0.21346153846153845,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 73,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 208,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 136,
+    "length": 10
+   }
+  ],
+  "series_id": "regime_sv-0-00112"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.008341287849362304,
+  "drift": 0.00028203177584499006,
+  "stressed_share": 0.21923076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 0,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 44,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 15,
+    "length": 14
+   }
+  ],
+  "series_id": "regime_sv-0-00113"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.015925985252217594,
+  "drift": 0.0007451410980444278,
+  "stressed_share": 0.47884615384615387,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 133,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 3,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 143,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00114"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.028300402496412115,
+  "drift": -0.001437269447435629,
+  "stressed_share": 0.4346153846153846,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 90,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 171,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 215,
+    "length": 5
+   }
+  ],
+  "series_id": "regime_sv-0-00115"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.016857793874606775,
+  "drift": -0.0009406477733752963,
+  "stressed_share": 0.6076923076923076,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 130,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 117,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 86,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00116"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.022272549449220365,
+  "drift": -0.001135603339745325,
+  "stressed_share": 0.14423076923076922,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 120,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 102,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 156,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00117"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.025369300233342027,
+  "drift": 5.8273759815634e-05,
+  "stressed_share": 0.28846153846153844,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 15,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 123,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 39,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00118"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.0306353445637628,
+  "drift": -0.00010048260788169208,
+  "stressed_share": 0.2173076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 14,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 161,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 64,
+    "length": 5
+   }
+  ],
+  "series_id": "regime_sv-0-00119"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.019296840846938505,
+  "drift": 0.00041500191707047465,
+  "stressed_share": 0.3057692307692308,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 98,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 190,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 54,
+    "length": 14
+   }
+  ],
+  "series_id": "regime_sv-0-00120"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01627748787948472,
+  "drift": -0.0012713122486250888,
+  "stressed_share": 0.09807692307692308,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 40,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 153,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 197,
+    "length": 16
+   }
+  ],
+  "series_id": "regime_sv-0-00121"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.020963022621815295,
+  "drift": -4.666068438800238e-05,
+  "stressed_share": 0.3211538461538462,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 119,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 210,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 28,
+    "length": 14
+   }
+  ],
+  "series_id": "regime_sv-0-00122"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.018920516349919928,
+  "drift": -8.895405295056302e-05,
+  "stressed_share": 0.32884615384615384,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 64,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 77,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 0,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00123"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.011109832585460392,
+  "drift": -0.00034986633213277544,
+  "stressed_share": 0.31346153846153846,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 83,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 175,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 76,
+    "length": 19
+   }
+  ],
+  "series_id": "regime_sv-0-00124"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01805696682402695,
+  "drift": -0.0007454733723199547,
+  "stressed_share": 0.28846153846153844,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 206,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 16,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 106,
+    "length": 7
+   }
+  ],
+  "series_id": "regime_sv-0-00125"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.019489923180423398,
+  "drift": 0.00032131216526629883,
+  "stressed_share": 0.3384615384615385,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 134,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 50,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 137,
+    "length": 13
+   }
+  ],
+  "series_id": "regime_sv-0-00126"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.0166308593688886,
+  "drift": -0.0011861233847539577,
+  "stressed_share": 0.35,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 210,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 173,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 153,
+    "length": 9
+   }
+  ],
+  "series_id": "regime_sv-0-00127"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.028962293715478753,
+  "drift": 7.82921892755206e-05,
+  "stressed_share": 0.11153846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 136,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 78,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 125,
+    "length": 11
+   }
+  ],
+  "series_id": "regime_sv-0-00128"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01066688457359779,
+  "drift": -0.0010072716982737582,
+  "stressed_share": 0.3576923076923077,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 210,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 107,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 112,
+    "length": 20
+   }
+  ],
+  "series_id": "regime_sv-0-00129"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.017401907987411282,
+  "drift": -0.0006383597433844045,
+  "stressed_share": 0.17307692307692307,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 160,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 48,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 139,
+    "length": 10
+   }
+  ],
+  "series_id": "regime_sv-0-00130"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.012770929043259008,
+  "drift": 0.0004734359387188235,
+  "stressed_share": 0.11923076923076924,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 83,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 105,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 19,
+    "length": 14
+   }
+  ],
+  "series_id": "regime_sv-0-00131"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.011273285319204804,
+  "drift": -0.0004499949891921298,
+  "stressed_share": 0.23846153846153847,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 211,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 45,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 16,
+    "length": 14
+   }
+  ],
+  "series_id": "regime_sv-0-00132"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.012349929756827591,
+  "drift": -0.00039942006692500725,
+  "stressed_share": 0.3057692307692308,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 144,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 167,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 102,
+    "length": 14
+   }
+  ],
+  "series_id": "regime_sv-0-00133"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.014575639554746715,
+  "drift": -0.00022287427938518363,
+  "stressed_share": 0.27115384615384613,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 79,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 198,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 93,
+    "length": 6
+   }
+  ],
+  "series_id": "regime_sv-0-00134"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02237119057753893,
+  "drift": 0.0009880699992619512,
+  "stressed_share": 0.18653846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 49,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 111,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 140,
+    "length": 19
+   }
+  ],
+  "series_id": "regime_sv-0-00135"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.03520227883959543,
+  "drift": -0.0011784908978885085,
+  "stressed_share": 0.23846153846153847,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 60,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 144,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 114,
+    "length": 13
+   }
+  ],
+  "series_id": "regime_sv-0-00136"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.022107708442054397,
+  "drift": -4.943669640021993e-05,
+  "stressed_share": 0.20384615384615384,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 136,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 196,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 86,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00137"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.00855031215959889,
+  "drift": 0.0003928257908163261,
+  "stressed_share": 0.1423076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 14,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 184,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 85,
+    "length": 11
+   }
+  ],
+  "series_id": "regime_sv-0-00138"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02100230576162374,
+  "drift": 0.0015631257271083315,
+  "stressed_share": 0.19038461538461537,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 71,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 1,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 157,
+    "length": 10
+   }
+  ],
+  "series_id": "regime_sv-0-00139"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.024912812348622564,
+  "drift": 2.08247600152364e-06,
+  "stressed_share": 0.551923076923077,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 199,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 83,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 43,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00140"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.015889890002767224,
+  "drift": -0.0005496935479550214,
+  "stressed_share": 0.25961538461538464,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 139,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 78,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 184,
+    "length": 20
+   }
+  ],
+  "series_id": "regime_sv-0-00141"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.016614352018674124,
+  "drift": 0.0005743686417607487,
+  "stressed_share": 0.225,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 103,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 173,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 178,
+    "length": 16
+   }
+  ],
+  "series_id": "regime_sv-0-00142"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01408210638265361,
+  "drift": 0.0006384461899714628,
+  "stressed_share": 0.16538461538461538,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 99,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 116,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 104,
+    "length": 20
+   }
+  ],
+  "series_id": "regime_sv-0-00143"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01726220435472307,
+  "drift": -8.627662139637984e-05,
+  "stressed_share": 0.2403846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 160,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 196,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 201,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00144"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.019674441131730322,
+  "drift": 0.00015626791161078648,
+  "stressed_share": 0.11538461538461539,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 210,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 81,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 108,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00145"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.012406575941441823,
+  "drift": 0.0003533264085996142,
+  "stressed_share": 0.23461538461538461,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 167,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 73,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 162,
+    "length": 11
+   }
+  ],
+  "series_id": "regime_sv-0-00146"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.03089677413836927,
+  "drift": 0.001014706484675706,
+  "stressed_share": 0.07692307692307693,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 158,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 193,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 0,
+    "length": 19
+   }
+  ],
+  "series_id": "regime_sv-0-00147"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01535934070213814,
+  "drift": 0.0014932525066192453,
+  "stressed_share": 0.31346153846153846,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 160,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 204,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 181,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00148"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.03046507558395971,
+  "drift": -0.00023886277815530078,
+  "stressed_share": 0.18846153846153846,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 119,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 116,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 172,
+    "length": 16
+   }
+  ],
+  "series_id": "regime_sv-0-00149"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.024515552635408486,
+  "drift": 0.0005576506877154383,
+  "stressed_share": 0.1673076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 31,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 229,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 170,
+    "length": 11
+   }
+  ],
+  "series_id": "regime_sv-0-00150"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02749026166982915,
+  "drift": -0.00012909729238705562,
+  "stressed_share": 0.2653846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 115,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 168,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 134,
+    "length": 7
+   }
+  ],
+  "series_id": "regime_sv-0-00151"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.031812761949848486,
+  "drift": 0.0004760717121836463,
+  "stressed_share": 0.16923076923076924,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 98,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 62,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 214,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00152"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.028984654389228443,
+  "drift": 0.0016059649981554664,
+  "stressed_share": 0.24423076923076922,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 117,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 12,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 160,
+    "length": 14
+   }
+  ],
+  "series_id": "regime_sv-0-00153"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.013426005173077444,
+  "drift": 0.0005742631551861499,
+  "stressed_share": 0.31346153846153846,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 57,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 146,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 174,
+    "length": 5
+   }
+  ],
+  "series_id": "regime_sv-0-00154"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.013737953713437128,
+  "drift": -0.00011908416106005001,
+  "stressed_share": 0.0673076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 22,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 112,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 144,
+    "length": 7
+   }
+  ],
+  "series_id": "regime_sv-0-00155"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.021057940280981246,
+  "drift": 0.0001217333847908271,
+  "stressed_share": 0.17307692307692307,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 76,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 233,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 27,
+    "length": 5
+   }
+  ],
+  "series_id": "regime_sv-0-00156"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01427858758027918,
+  "drift": 0.0013332738005181369,
+  "stressed_share": 0.23076923076923078,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 71,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 177,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 145,
+    "length": 11
+   }
+  ],
+  "series_id": "regime_sv-0-00157"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02794836902775051,
+  "drift": 0.00048459841130026277,
+  "stressed_share": 0.5788461538461539,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 59,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 90,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 183,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00158"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.017487349812732294,
+  "drift": 0.0001586656894946967,
+  "stressed_share": 0.3192307692307692,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 211,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 218,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 92,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00159"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.017020436181250414,
+  "drift": -0.00013936975481456664,
+  "stressed_share": 0.3942307692307692,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 194,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 165,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 142,
+    "length": 6
+   }
+  ],
+  "series_id": "regime_sv-0-00160"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.013532863493495789,
+  "drift": -0.0002765777510957655,
+  "stressed_share": 0.1673076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 97,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 131,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 135,
+    "length": 10
+   }
+  ],
+  "series_id": "regime_sv-0-00161"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.026996319770650604,
+  "drift": 0.0003974503347180583,
+  "stressed_share": 0.2076923076923077,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 144,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 216,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 55,
+    "length": 13
+   }
+  ],
+  "series_id": "regime_sv-0-00162"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.014828567426509,
+  "drift": 0.00046050291538684884,
+  "stressed_share": 0.4807692307692308,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 49,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 44,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 33,
+    "length": 16
+   }
+  ],
+  "series_id": "regime_sv-0-00163"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.024999091507593784,
+  "drift": 0.0002040160465806597,
+  "stressed_share": 0.375,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 104,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 68,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 222,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00164"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.017189738280066463,
+  "drift": 0.0009959129019470976,
+  "stressed_share": 0.25576923076923075,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 9,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 208,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 228,
+    "length": 13
+   }
+  ],
+  "series_id": "regime_sv-0-00165"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02561349224959001,
+  "drift": 0.001128430791647272,
+  "stressed_share": 0.275,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 0,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 45,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 113,
+    "length": 13
+   }
+  ],
+  "series_id": "regime_sv-0-00166"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.024619262306837256,
+  "drift": 0.0010090482828431456,
+  "stressed_share": 0.4096153846153846,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 63,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 34,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 123,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00167"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.017049409756592235,
+  "drift": 0.0008766086133717514,
+  "stressed_share": 0.3942307692307692,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 196,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 37,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 173,
+    "length": 13
+   }
+  ],
+  "series_id": "regime_sv-0-00168"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.013908689440188037,
+  "drift": -4.573310582207824e-06,
+  "stressed_share": 0.2403846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 232,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 200,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 107,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00169"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.021543540470656607,
+  "drift": -0.00027590739307036986,
+  "stressed_share": 0.22115384615384615,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 197,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 205,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 20,
+    "length": 14
+   }
+  ],
+  "series_id": "regime_sv-0-00170"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.017825294357455106,
+  "drift": -0.0001976384655916969,
+  "stressed_share": 0.2076923076923077,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 112,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 94,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 171,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00171"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.032883637149842805,
+  "drift": 0.0004736407690446047,
+  "stressed_share": 0.08653846153846154,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 29,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 119,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 113,
+    "length": 15
+   }
+  ],
+  "series_id": "regime_sv-0-00172"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.031192893564293396,
+  "drift": -0.0004953767761180401,
+  "stressed_share": 0.18461538461538463,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 195,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 189,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 220,
+    "length": 16
+   }
+  ],
+  "series_id": "regime_sv-0-00173"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.008898957308682589,
+  "drift": 0.0011088433774003562,
+  "stressed_share": 0.3057692307692308,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 163,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 82,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 223,
+    "length": 20
+   }
+  ],
+  "series_id": "regime_sv-0-00174"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02461296129481763,
+  "drift": 0.0003751384346237641,
+  "stressed_share": 0.24615384615384617,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 109,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 189,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 154,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00175"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.017208893026720386,
+  "drift": 8.687150839546192e-05,
+  "stressed_share": 0.34615384615384615,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 82,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 36,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 239,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00176"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.014682016332410121,
+  "drift": 0.0007439704694279988,
+  "stressed_share": 0.34423076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 67,
+    "length": 19
+   },
+   {
+    "name": "flat_run",
+    "day": 15,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 199,
+    "length": 8
+   }
+  ],
+  "series_id": "regime_sv-0-00177"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01629321259220648,
+  "drift": -0.0001747289927262946,
+  "stressed_share": 0.23846153846153847,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 101,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 201,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 154,
+    "length": 20
+   }
+  ],
+  "series_id": "regime_sv-0-00178"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02022511943221599,
+  "drift": 0.0009992892141942608,
+  "stressed_share": 0.41346153846153844,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 9,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 153,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 221,
+    "length": 16
+   }
+  ],
+  "series_id": "regime_sv-0-00179"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.009964304748634613,
+  "drift": 0.0001480620971437302,
+  "stressed_share": 0.28846153846153844,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 213,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 189,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 41,
+    "length": 7
+   }
+  ],
+  "series_id": "regime_sv-0-00180"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.022777120287984717,
+  "drift": 6.955936304548759e-06,
+  "stressed_share": 0.3076923076923077,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 190,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 13,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 220,
+    "length": 14
+   }
+  ],
+  "series_id": "regime_sv-0-00181"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.011916741028031847,
+  "drift": 0.00037478035186509496,
+  "stressed_share": 0.05,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 236,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 1,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 98,
+    "length": 18
+   }
+  ],
+  "series_id": "regime_sv-0-00182"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.015350378298696931,
+  "drift": -0.0006416825583597911,
+  "stressed_share": 0.5307692307692308,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 156,
+    "length": 5
+   },
+   {
+    "name": "flat_run",
+    "day": 116,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 17,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00183"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.01664372507763223,
+  "drift": 0.0008655411309301685,
+  "stressed_share": 0.08461538461538462,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 166,
+    "length": 15
+   },
+   {
+    "name": "flat_run",
+    "day": 80,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 232,
+    "length": 6
+   }
+  ],
+  "series_id": "regime_sv-0-00184"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.010561111415150582,
+  "drift": 0.00014796036683550583,
+  "stressed_share": 0.2846153846153846,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 81,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 133,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 215,
+    "length": 10
+   }
+  ],
+  "series_id": "regime_sv-0-00185"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02413844362001778,
+  "drift": -0.00020573963355188498,
+  "stressed_share": 0.11730769230769231,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 102,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 16,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 157,
+    "length": 6
+   }
+  ],
+  "series_id": "regime_sv-0-00186"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.011027264014810429,
+  "drift": 0.0005087919456265395,
+  "stressed_share": 0.15,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 196,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 228,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 49,
+    "length": 8
+   }
+  ],
+  "series_id": "regime_sv-0-00187"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.04338015434492798,
+  "drift": -0.0010966422684575074,
+  "stressed_share": 0.19807692307692307,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 160,
+    "length": 18
+   },
+   {
+    "name": "flat_run",
+    "day": 171,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 236,
+    "length": 18
+   }
+  ],
+  "series_id": "regime_sv-0-00188"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.018592846562872786,
+  "drift": 0.00012865496811261535,
+  "stressed_share": 0.25961538461538464,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 158,
+    "length": 11
+   },
+   {
+    "name": "flat_run",
+    "day": 137,
+    "length": 20
+   },
+   {
+    "name": "flat_run",
+    "day": 43,
+    "length": 12
+   }
+  ],
+  "series_id": "regime_sv-0-00189"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.030657104659535216,
+  "drift": 0.0005175408779332378,
+  "stressed_share": 0.46923076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 152,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 53,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 69,
+    "length": 13
+   }
+  ],
+  "series_id": "regime_sv-0-00190"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.019180164931738856,
+  "drift": -8.909460564123683e-05,
+  "stressed_share": 0.25,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 122,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 134,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 205,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00191"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.020530758483258974,
+  "drift": -0.00018898803466053872,
+  "stressed_share": 0.21923076923076923,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 231,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 193,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 224,
+    "length": 13
+   }
+  ],
+  "series_id": "regime_sv-0-00192"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02264458064195112,
+  "drift": -6.339136570826162e-05,
+  "stressed_share": 0.2692307692307692,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 69,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 5,
+    "length": 13
+   },
+   {
+    "name": "flat_run",
+    "day": 2,
+    "length": 17
+   }
+  ],
+  "series_id": "regime_sv-0-00193"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.025367376305390998,
+  "drift": 0.00018292271939836046,
+  "stressed_share": 0.36923076923076925,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 232,
+    "length": 12
+   },
+   {
+    "name": "flat_run",
+    "day": 38,
+    "length": 8
+   },
+   {
+    "name": "flat_run",
+    "day": 8,
+    "length": 19
+   }
+  ],
+  "series_id": "regime_sv-0-00194"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02610347400699365,
+  "drift": -0.00035000995129994407,
+  "stressed_share": 0.49615384615384617,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 141,
+    "length": 9
+   },
+   {
+    "name": "flat_run",
+    "day": 50,
+    "length": 6
+   },
+   {
+    "name": "flat_run",
+    "day": 179,
+    "length": 10
+   }
+  ],
+  "series_id": "regime_sv-0-00195"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.026719726622113152,
+  "drift": -0.0003074729695640022,
+  "stressed_share": 0.3211538461538462,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 95,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 149,
+    "length": 16
+   },
+   {
+    "name": "flat_run",
+    "day": 237,
+    "length": 6
+   }
+  ],
+  "series_id": "regime_sv-0-00196"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.02097918199681817,
+  "drift": 0.0009360221958032969,
+  "stressed_share": 0.2519230769230769,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 78,
+    "length": 7
+   },
+   {
+    "name": "flat_run",
+    "day": 78,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 148,
+    "length": 9
+   }
+  ],
+  "series_id": "regime_sv-0-00197"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.017067203654373298,
+  "drift": -0.0002897056205513054,
+  "stressed_share": 0.26153846153846155,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 171,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 11,
+    "length": 17
+   },
+   {
+    "name": "flat_run",
+    "day": 157,
+    "length": 18
+   }
+  ],
+  "series_id": "regime_sv-0-00198"
+ },
+ {
+  "kind": "regime_sv",
+  "daily_vol": 0.016660532400387146,
+  "drift": 0.00022307142767216212,
+  "stressed_share": 0.1576923076923077,
+  "defects": [
+   {
+    "name": "flat_run",
+    "day": 15,
+    "length": 10
+   },
+   {
+    "name": "flat_run",
+    "day": 118,
+    "length": 14
+   },
+   {
+    "name": "flat_run",
+    "day": 16,
+    "length": 13
+   }
+  ],
+  "series_id": "regime_sv-0-00199"
+ }
+]

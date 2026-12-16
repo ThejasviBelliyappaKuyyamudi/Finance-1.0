@@ -1,0 +1,8 @@
+{
+  "model": "chronos-bolt-small",
+  "model_type": "pretrained",
+  "model_size": "48M",
+  "submit_time": "2024-11-25",
+  "model_link": "https://huggingface.co/amazon/chronos-bolt-small",
+  "org": "Amazon"
+}

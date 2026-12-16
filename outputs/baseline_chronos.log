@@ -1,0 +1,38 @@
+Loading weights:   0%|          | 0/269 [00:00<?, ?it/s]Loading weights:  62%|██████▏   | 166/269 [00:00<00:00, 1654.16it/s]Loading weights: 100%|██████████| 269/269 [00:00<00:00, 1548.36it/s]
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/chronos/chronos_bolt.py:550: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/chronos/chronos_bolt.py:550: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+chronos sp500_stocks: 2012 windows 402s
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/chronos/chronos_bolt.py:550: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+chronos sector_etf: 462 windows 93s
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/chronos/chronos_bolt.py:550: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+chronos country_etf: 1302 windows 261s
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/chronos/chronos_bolt.py:550: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+chronos commodity_etf: 630 windows 127s
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/chronos/chronos_bolt.py:550: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+chronos bond_etf: 630 windows 126s
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/chronos/chronos_bolt.py:550: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+chronos broad_etf: 462 windows 92s
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/chronos/chronos_bolt.py:550: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+chronos indices: 686 windows 137s
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/chronos/chronos_bolt.py:550: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+chronos fx: 966 windows 193s
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/chronos/chronos_bolt.py:550: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+chronos commodity_futures: 966 windows 194s
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/chronos/chronos_bolt.py:550: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+chronos crypto: 1783 windows 358s
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/chronos/chronos_bolt.py:550: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+chronos fred_daily: 1647 windows 7822s

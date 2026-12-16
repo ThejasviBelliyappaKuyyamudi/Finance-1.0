@@ -1,0 +1,8 @@
+{
+  "model": "chronos-2-synth",
+  "model_type": "pretrained",
+  "model_size": "120M",
+  "submit_time": "2025-10-30",
+  "model_link": "https://huggingface.co/amazon/chronos-2",
+  "org": "Amazon"
+}

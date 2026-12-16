@@ -1,0 +1,1402 @@
+[
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 0,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00000"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 0,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00001"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 0,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00002"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 0,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00003"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 0,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00004"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 0,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00005"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 0,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00006"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 0,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00007"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 0,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00008"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 0,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00009"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 0,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00010"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 1,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00011"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 1,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00012"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 1,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00013"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 1,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00014"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 1,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00015"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 1,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00016"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 1,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00017"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 1,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00018"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 1,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00019"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 1,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00020"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 1,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00021"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 2,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00022"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 2,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00023"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 2,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00024"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 2,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00025"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 2,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00026"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 2,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00027"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 2,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00028"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 2,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00029"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 2,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00030"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 2,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00031"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 2,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00032"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 3,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00033"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 3,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00034"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 3,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00035"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 3,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00036"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 3,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00037"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 3,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00038"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 3,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00039"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 3,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00040"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 3,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00041"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 3,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00042"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 3,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00043"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 4,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00044"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 4,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00045"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 4,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00046"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 4,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00047"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 4,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00048"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 4,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00049"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 4,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00050"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 4,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00051"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 4,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00052"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 4,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00053"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 4,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00054"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 5,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00055"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 5,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00056"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 5,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00057"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 5,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00058"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 5,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00059"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 5,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00060"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 5,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00061"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 5,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00062"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 5,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00063"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 5,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00064"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 5,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00065"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 6,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00066"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 6,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00067"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 6,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00068"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 6,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00069"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 6,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00070"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 6,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00071"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 6,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00072"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 6,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00073"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 6,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00074"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 6,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00075"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 6,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00076"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 7,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00077"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 7,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00078"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 7,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00079"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 7,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00080"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 7,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00081"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 7,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00082"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 7,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00083"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 7,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00084"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 7,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00085"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 7,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00086"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 7,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00087"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 8,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00088"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 8,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00089"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 8,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00090"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 8,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00091"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 8,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00092"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 8,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00093"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 8,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00094"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 8,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00095"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 8,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00096"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 8,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00097"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 8,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00098"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 9,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00099"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 9,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00100"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 9,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00101"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 9,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00102"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 9,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00103"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 9,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00104"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 9,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00105"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 9,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00106"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 9,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00107"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 9,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00108"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 9,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00109"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 10,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00110"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 10,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00111"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 10,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00112"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 10,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00113"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 10,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00114"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 10,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00115"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 10,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00116"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 10,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00117"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 10,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00118"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 10,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00119"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 10,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00120"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 11,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00121"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 11,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00122"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 11,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00123"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 11,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00124"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 11,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00125"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 11,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00126"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 11,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00127"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 11,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00128"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 11,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00129"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 11,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00130"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 11,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00131"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 12,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00132"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 12,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00133"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 12,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00134"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 12,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00135"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 12,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00136"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 12,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00137"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 12,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00138"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 12,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00139"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 12,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00140"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 12,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00141"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 12,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00142"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 13,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00143"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 13,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00144"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 13,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00145"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 13,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00146"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 13,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00147"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 13,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00148"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 13,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00149"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 13,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00150"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 13,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00151"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 13,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00152"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 13,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00153"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 14,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00154"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 14,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00155"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 14,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00156"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 14,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00157"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 14,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00158"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 14,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00159"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 14,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00160"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 14,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00161"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 14,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00162"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 14,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00163"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 14,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00164"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 15,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00165"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 15,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00166"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 15,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00167"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 15,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00168"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 15,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00169"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 15,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00170"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 15,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00171"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 15,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00172"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 15,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00173"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 15,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00174"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 15,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00175"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 16,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00176"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 16,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00177"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 16,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00178"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 16,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00179"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 16,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00180"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 16,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00181"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 16,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00182"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 16,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00183"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 16,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00184"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 16,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00185"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 16,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00186"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLRE",
+  "panel": 17,
+  "daily_vol": 0.012817770631932901,
+  "series_id": "cal_sector_etf-0-00187"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 17,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00188"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLP",
+  "panel": 17,
+  "daily_vol": 0.009317831445970452,
+  "series_id": "cal_sector_etf-0-00189"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLK",
+  "panel": 17,
+  "daily_vol": 0.015284318015056834,
+  "series_id": "cal_sector_etf-0-00190"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLY",
+  "panel": 17,
+  "daily_vol": 0.013545692933839516,
+  "series_id": "cal_sector_etf-0-00191"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLF",
+  "panel": 17,
+  "daily_vol": 0.013626718232086676,
+  "series_id": "cal_sector_etf-0-00192"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLE",
+  "panel": 17,
+  "daily_vol": 0.018454782278409344,
+  "series_id": "cal_sector_etf-0-00193"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLU",
+  "panel": 17,
+  "daily_vol": 0.011874534527500697,
+  "series_id": "cal_sector_etf-0-00194"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLB",
+  "panel": 17,
+  "daily_vol": 0.012914211394375076,
+  "series_id": "cal_sector_etf-0-00195"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLV",
+  "panel": 17,
+  "daily_vol": 0.010642463573289261,
+  "series_id": "cal_sector_etf-0-00196"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 17,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00197"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLC",
+  "panel": 18,
+  "daily_vol": 0.013960000133068072,
+  "series_id": "cal_sector_etf-0-00198"
+ },
+ {
+  "kind": "cal_sector_etf",
+  "ticker_profile": "XLI",
+  "panel": 18,
+  "daily_vol": 0.012344800240667666,
+  "series_id": "cal_sector_etf-0-00199"
+ }
+]

@@ -1,0 +1,12 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+tirex sp500_stocks: 2012 windows 256s
+tirex sector_etf: 462 windows 60s
+tirex country_etf: 1302 windows 167s
+tirex commodity_etf: 630 windows 81s
+tirex bond_etf: 630 windows 81s
+tirex broad_etf: 462 windows 60s
+tirex indices: 686 windows 88s
+tirex fx: 966 windows 126s
+tirex commodity_futures: 966 windows 125s
+tirex crypto: 1783 windows 227s
+tirex fred_daily: 1647 windows 211s

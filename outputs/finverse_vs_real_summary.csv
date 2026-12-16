@@ -1,0 +1,12 @@
+cell,fv_series,real_candidates,matched
+indiv/equity/equity_ohlcv_close-business_daily,6143,503,594
+indiv/etf/etf_ohlcv_close-business_daily,5107,83,80
+inter_country/commodity/future_front-business_daily,27,24,22
+inter_country/commodity/commodity_etf_single-business_daily,5,15,4
+inter_country/commodity/commodity_etf_broad-business_daily,2,15,1
+inter_country/commodity/commodity_etf_thematic-business_daily,2,15,0
+inter_country/foreign_exchange/fx_pair-business_daily,21,23,1
+inter_country/market_index/country_index-business_daily,20,22,14
+inter_country/market_index/regional_index-business_daily,2,22,1
+inter_country/crypto/crypto_pair_close_top_100-daily,100,49,26
+inter_country/crypto/crypto_pair_close_other-daily,831,49,17

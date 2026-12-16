@@ -1,0 +1,40 @@
+\begin{longtable}{llrrrlr}
+\caption{Tier-3 style portfolios (top 10\% by signal, equal weight, long only, no costs): Sharpe ratio of the EXAONE signal against the momentum signal and the equal-weight market, with a 95\% block-bootstrap interval on the Sharpe difference. Bold = interval excludes 0.}\label{tab:tier3}\\
+\toprule
+Dataset & $h$ & Periods & Sharpe EXAONE & Sharpe other & Other & Difference [95\% CI] \\
+\midrule\endfirsthead
+\toprule
+Dataset & $h$ & Periods & Sharpe EXAONE & Sharpe other & Other & Difference [95\% CI] \\
+\midrule\endhead
+country\_etf & 5 & 83 & 1.31 & 1.14 & equal\_weight & +0.17 [$-$0.25, +0.53] \\
+country\_etf & 20 & 82 & 0.33 & 0.37 & equal\_weight & $-$0.05 [$-$0.27, +0.17] \\
+country\_etf & 65 & 80 & 0.40 & 0.50 & equal\_weight & $-$0.10 [$-$0.28, +0.05] \\
+country\_etf & 130 & 77 & 0.76 & 0.68 & equal\_weight & +0.07 [$-$0.10, +0.23] \\
+country\_etf & 260 & 71 & 0.63 & 0.68 & equal\_weight & $-$0.05 [$-$0.16, +0.42] \\
+country\_etf & 5 & 83 & 1.31 & 1.31 & momentum & $-$0.00 [$-$0.24, +0.20] \\
+country\_etf & 20 & 82 & 0.33 & 0.37 & momentum & $-$0.05 [$-$0.23, +0.15] \\
+country\_etf & 65 & 80 & 0.40 & 0.47 & momentum & $-$0.07 [$-$0.16, +0.02] \\
+country\_etf & 130 & 77 & 0.76 & 0.79 & momentum & $-$0.03 [$-$0.17, +0.06] \\
+country\_etf & 260 & 71 & 0.63 & 0.62 & momentum & +0.01 [$-$0.11, +0.19] \\
+crypto & 5 & 74 & 1.64 & 1.19 & equal\_weight & +0.45 [$-$0.11, +0.94] \\
+crypto & 20 & 73 & 0.45 & 0.40 & equal\_weight & +0.06 [$-$0.21, +0.32] \\
+crypto & 65 & 72 & 0.60 & 0.57 & equal\_weight & +0.02 [$-$0.12, +0.19] \\
+crypto & 130 & 70 & 0.50 & 0.40 & equal\_weight & +0.10 [$-$0.00, +0.40] \\
+crypto & 260 & 66 & 0.39 & 0.28 & equal\_weight & \textbf{+0.11 [+0.03, +0.45]} \\
+crypto & 5 & 74 & 1.64 & 1.82 & momentum & $-$0.18 [$-$0.63, +0.22] \\
+crypto & 20 & 73 & 0.45 & 0.44 & momentum & +0.02 [$-$0.33, +0.38] \\
+crypto & 65 & 72 & 0.60 & 0.56 & momentum & +0.03 [$-$0.05, +0.13] \\
+crypto & 130 & 70 & 0.50 & 0.41 & momentum & +0.09 [$-$0.03, +0.21] \\
+crypto & 260 & 66 & 0.39 & 0.32 & momentum & \textbf{+0.07 [+0.01, +0.20]} \\
+sp500\_stocks & 5 & 83 & 2.53 & 1.42 & equal\_weight & \textbf{+1.10 [+0.17, +2.09]} \\
+sp500\_stocks & 20 & 82 & 1.01 & 0.82 & equal\_weight & +0.19 [$-$0.32, +0.68] \\
+sp500\_stocks & 65 & 80 & 1.14 & 0.95 & equal\_weight & +0.18 [$-$0.19, +0.47] \\
+sp500\_stocks & 130 & 77 & 1.29 & 1.16 & equal\_weight & +0.13 [$-$0.21, +0.46] \\
+sp500\_stocks & 260 & 71 & 1.05 & 1.08 & equal\_weight & $-$0.03 [$-$0.38, +0.42] \\
+sp500\_stocks & 5 & 83 & 2.53 & 2.60 & momentum & $-$0.08 [$-$0.43, +0.23] \\
+sp500\_stocks & 20 & 82 & 1.01 & 0.93 & momentum & +0.08 [$-$0.14, +0.31] \\
+sp500\_stocks & 65 & 80 & 1.14 & 1.08 & momentum & +0.06 [$-$0.12, +0.24] \\
+sp500\_stocks & 130 & 77 & 1.29 & 1.45 & momentum & $-$0.16 [$-$0.34, +0.01] \\
+sp500\_stocks & 260 & 71 & 1.05 & 1.20 & momentum & \textbf{-0.15 [$-$0.32, $-$0.06]} \\
+\bottomrule
+\end{longtable}

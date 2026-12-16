@@ -1,0 +1,17 @@
+Loading weights:   0%|          | 0/269 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 46/269 [00:00<00:00, 420.67it/s]Loading weights:  34%|███▍      | 91/269 [00:00<00:00, 424.33it/s]Loading weights:  51%|█████▏    | 138/269 [00:00<00:00, 444.25it/s]Loading weights:  68%|██████▊   | 183/269 [00:00<00:00, 435.68it/s]Loading weights:  84%|████████▍ | 227/269 [00:00<00:00, 401.31it/s]Loading weights: 100%|██████████| 269/269 [00:00<00:00, 426.38it/s]
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/chronos/chronos_bolt.py:550: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/home/pranavjay/EXAONE-Forecast/.venv/lib/python3.12/site-packages/chronos/chronos_bolt.py:550: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+chronos cal_bond_etf: n=200 35s
+chronos cal_broad_etf: n=200 34s
+chronos cal_commodity_etf: n=200 34s
+chronos cal_commodity_futures: n=200 34s
+chronos cal_country_etf: n=200 34s
+chronos cal_crypto: n=200 34s
+chronos cal_fx: n=200 34s
+chronos cal_indices: n=200 34s
+chronos cal_sector_etf: n=200 34s
+chronos cal_sp500_stocks: n=200 34s

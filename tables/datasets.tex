@@ -1,0 +1,23 @@
+\begin{table}[H]\centering\scriptsize
+\begin{tabular}{llrrrr}
+\toprule
+Dataset & Source & Series & First date & Rows & Series with non-positive values \\
+\midrule
+sp500\_stocks & Yahoo Finance & 503 & 2015-01-02 & 2,989 & 0 \\
+sector\_etf & Yahoo Finance & 11 & 2015-01-02 & 2,989 & 0 \\
+country\_etf & Yahoo Finance & 31 & 2015-01-02 & 2,989 & 0 \\
+commodity\_etf & Yahoo Finance & 15 & 2015-01-02 & 2,989 & 0 \\
+bond\_etf & Yahoo Finance & 15 & 2015-01-02 & 2,989 & 0 \\
+broad\_etf & Yahoo Finance & 11 & 2015-01-02 & 2,989 & 0 \\
+indices & Yahoo Finance & 22 & 2015-01-02 & 3,098 & 0 \\
+fx & Yahoo Finance & 23 & 2015-01-01 & 3,096 & 0 \\
+commodity\_futures & Yahoo Finance & 24 & 2015-01-02 & 2,990 & 1 \\
+crypto & Binance & 49 & 2017-08-17 & 3,382 & 0 \\
+fred\_daily & FRED & 57 & 2015-01-01 & 4,341 & 6 \\
+\midrule
+Total & & 761 & & & 7 \\
+\bottomrule
+\end{tabular}
+\caption{The 11 public daily datasets (processed, data end 2026-11-19). Series with any non-positive value are dropped from the forecasts because ratio-based change targets are undefined for them.}
+\label{tab:data}
+\end{table}

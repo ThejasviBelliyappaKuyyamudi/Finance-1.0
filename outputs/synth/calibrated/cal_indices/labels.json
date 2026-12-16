@@ -1,0 +1,1402 @@
+[
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STI",
+  "panel": 0,
+  "daily_vol": 0.008323629618478033,
+  "series_id": "cal_indices-0-00000"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GDAXI",
+  "panel": 0,
+  "daily_vol": 0.011938229494504952,
+  "series_id": "cal_indices-0-00001"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^DJI",
+  "panel": 0,
+  "daily_vol": 0.010888412464440006,
+  "series_id": "cal_indices-0-00002"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FTSE",
+  "panel": 0,
+  "daily_vol": 0.009605483106422102,
+  "series_id": "cal_indices-0-00003"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^KS11",
+  "panel": 0,
+  "daily_vol": 0.014685807670956081,
+  "series_id": "cal_indices-0-00004"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AXJO",
+  "panel": 0,
+  "daily_vol": 0.00943503736536699,
+  "series_id": "cal_indices-0-00005"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^RUT",
+  "panel": 0,
+  "daily_vol": 0.014331338099551998,
+  "series_id": "cal_indices-0-00006"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FCHI",
+  "panel": 0,
+  "daily_vol": 0.011508196414201389,
+  "series_id": "cal_indices-0-00007"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^MXX",
+  "panel": 0,
+  "daily_vol": 0.009926879253427182,
+  "series_id": "cal_indices-0-00008"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPTSE",
+  "panel": 0,
+  "daily_vol": 0.009492350993697654,
+  "series_id": "cal_indices-0-00009"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^VIX",
+  "panel": 0,
+  "daily_vol": 0.08107266125305956,
+  "series_id": "cal_indices-0-00010"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^BVSP",
+  "panel": 0,
+  "daily_vol": 0.014884927974317404,
+  "series_id": "cal_indices-0-00011"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^TWII",
+  "panel": 0,
+  "daily_vol": 0.01170128285457804,
+  "series_id": "cal_indices-0-00012"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IBEX",
+  "panel": 0,
+  "daily_vol": 0.012076555088240837,
+  "series_id": "cal_indices-0-00013"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IXIC",
+  "panel": 0,
+  "daily_vol": 0.013583092820765447,
+  "series_id": "cal_indices-0-00014"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STOXX50E",
+  "panel": 0,
+  "daily_vol": 0.01190089568975652,
+  "series_id": "cal_indices-0-00015"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^HSI",
+  "panel": 0,
+  "daily_vol": 0.013716703834859218,
+  "series_id": "cal_indices-0-00016"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^NSEI",
+  "panel": 0,
+  "daily_vol": 0.01023798742809323,
+  "series_id": "cal_indices-0-00017"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPC",
+  "panel": 0,
+  "daily_vol": 0.011152871440551796,
+  "series_id": "cal_indices-0-00018"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AEX",
+  "panel": 0,
+  "daily_vol": 0.010583057291016119,
+  "series_id": "cal_indices-0-00019"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^N225",
+  "panel": 0,
+  "daily_vol": 0.013766187167448037,
+  "series_id": "cal_indices-0-00020"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^SSMI",
+  "panel": 0,
+  "daily_vol": 0.009515341663531402,
+  "series_id": "cal_indices-0-00021"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPTSE",
+  "panel": 1,
+  "daily_vol": 0.009492350993697654,
+  "series_id": "cal_indices-0-00022"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^VIX",
+  "panel": 1,
+  "daily_vol": 0.08107266125305956,
+  "series_id": "cal_indices-0-00023"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^TWII",
+  "panel": 1,
+  "daily_vol": 0.01170128285457804,
+  "series_id": "cal_indices-0-00024"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IXIC",
+  "panel": 1,
+  "daily_vol": 0.013583092820765447,
+  "series_id": "cal_indices-0-00025"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AXJO",
+  "panel": 1,
+  "daily_vol": 0.00943503736536699,
+  "series_id": "cal_indices-0-00026"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IBEX",
+  "panel": 1,
+  "daily_vol": 0.012076555088240837,
+  "series_id": "cal_indices-0-00027"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPC",
+  "panel": 1,
+  "daily_vol": 0.011152871440551796,
+  "series_id": "cal_indices-0-00028"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GDAXI",
+  "panel": 1,
+  "daily_vol": 0.011938229494504952,
+  "series_id": "cal_indices-0-00029"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STOXX50E",
+  "panel": 1,
+  "daily_vol": 0.01190089568975652,
+  "series_id": "cal_indices-0-00030"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^SSMI",
+  "panel": 1,
+  "daily_vol": 0.009515341663531402,
+  "series_id": "cal_indices-0-00031"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^NSEI",
+  "panel": 1,
+  "daily_vol": 0.01023798742809323,
+  "series_id": "cal_indices-0-00032"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^DJI",
+  "panel": 1,
+  "daily_vol": 0.010888412464440006,
+  "series_id": "cal_indices-0-00033"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^HSI",
+  "panel": 1,
+  "daily_vol": 0.013716703834859218,
+  "series_id": "cal_indices-0-00034"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^BVSP",
+  "panel": 1,
+  "daily_vol": 0.014884927974317404,
+  "series_id": "cal_indices-0-00035"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AEX",
+  "panel": 1,
+  "daily_vol": 0.010583057291016119,
+  "series_id": "cal_indices-0-00036"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^MXX",
+  "panel": 1,
+  "daily_vol": 0.009926879253427182,
+  "series_id": "cal_indices-0-00037"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STI",
+  "panel": 1,
+  "daily_vol": 0.008323629618478033,
+  "series_id": "cal_indices-0-00038"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^KS11",
+  "panel": 1,
+  "daily_vol": 0.014685807670956081,
+  "series_id": "cal_indices-0-00039"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FCHI",
+  "panel": 1,
+  "daily_vol": 0.011508196414201389,
+  "series_id": "cal_indices-0-00040"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FTSE",
+  "panel": 1,
+  "daily_vol": 0.009605483106422102,
+  "series_id": "cal_indices-0-00041"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^RUT",
+  "panel": 1,
+  "daily_vol": 0.014331338099551998,
+  "series_id": "cal_indices-0-00042"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^N225",
+  "panel": 1,
+  "daily_vol": 0.013766187167448037,
+  "series_id": "cal_indices-0-00043"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^RUT",
+  "panel": 2,
+  "daily_vol": 0.014331338099551998,
+  "series_id": "cal_indices-0-00044"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^KS11",
+  "panel": 2,
+  "daily_vol": 0.014685807670956081,
+  "series_id": "cal_indices-0-00045"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IXIC",
+  "panel": 2,
+  "daily_vol": 0.013583092820765447,
+  "series_id": "cal_indices-0-00046"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^SSMI",
+  "panel": 2,
+  "daily_vol": 0.009515341663531402,
+  "series_id": "cal_indices-0-00047"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^DJI",
+  "panel": 2,
+  "daily_vol": 0.010888412464440006,
+  "series_id": "cal_indices-0-00048"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GDAXI",
+  "panel": 2,
+  "daily_vol": 0.011938229494504952,
+  "series_id": "cal_indices-0-00049"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STI",
+  "panel": 2,
+  "daily_vol": 0.008323629618478033,
+  "series_id": "cal_indices-0-00050"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^N225",
+  "panel": 2,
+  "daily_vol": 0.013766187167448037,
+  "series_id": "cal_indices-0-00051"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^NSEI",
+  "panel": 2,
+  "daily_vol": 0.01023798742809323,
+  "series_id": "cal_indices-0-00052"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FTSE",
+  "panel": 2,
+  "daily_vol": 0.009605483106422102,
+  "series_id": "cal_indices-0-00053"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AEX",
+  "panel": 2,
+  "daily_vol": 0.010583057291016119,
+  "series_id": "cal_indices-0-00054"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STOXX50E",
+  "panel": 2,
+  "daily_vol": 0.01190089568975652,
+  "series_id": "cal_indices-0-00055"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPTSE",
+  "panel": 2,
+  "daily_vol": 0.009492350993697654,
+  "series_id": "cal_indices-0-00056"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AXJO",
+  "panel": 2,
+  "daily_vol": 0.00943503736536699,
+  "series_id": "cal_indices-0-00057"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^BVSP",
+  "panel": 2,
+  "daily_vol": 0.014884927974317404,
+  "series_id": "cal_indices-0-00058"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPC",
+  "panel": 2,
+  "daily_vol": 0.011152871440551796,
+  "series_id": "cal_indices-0-00059"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^MXX",
+  "panel": 2,
+  "daily_vol": 0.009926879253427182,
+  "series_id": "cal_indices-0-00060"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^TWII",
+  "panel": 2,
+  "daily_vol": 0.01170128285457804,
+  "series_id": "cal_indices-0-00061"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IBEX",
+  "panel": 2,
+  "daily_vol": 0.012076555088240837,
+  "series_id": "cal_indices-0-00062"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FCHI",
+  "panel": 2,
+  "daily_vol": 0.011508196414201389,
+  "series_id": "cal_indices-0-00063"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^VIX",
+  "panel": 2,
+  "daily_vol": 0.08107266125305956,
+  "series_id": "cal_indices-0-00064"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^HSI",
+  "panel": 2,
+  "daily_vol": 0.013716703834859218,
+  "series_id": "cal_indices-0-00065"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IXIC",
+  "panel": 3,
+  "daily_vol": 0.013583092820765447,
+  "series_id": "cal_indices-0-00066"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^RUT",
+  "panel": 3,
+  "daily_vol": 0.014331338099551998,
+  "series_id": "cal_indices-0-00067"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^MXX",
+  "panel": 3,
+  "daily_vol": 0.009926879253427182,
+  "series_id": "cal_indices-0-00068"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AEX",
+  "panel": 3,
+  "daily_vol": 0.010583057291016119,
+  "series_id": "cal_indices-0-00069"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STOXX50E",
+  "panel": 3,
+  "daily_vol": 0.01190089568975652,
+  "series_id": "cal_indices-0-00070"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^VIX",
+  "panel": 3,
+  "daily_vol": 0.08107266125305956,
+  "series_id": "cal_indices-0-00071"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GDAXI",
+  "panel": 3,
+  "daily_vol": 0.011938229494504952,
+  "series_id": "cal_indices-0-00072"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^DJI",
+  "panel": 3,
+  "daily_vol": 0.010888412464440006,
+  "series_id": "cal_indices-0-00073"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IBEX",
+  "panel": 3,
+  "daily_vol": 0.012076555088240837,
+  "series_id": "cal_indices-0-00074"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^N225",
+  "panel": 3,
+  "daily_vol": 0.013766187167448037,
+  "series_id": "cal_indices-0-00075"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPTSE",
+  "panel": 3,
+  "daily_vol": 0.009492350993697654,
+  "series_id": "cal_indices-0-00076"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AXJO",
+  "panel": 3,
+  "daily_vol": 0.00943503736536699,
+  "series_id": "cal_indices-0-00077"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^HSI",
+  "panel": 3,
+  "daily_vol": 0.013716703834859218,
+  "series_id": "cal_indices-0-00078"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^BVSP",
+  "panel": 3,
+  "daily_vol": 0.014884927974317404,
+  "series_id": "cal_indices-0-00079"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FTSE",
+  "panel": 3,
+  "daily_vol": 0.009605483106422102,
+  "series_id": "cal_indices-0-00080"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPC",
+  "panel": 3,
+  "daily_vol": 0.011152871440551796,
+  "series_id": "cal_indices-0-00081"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FCHI",
+  "panel": 3,
+  "daily_vol": 0.011508196414201389,
+  "series_id": "cal_indices-0-00082"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^NSEI",
+  "panel": 3,
+  "daily_vol": 0.01023798742809323,
+  "series_id": "cal_indices-0-00083"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^KS11",
+  "panel": 3,
+  "daily_vol": 0.014685807670956081,
+  "series_id": "cal_indices-0-00084"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STI",
+  "panel": 3,
+  "daily_vol": 0.008323629618478033,
+  "series_id": "cal_indices-0-00085"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^SSMI",
+  "panel": 3,
+  "daily_vol": 0.009515341663531402,
+  "series_id": "cal_indices-0-00086"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^TWII",
+  "panel": 3,
+  "daily_vol": 0.01170128285457804,
+  "series_id": "cal_indices-0-00087"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FCHI",
+  "panel": 4,
+  "daily_vol": 0.011508196414201389,
+  "series_id": "cal_indices-0-00088"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^MXX",
+  "panel": 4,
+  "daily_vol": 0.009926879253427182,
+  "series_id": "cal_indices-0-00089"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^KS11",
+  "panel": 4,
+  "daily_vol": 0.014685807670956081,
+  "series_id": "cal_indices-0-00090"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPC",
+  "panel": 4,
+  "daily_vol": 0.011152871440551796,
+  "series_id": "cal_indices-0-00091"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^VIX",
+  "panel": 4,
+  "daily_vol": 0.08107266125305956,
+  "series_id": "cal_indices-0-00092"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^N225",
+  "panel": 4,
+  "daily_vol": 0.013766187167448037,
+  "series_id": "cal_indices-0-00093"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^DJI",
+  "panel": 4,
+  "daily_vol": 0.010888412464440006,
+  "series_id": "cal_indices-0-00094"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^SSMI",
+  "panel": 4,
+  "daily_vol": 0.009515341663531402,
+  "series_id": "cal_indices-0-00095"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FTSE",
+  "panel": 4,
+  "daily_vol": 0.009605483106422102,
+  "series_id": "cal_indices-0-00096"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AEX",
+  "panel": 4,
+  "daily_vol": 0.010583057291016119,
+  "series_id": "cal_indices-0-00097"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^RUT",
+  "panel": 4,
+  "daily_vol": 0.014331338099551998,
+  "series_id": "cal_indices-0-00098"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IXIC",
+  "panel": 4,
+  "daily_vol": 0.013583092820765447,
+  "series_id": "cal_indices-0-00099"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^HSI",
+  "panel": 4,
+  "daily_vol": 0.013716703834859218,
+  "series_id": "cal_indices-0-00100"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IBEX",
+  "panel": 4,
+  "daily_vol": 0.012076555088240837,
+  "series_id": "cal_indices-0-00101"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^BVSP",
+  "panel": 4,
+  "daily_vol": 0.014884927974317404,
+  "series_id": "cal_indices-0-00102"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STOXX50E",
+  "panel": 4,
+  "daily_vol": 0.01190089568975652,
+  "series_id": "cal_indices-0-00103"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^NSEI",
+  "panel": 4,
+  "daily_vol": 0.01023798742809323,
+  "series_id": "cal_indices-0-00104"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AXJO",
+  "panel": 4,
+  "daily_vol": 0.00943503736536699,
+  "series_id": "cal_indices-0-00105"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPTSE",
+  "panel": 4,
+  "daily_vol": 0.009492350993697654,
+  "series_id": "cal_indices-0-00106"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STI",
+  "panel": 4,
+  "daily_vol": 0.008323629618478033,
+  "series_id": "cal_indices-0-00107"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GDAXI",
+  "panel": 4,
+  "daily_vol": 0.011938229494504952,
+  "series_id": "cal_indices-0-00108"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^TWII",
+  "panel": 4,
+  "daily_vol": 0.01170128285457804,
+  "series_id": "cal_indices-0-00109"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^MXX",
+  "panel": 5,
+  "daily_vol": 0.009926879253427182,
+  "series_id": "cal_indices-0-00110"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FCHI",
+  "panel": 5,
+  "daily_vol": 0.011508196414201389,
+  "series_id": "cal_indices-0-00111"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^BVSP",
+  "panel": 5,
+  "daily_vol": 0.014884927974317404,
+  "series_id": "cal_indices-0-00112"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AXJO",
+  "panel": 5,
+  "daily_vol": 0.00943503736536699,
+  "series_id": "cal_indices-0-00113"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^VIX",
+  "panel": 5,
+  "daily_vol": 0.08107266125305956,
+  "series_id": "cal_indices-0-00114"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPC",
+  "panel": 5,
+  "daily_vol": 0.011152871440551796,
+  "series_id": "cal_indices-0-00115"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STOXX50E",
+  "panel": 5,
+  "daily_vol": 0.01190089568975652,
+  "series_id": "cal_indices-0-00116"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IXIC",
+  "panel": 5,
+  "daily_vol": 0.013583092820765447,
+  "series_id": "cal_indices-0-00117"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^RUT",
+  "panel": 5,
+  "daily_vol": 0.014331338099551998,
+  "series_id": "cal_indices-0-00118"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^HSI",
+  "panel": 5,
+  "daily_vol": 0.013716703834859218,
+  "series_id": "cal_indices-0-00119"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPTSE",
+  "panel": 5,
+  "daily_vol": 0.009492350993697654,
+  "series_id": "cal_indices-0-00120"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IBEX",
+  "panel": 5,
+  "daily_vol": 0.012076555088240837,
+  "series_id": "cal_indices-0-00121"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^NSEI",
+  "panel": 5,
+  "daily_vol": 0.01023798742809323,
+  "series_id": "cal_indices-0-00122"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GDAXI",
+  "panel": 5,
+  "daily_vol": 0.011938229494504952,
+  "series_id": "cal_indices-0-00123"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STI",
+  "panel": 5,
+  "daily_vol": 0.008323629618478033,
+  "series_id": "cal_indices-0-00124"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AEX",
+  "panel": 5,
+  "daily_vol": 0.010583057291016119,
+  "series_id": "cal_indices-0-00125"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^DJI",
+  "panel": 5,
+  "daily_vol": 0.010888412464440006,
+  "series_id": "cal_indices-0-00126"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^N225",
+  "panel": 5,
+  "daily_vol": 0.013766187167448037,
+  "series_id": "cal_indices-0-00127"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^TWII",
+  "panel": 5,
+  "daily_vol": 0.01170128285457804,
+  "series_id": "cal_indices-0-00128"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^KS11",
+  "panel": 5,
+  "daily_vol": 0.014685807670956081,
+  "series_id": "cal_indices-0-00129"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FTSE",
+  "panel": 5,
+  "daily_vol": 0.009605483106422102,
+  "series_id": "cal_indices-0-00130"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^SSMI",
+  "panel": 5,
+  "daily_vol": 0.009515341663531402,
+  "series_id": "cal_indices-0-00131"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^HSI",
+  "panel": 6,
+  "daily_vol": 0.013716703834859218,
+  "series_id": "cal_indices-0-00132"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AEX",
+  "panel": 6,
+  "daily_vol": 0.010583057291016119,
+  "series_id": "cal_indices-0-00133"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^RUT",
+  "panel": 6,
+  "daily_vol": 0.014331338099551998,
+  "series_id": "cal_indices-0-00134"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STOXX50E",
+  "panel": 6,
+  "daily_vol": 0.01190089568975652,
+  "series_id": "cal_indices-0-00135"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IXIC",
+  "panel": 6,
+  "daily_vol": 0.013583092820765447,
+  "series_id": "cal_indices-0-00136"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FTSE",
+  "panel": 6,
+  "daily_vol": 0.009605483106422102,
+  "series_id": "cal_indices-0-00137"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^N225",
+  "panel": 6,
+  "daily_vol": 0.013766187167448037,
+  "series_id": "cal_indices-0-00138"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^DJI",
+  "panel": 6,
+  "daily_vol": 0.010888412464440006,
+  "series_id": "cal_indices-0-00139"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPTSE",
+  "panel": 6,
+  "daily_vol": 0.009492350993697654,
+  "series_id": "cal_indices-0-00140"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^TWII",
+  "panel": 6,
+  "daily_vol": 0.01170128285457804,
+  "series_id": "cal_indices-0-00141"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^BVSP",
+  "panel": 6,
+  "daily_vol": 0.014884927974317404,
+  "series_id": "cal_indices-0-00142"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AXJO",
+  "panel": 6,
+  "daily_vol": 0.00943503736536699,
+  "series_id": "cal_indices-0-00143"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^KS11",
+  "panel": 6,
+  "daily_vol": 0.014685807670956081,
+  "series_id": "cal_indices-0-00144"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^MXX",
+  "panel": 6,
+  "daily_vol": 0.009926879253427182,
+  "series_id": "cal_indices-0-00145"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPC",
+  "panel": 6,
+  "daily_vol": 0.011152871440551796,
+  "series_id": "cal_indices-0-00146"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^NSEI",
+  "panel": 6,
+  "daily_vol": 0.01023798742809323,
+  "series_id": "cal_indices-0-00147"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^VIX",
+  "panel": 6,
+  "daily_vol": 0.08107266125305956,
+  "series_id": "cal_indices-0-00148"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^SSMI",
+  "panel": 6,
+  "daily_vol": 0.009515341663531402,
+  "series_id": "cal_indices-0-00149"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FCHI",
+  "panel": 6,
+  "daily_vol": 0.011508196414201389,
+  "series_id": "cal_indices-0-00150"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STI",
+  "panel": 6,
+  "daily_vol": 0.008323629618478033,
+  "series_id": "cal_indices-0-00151"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IBEX",
+  "panel": 6,
+  "daily_vol": 0.012076555088240837,
+  "series_id": "cal_indices-0-00152"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GDAXI",
+  "panel": 6,
+  "daily_vol": 0.011938229494504952,
+  "series_id": "cal_indices-0-00153"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^DJI",
+  "panel": 7,
+  "daily_vol": 0.010888412464440006,
+  "series_id": "cal_indices-0-00154"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AEX",
+  "panel": 7,
+  "daily_vol": 0.010583057291016119,
+  "series_id": "cal_indices-0-00155"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^TWII",
+  "panel": 7,
+  "daily_vol": 0.01170128285457804,
+  "series_id": "cal_indices-0-00156"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^KS11",
+  "panel": 7,
+  "daily_vol": 0.014685807670956081,
+  "series_id": "cal_indices-0-00157"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FCHI",
+  "panel": 7,
+  "daily_vol": 0.011508196414201389,
+  "series_id": "cal_indices-0-00158"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FTSE",
+  "panel": 7,
+  "daily_vol": 0.009605483106422102,
+  "series_id": "cal_indices-0-00159"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^VIX",
+  "panel": 7,
+  "daily_vol": 0.08107266125305956,
+  "series_id": "cal_indices-0-00160"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPC",
+  "panel": 7,
+  "daily_vol": 0.011152871440551796,
+  "series_id": "cal_indices-0-00161"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPTSE",
+  "panel": 7,
+  "daily_vol": 0.009492350993697654,
+  "series_id": "cal_indices-0-00162"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^HSI",
+  "panel": 7,
+  "daily_vol": 0.013716703834859218,
+  "series_id": "cal_indices-0-00163"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GDAXI",
+  "panel": 7,
+  "daily_vol": 0.011938229494504952,
+  "series_id": "cal_indices-0-00164"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^NSEI",
+  "panel": 7,
+  "daily_vol": 0.01023798742809323,
+  "series_id": "cal_indices-0-00165"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^RUT",
+  "panel": 7,
+  "daily_vol": 0.014331338099551998,
+  "series_id": "cal_indices-0-00166"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^SSMI",
+  "panel": 7,
+  "daily_vol": 0.009515341663531402,
+  "series_id": "cal_indices-0-00167"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^MXX",
+  "panel": 7,
+  "daily_vol": 0.009926879253427182,
+  "series_id": "cal_indices-0-00168"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IXIC",
+  "panel": 7,
+  "daily_vol": 0.013583092820765447,
+  "series_id": "cal_indices-0-00169"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AXJO",
+  "panel": 7,
+  "daily_vol": 0.00943503736536699,
+  "series_id": "cal_indices-0-00170"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STI",
+  "panel": 7,
+  "daily_vol": 0.008323629618478033,
+  "series_id": "cal_indices-0-00171"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IBEX",
+  "panel": 7,
+  "daily_vol": 0.012076555088240837,
+  "series_id": "cal_indices-0-00172"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^N225",
+  "panel": 7,
+  "daily_vol": 0.013766187167448037,
+  "series_id": "cal_indices-0-00173"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^BVSP",
+  "panel": 7,
+  "daily_vol": 0.014884927974317404,
+  "series_id": "cal_indices-0-00174"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STOXX50E",
+  "panel": 7,
+  "daily_vol": 0.01190089568975652,
+  "series_id": "cal_indices-0-00175"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IBEX",
+  "panel": 8,
+  "daily_vol": 0.012076555088240837,
+  "series_id": "cal_indices-0-00176"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^IXIC",
+  "panel": 8,
+  "daily_vol": 0.013583092820765447,
+  "series_id": "cal_indices-0-00177"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^NSEI",
+  "panel": 8,
+  "daily_vol": 0.01023798742809323,
+  "series_id": "cal_indices-0-00178"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^KS11",
+  "panel": 8,
+  "daily_vol": 0.014685807670956081,
+  "series_id": "cal_indices-0-00179"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GDAXI",
+  "panel": 8,
+  "daily_vol": 0.011938229494504952,
+  "series_id": "cal_indices-0-00180"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STOXX50E",
+  "panel": 8,
+  "daily_vol": 0.01190089568975652,
+  "series_id": "cal_indices-0-00181"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FTSE",
+  "panel": 8,
+  "daily_vol": 0.009605483106422102,
+  "series_id": "cal_indices-0-00182"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^VIX",
+  "panel": 8,
+  "daily_vol": 0.08107266125305956,
+  "series_id": "cal_indices-0-00183"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^HSI",
+  "panel": 8,
+  "daily_vol": 0.013716703834859218,
+  "series_id": "cal_indices-0-00184"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^FCHI",
+  "panel": 8,
+  "daily_vol": 0.011508196414201389,
+  "series_id": "cal_indices-0-00185"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^STI",
+  "panel": 8,
+  "daily_vol": 0.008323629618478033,
+  "series_id": "cal_indices-0-00186"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^TWII",
+  "panel": 8,
+  "daily_vol": 0.01170128285457804,
+  "series_id": "cal_indices-0-00187"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AXJO",
+  "panel": 8,
+  "daily_vol": 0.00943503736536699,
+  "series_id": "cal_indices-0-00188"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^SSMI",
+  "panel": 8,
+  "daily_vol": 0.009515341663531402,
+  "series_id": "cal_indices-0-00189"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^BVSP",
+  "panel": 8,
+  "daily_vol": 0.014884927974317404,
+  "series_id": "cal_indices-0-00190"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^AEX",
+  "panel": 8,
+  "daily_vol": 0.010583057291016119,
+  "series_id": "cal_indices-0-00191"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPTSE",
+  "panel": 8,
+  "daily_vol": 0.009492350993697654,
+  "series_id": "cal_indices-0-00192"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^N225",
+  "panel": 8,
+  "daily_vol": 0.013766187167448037,
+  "series_id": "cal_indices-0-00193"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^MXX",
+  "panel": 8,
+  "daily_vol": 0.009926879253427182,
+  "series_id": "cal_indices-0-00194"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^DJI",
+  "panel": 8,
+  "daily_vol": 0.010888412464440006,
+  "series_id": "cal_indices-0-00195"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^RUT",
+  "panel": 8,
+  "daily_vol": 0.014331338099551998,
+  "series_id": "cal_indices-0-00196"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GSPC",
+  "panel": 8,
+  "daily_vol": 0.011152871440551796,
+  "series_id": "cal_indices-0-00197"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^DJI",
+  "panel": 9,
+  "daily_vol": 0.010888412464440006,
+  "series_id": "cal_indices-0-00198"
+ },
+ {
+  "kind": "cal_indices",
+  "ticker_profile": "^GDAXI",
+  "panel": 9,
+  "daily_vol": 0.011938229494504952,
+  "series_id": "cal_indices-0-00199"
+ }
+]

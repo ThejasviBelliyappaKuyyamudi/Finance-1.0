@@ -1,0 +1,8 @@
+{
+  "model": "timesfm-1.0-200m",
+  "model_type": "pretrained",
+  "model_size": "200M",
+  "submit_time": "2024-05-03",
+  "model_link": "https://huggingface.co/google/timesfm-1.0-200m",
+  "org": "Google Research"
+}

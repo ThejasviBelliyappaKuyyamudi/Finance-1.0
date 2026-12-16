@@ -1,0 +1,8 @@
+{
+  "model": "moirai-2.0-r-small",
+  "model_type": "pretrained",
+  "model_size": "11M",
+  "submit_time": "2025-08-06",
+  "model_link": "https://huggingface.co/Salesforce/moirai-2.0-R-small",
+  "org": "Salesforce"
+}

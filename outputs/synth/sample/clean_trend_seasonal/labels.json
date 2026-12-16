@@ -1,0 +1,1402 @@
+[
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005502920884373573,
+  "amp": 0.04348933568819351,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00000"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007956712348446202,
+  "amp": 0.06899723854942907,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00001"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.001262810476385967,
+  "amp": 0.07081233522109479,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00002"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0006063235320964587,
+  "amp": 0.056616367448735314,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00003"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0009246092401519646,
+  "amp": 0.052276393978281877,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00004"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -0.00029907657884775,
+  "amp": 0.06358385916426856,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00005"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005084572747690926,
+  "amp": 0.06365136618064382,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00006"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0004432521721516291,
+  "amp": 0.04527245721955232,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00007"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00020051503377175738,
+  "amp": 0.07651908059804854,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00008"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007614296657877232,
+  "amp": 0.030871602361992233,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00009"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005509527157861787,
+  "amp": 0.050296216088238685,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00010"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0003123628832852586,
+  "amp": 0.035091916217866975,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00011"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00041366058141158115,
+  "amp": 0.03264486817656275,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00012"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0012247092967905687,
+  "amp": 0.06079689219864136,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00013"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0004125589597717665,
+  "amp": 0.06167911072320743,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00014"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00029265902940698706,
+  "amp": 0.05418585514806794,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00015"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00043947702245097946,
+  "amp": 0.04173409108084571,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00016"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.001151582735461943,
+  "amp": 0.07396688300019957,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00017"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00018820582248397268,
+  "amp": 0.055633574480071724,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00018"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00031915518775872307,
+  "amp": 0.04122232724629151,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00019"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0006668347665823147,
+  "amp": 0.07971560381031695,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00020"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.000997767391640017,
+  "amp": 0.032317330080625525,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00021"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0003861462750897544,
+  "amp": 0.042257459298940495,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00022"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0009866768465496508,
+  "amp": 0.06915489121613677,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00023"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0014088935353390414,
+  "amp": 0.050348993758104615,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00024"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -0.00025535911675474675,
+  "amp": 0.07131936590629179,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00025"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005975928271565666,
+  "amp": 0.06521940621325938,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00026"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00034755503249396904,
+  "amp": 0.07582878038674672,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00027"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0009153216656276795,
+  "amp": 0.059012486599335015,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00028"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0011118124477444051,
+  "amp": 0.07792441199056302,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00029"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 6.425928644869359e-05,
+  "amp": 0.03546787275136543,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00030"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0008473741954065099,
+  "amp": 0.07897171509021422,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00031"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0004040470510649376,
+  "amp": 0.0565675546252085,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00032"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0002630740640451548,
+  "amp": 0.050155187767433954,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00033"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -2.1731571209127618e-05,
+  "amp": 0.05553279299248122,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00034"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0008314748772581375,
+  "amp": 0.07545019714150722,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00035"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -9.8585914322235e-05,
+  "amp": 0.05395825836145416,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00036"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00016757050361530416,
+  "amp": 0.07006722220932657,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00037"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00027687705852387295,
+  "amp": 0.05316134162512144,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00038"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00036681344981780346,
+  "amp": 0.04895918435333936,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00039"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0004545989742299903,
+  "amp": 0.049605932944339376,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00040"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0006692229237248194,
+  "amp": 0.04419553833374806,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00041"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007359426329365367,
+  "amp": 0.07279769468517061,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00042"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0015244400606546607,
+  "amp": 0.05632100917060484,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00043"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.000850750421772032,
+  "amp": 0.07777339779213027,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00044"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00044822712098484816,
+  "amp": 0.07344960810356074,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00045"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00062430708942133,
+  "amp": 0.06977213043542135,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00046"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007022643246034285,
+  "amp": 0.07068356696021105,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00047"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0006904200573471382,
+  "amp": 0.05230119471817371,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00048"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -8.320592964073889e-05,
+  "amp": 0.05468528137906498,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00049"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00041527875174889457,
+  "amp": 0.0427049528496319,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00050"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005138564515731041,
+  "amp": 0.0418516215340297,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00051"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0003481635994524985,
+  "amp": 0.051188415163291326,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00052"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0011212264675034343,
+  "amp": 0.07913482692272711,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00053"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0013520237248807868,
+  "amp": 0.07026077418561161,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00054"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -0.000718015103893647,
+  "amp": 0.07220658097270466,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00055"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0008607401457078922,
+  "amp": 0.07762349653606695,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00056"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00029968805188507,
+  "amp": 0.04357476046440743,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00057"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0014972812594483697,
+  "amp": 0.05561420247501132,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00058"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0010504807009897273,
+  "amp": 0.07966204381234873,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00059"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00037821330782994005,
+  "amp": 0.07817351190347163,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00060"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0009095100561702779,
+  "amp": 0.07507760024120991,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00061"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00041917175980598763,
+  "amp": 0.04126208216346903,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00062"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007266215646122304,
+  "amp": 0.05903025917374473,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00063"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0010886490572139496,
+  "amp": 0.06269440339849225,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00064"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0002623158518713055,
+  "amp": 0.07161307457296315,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00065"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0009106834599591547,
+  "amp": 0.03515777390339883,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00066"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0009700926767700247,
+  "amp": 0.06631550836738781,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00067"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00039521328212790936,
+  "amp": 0.04912193414164401,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00068"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.001036523457344464,
+  "amp": 0.07859763121593377,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00069"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007689032805131103,
+  "amp": 0.032856587197321,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00070"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0002462949716798783,
+  "amp": 0.06479730539518463,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00071"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0011335260800128914,
+  "amp": 0.0799471533134378,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00072"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0010426015050902524,
+  "amp": 0.045469278733654875,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00073"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00019354602800415065,
+  "amp": 0.057046587440999455,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00074"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0006911495214448406,
+  "amp": 0.0628908130445747,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00075"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005250810064551714,
+  "amp": 0.039822479059061736,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00076"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005745808457934069,
+  "amp": 0.05523301521545035,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00077"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007784981885934448,
+  "amp": 0.06113038002902496,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00078"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005532704431640687,
+  "amp": 0.052738762844763594,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00079"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00045301946809296395,
+  "amp": 0.05928582836748482,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00080"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0002515153201001075,
+  "amp": 0.06556320887975103,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00081"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.001413994027690933,
+  "amp": 0.060720176345348376,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00082"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00022852793441201176,
+  "amp": 0.04119995714232276,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00083"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007992929925752701,
+  "amp": 0.0732159972671983,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00084"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0004251703512456518,
+  "amp": 0.07148003025127077,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00085"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00033350538772240697,
+  "amp": 0.04721852362594843,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00086"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00014939487030069578,
+  "amp": 0.04610394745374081,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00087"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005714110948948075,
+  "amp": 0.038568332535783435,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00088"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007711693559522057,
+  "amp": 0.06166719407177781,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00089"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005286754919996097,
+  "amp": 0.053927921372321885,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00090"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0003241981709214168,
+  "amp": 0.03578265607296148,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00091"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.000633535162006873,
+  "amp": 0.04683553080546057,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00092"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -0.00043132097227744867,
+  "amp": 0.0789458366126056,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00093"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00023349256402824508,
+  "amp": 0.05538326557845452,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00094"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0008845429492668118,
+  "amp": 0.03540109456941164,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00095"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0006649351996516818,
+  "amp": 0.06701969063157641,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00096"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00024379081099948016,
+  "amp": 0.04355520651632233,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00097"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0006353118320130947,
+  "amp": 0.07830602510236165,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00098"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005779545457088694,
+  "amp": 0.03732532614901053,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00099"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0006485856063120692,
+  "amp": 0.06090945844666371,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00100"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00044302482722354664,
+  "amp": 0.030520278478295738,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00101"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0014375320286201703,
+  "amp": 0.030440712260290513,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00102"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0006119038919790814,
+  "amp": 0.04421970769668951,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00103"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0013562018444967369,
+  "amp": 0.06998930788245514,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00104"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0001902756600042773,
+  "amp": 0.06471995370643645,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00105"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005476677187374465,
+  "amp": 0.07544022058114833,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00106"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007878184018841532,
+  "amp": 0.05678414016333753,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00107"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0003155957732467738,
+  "amp": 0.07992077866540181,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00108"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007658267166086719,
+  "amp": 0.048677136077078575,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00109"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0004097570495755233,
+  "amp": 0.04008258013626665,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00110"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -0.0001273476041875884,
+  "amp": 0.06762206341698454,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00111"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007078752532071979,
+  "amp": 0.04352018118190159,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00112"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.000996984730665514,
+  "amp": 0.0665138646574592,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00113"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00027644860753270594,
+  "amp": 0.05683305956587817,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00114"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -2.7261880455417987e-05,
+  "amp": 0.06128833924041135,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00115"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00030077193294055367,
+  "amp": 0.07488809287616402,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00116"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0009520390759104747,
+  "amp": 0.06579787850779925,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00117"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0006977519520845162,
+  "amp": 0.054282982558297756,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00118"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0002402431905392387,
+  "amp": 0.04335579701518684,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00119"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007069366916766831,
+  "amp": 0.06599426789697402,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00120"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005285717393774694,
+  "amp": 0.07324197641711469,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00121"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00013279914680408393,
+  "amp": 0.051161191540121775,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00122"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -0.00011056123047401207,
+  "amp": 0.06740581409454052,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00123"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00028119962755697653,
+  "amp": 0.04025735082311509,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00124"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0006100178387515834,
+  "amp": 0.07884497102180055,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00125"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.000881087649491805,
+  "amp": 0.07959356536298506,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00126"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00041922729704119794,
+  "amp": 0.06987265432745068,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00127"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0010279178689868045,
+  "amp": 0.04714851696242732,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00128"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.001113556911996614,
+  "amp": 0.05990520234353616,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00129"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007050243814966444,
+  "amp": 0.05524900348041757,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00130"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.000696753158779492,
+  "amp": 0.05743808081647698,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00131"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0009509508186725953,
+  "amp": 0.06242627648418601,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00132"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -0.00010498879600722279,
+  "amp": 0.07404483104833662,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00133"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00019655253747976952,
+  "amp": 0.0641718803467839,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00134"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005366207730069534,
+  "amp": 0.04785078190132723,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00135"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -0.0002301444471852793,
+  "amp": 0.04646831566181904,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00136"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00021201309660789155,
+  "amp": 0.06808980908493545,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00137"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00016806906988419372,
+  "amp": 0.05781889179350504,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00138"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005490691974093273,
+  "amp": 0.051604709190078896,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00139"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -0.000190431990050775,
+  "amp": 0.07362669670845515,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00140"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0002659361662291193,
+  "amp": 0.06610070552797419,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00141"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007444245715283178,
+  "amp": 0.07527382865903176,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00142"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00026332148942945514,
+  "amp": 0.036347813592751986,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00143"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00021137362739973107,
+  "amp": 0.03652431259884972,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00144"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00019587349861175345,
+  "amp": 0.05561655485585179,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00145"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -0.0001172954730740179,
+  "amp": 0.030347059005509942,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00146"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 4.0090396736901094e-05,
+  "amp": 0.04888850474480226,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00147"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.000824435865602555,
+  "amp": 0.055587246457334066,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00148"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00019874393369227853,
+  "amp": 0.04625062501386823,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00149"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00026280813639966924,
+  "amp": 0.052885097742556966,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00150"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 6.713515173884985e-05,
+  "amp": 0.04776557824774884,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00151"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0011911824356561455,
+  "amp": 0.03888584394765625,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00152"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0004349961038565878,
+  "amp": 0.037588179447870164,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00153"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0014180916980781877,
+  "amp": 0.0531888317414041,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00154"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0003268383589515644,
+  "amp": 0.036999851072089626,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00155"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00037904435793860436,
+  "amp": 0.060897230992084564,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00156"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0013182972593113657,
+  "amp": 0.04176477404973224,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00157"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -0.00017557761691423986,
+  "amp": 0.0638748352949676,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00158"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0015490496970727119,
+  "amp": 0.0665305657709866,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00159"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00027873024534765597,
+  "amp": 0.05182659211479616,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00160"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.001005082075798883,
+  "amp": 0.07895970166833449,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00161"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00047314528752586646,
+  "amp": 0.07536394761120613,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00162"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0003744126268205529,
+  "amp": 0.06683633326866197,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00163"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -0.0002527382973402419,
+  "amp": 0.06467790124018488,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00164"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0004020879640226814,
+  "amp": 0.05148181802836272,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00165"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0001120535999102296,
+  "amp": 0.049634298547485536,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00166"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00020088636427879398,
+  "amp": 0.06699148711264513,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00167"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00036324631128871584,
+  "amp": 0.06212423127004257,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00168"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0004379524225272337,
+  "amp": 0.06822477262243332,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00169"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0006772180830649963,
+  "amp": 0.07006052348797895,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00170"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0013656577173926602,
+  "amp": 0.04139787309867621,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00171"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -0.0001939291562648598,
+  "amp": 0.04547632146896627,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00172"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00030461728632272895,
+  "amp": 0.045272789169925616,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00173"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0010411227643082124,
+  "amp": 0.0534589789424336,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00174"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -9.298279074728224e-05,
+  "amp": 0.043411235060378424,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00175"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00013653084884126707,
+  "amp": 0.07780499717052808,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00176"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.000738049212379026,
+  "amp": 0.07388608980356717,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00177"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00030535112309539595,
+  "amp": 0.06747704204697,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00178"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0004084870850442407,
+  "amp": 0.06136910797976187,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00179"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00027667337787407314,
+  "amp": 0.07994536161239685,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00180"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005365032285587233,
+  "amp": 0.07417610405420733,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00181"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0004037973839951193,
+  "amp": 0.06378396147201534,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00182"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -0.0001461060116314752,
+  "amp": 0.03675801488683024,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00183"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0003609854622275814,
+  "amp": 0.03258356150357332,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00184"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0004264146504112395,
+  "amp": 0.037812473184371795,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00185"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0010060624963327122,
+  "amp": 0.04508206780536581,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00186"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005220144763613805,
+  "amp": 0.06127555301034002,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00187"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0008418317073810905,
+  "amp": 0.0474912839649345,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00188"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0002858580990909243,
+  "amp": 0.046755242655091636,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00189"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0007659754155419606,
+  "amp": 0.0439254329087367,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00190"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005240879807825714,
+  "amp": 0.06803687195846489,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00191"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0006958612350816022,
+  "amp": 0.036144012944096665,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00192"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.000809941168583788,
+  "amp": 0.03906158427603574,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00193"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0001563731452725863,
+  "amp": 0.06775944345233309,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00194"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": -0.0003428317993104537,
+  "amp": 0.0691563637860993,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00195"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.00017451718419659082,
+  "amp": 0.058940750984881274,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00196"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0008095289576598967,
+  "amp": 0.07621647803952755,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00197"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005583901461219193,
+  "amp": 0.05432247364448557,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00198"
+ },
+ {
+  "kind": "trend_seasonal",
+  "slope": 0.0005222190283539583,
+  "amp": 0.04044071566439762,
+  "period": 65,
+  "series_id": "trend_seasonal-0-00199"
+ }
+]

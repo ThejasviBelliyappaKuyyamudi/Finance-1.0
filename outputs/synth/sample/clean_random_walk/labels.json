@@ -1,0 +1,1002 @@
+[
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.015576591889282126,
+  "series_id": "random_walk-0-00000"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01200983683210625,
+  "series_id": "random_walk-0-00001"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012928258370065863,
+  "series_id": "random_walk-0-00002"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013870558147817869,
+  "series_id": "random_walk-0-00003"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01814524833572095,
+  "series_id": "random_walk-0-00004"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.017531635432626227,
+  "series_id": "random_walk-0-00005"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.020675277083958242,
+  "series_id": "random_walk-0-00006"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.008720919443340962,
+  "series_id": "random_walk-0-00007"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012102013670495959,
+  "series_id": "random_walk-0-00008"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012498631970099495,
+  "series_id": "random_walk-0-00009"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013604508217980807,
+  "series_id": "random_walk-0-00010"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01705161695963665,
+  "series_id": "random_walk-0-00011"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016849708608092075,
+  "series_id": "random_walk-0-00012"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013431124650666234,
+  "series_id": "random_walk-0-00013"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.017255787163492048,
+  "series_id": "random_walk-0-00014"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.011897084303847111,
+  "series_id": "random_walk-0-00015"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.020816880095854817,
+  "series_id": "random_walk-0-00016"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.011026348128513769,
+  "series_id": "random_walk-0-00017"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.025421280343868168,
+  "series_id": "random_walk-0-00018"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.022332386333809143,
+  "series_id": "random_walk-0-00019"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.024871612889351385,
+  "series_id": "random_walk-0-00020"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.005961503062189106,
+  "series_id": "random_walk-0-00021"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016480351073364163,
+  "series_id": "random_walk-0-00022"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.02174822538500125,
+  "series_id": "random_walk-0-00023"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.015557599790173193,
+  "series_id": "random_walk-0-00024"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01720032108403425,
+  "series_id": "random_walk-0-00025"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.024719788053014856,
+  "series_id": "random_walk-0-00026"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012043864873403627,
+  "series_id": "random_walk-0-00027"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.014883858101294962,
+  "series_id": "random_walk-0-00028"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012889915072192438,
+  "series_id": "random_walk-0-00029"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013266718916151738,
+  "series_id": "random_walk-0-00030"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.011847714068263333,
+  "series_id": "random_walk-0-00031"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.018391587730287734,
+  "series_id": "random_walk-0-00032"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.010383201740302916,
+  "series_id": "random_walk-0-00033"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.024380552598347677,
+  "series_id": "random_walk-0-00034"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01684076246333015,
+  "series_id": "random_walk-0-00035"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012477400607135612,
+  "series_id": "random_walk-0-00036"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.008743446738860529,
+  "series_id": "random_walk-0-00037"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.017588827328694517,
+  "series_id": "random_walk-0-00038"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.02321299160554508,
+  "series_id": "random_walk-0-00039"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016376244254697123,
+  "series_id": "random_walk-0-00040"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013366467998896648,
+  "series_id": "random_walk-0-00041"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.00903392056690998,
+  "series_id": "random_walk-0-00042"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016059655449932694,
+  "series_id": "random_walk-0-00043"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.018442237416444317,
+  "series_id": "random_walk-0-00044"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016801086086212755,
+  "series_id": "random_walk-0-00045"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.018637695275300604,
+  "series_id": "random_walk-0-00046"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016306672903061148,
+  "series_id": "random_walk-0-00047"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016341420190624577,
+  "series_id": "random_walk-0-00048"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01216576599519362,
+  "series_id": "random_walk-0-00049"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01729554262390406,
+  "series_id": "random_walk-0-00050"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012446089452779622,
+  "series_id": "random_walk-0-00051"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01776920848214325,
+  "series_id": "random_walk-0-00052"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013244608811525891,
+  "series_id": "random_walk-0-00053"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.010966760072644776,
+  "series_id": "random_walk-0-00054"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013296326894433826,
+  "series_id": "random_walk-0-00055"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.00922185990657261,
+  "series_id": "random_walk-0-00056"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.015746149637952685,
+  "series_id": "random_walk-0-00057"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.015484189246151239,
+  "series_id": "random_walk-0-00058"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016500569737819694,
+  "series_id": "random_walk-0-00059"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.008917620492071577,
+  "series_id": "random_walk-0-00060"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.02233111415484182,
+  "series_id": "random_walk-0-00061"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013713419364817642,
+  "series_id": "random_walk-0-00062"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01859898544577242,
+  "series_id": "random_walk-0-00063"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.015452850381225017,
+  "series_id": "random_walk-0-00064"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016559547470088382,
+  "series_id": "random_walk-0-00065"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012266264349650516,
+  "series_id": "random_walk-0-00066"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013824052182553587,
+  "series_id": "random_walk-0-00067"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016229581785968505,
+  "series_id": "random_walk-0-00068"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.010933735910857636,
+  "series_id": "random_walk-0-00069"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.0107807240816561,
+  "series_id": "random_walk-0-00070"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016902755289785288,
+  "series_id": "random_walk-0-00071"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.017187288738619643,
+  "series_id": "random_walk-0-00072"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.009732693775832954,
+  "series_id": "random_walk-0-00073"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.022936492579876292,
+  "series_id": "random_walk-0-00074"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01748685494558281,
+  "series_id": "random_walk-0-00075"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.007159271211344607,
+  "series_id": "random_walk-0-00076"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.009320537263635378,
+  "series_id": "random_walk-0-00077"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012060464474211606,
+  "series_id": "random_walk-0-00078"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.021355555712539637,
+  "series_id": "random_walk-0-00079"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016954524189314816,
+  "series_id": "random_walk-0-00080"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.021090024616926245,
+  "series_id": "random_walk-0-00081"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.014417799555890594,
+  "series_id": "random_walk-0-00082"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.017179498709606344,
+  "series_id": "random_walk-0-00083"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.011082414535296506,
+  "series_id": "random_walk-0-00084"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.018834401676455115,
+  "series_id": "random_walk-0-00085"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.017803471351424127,
+  "series_id": "random_walk-0-00086"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013568300756958541,
+  "series_id": "random_walk-0-00087"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.010255201859158108,
+  "series_id": "random_walk-0-00088"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.010443805956069533,
+  "series_id": "random_walk-0-00089"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.020493202915828995,
+  "series_id": "random_walk-0-00090"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012409749712561568,
+  "series_id": "random_walk-0-00091"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.030414260386632662,
+  "series_id": "random_walk-0-00092"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.014236123746460968,
+  "series_id": "random_walk-0-00093"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.015769472065401167,
+  "series_id": "random_walk-0-00094"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01823821912801769,
+  "series_id": "random_walk-0-00095"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013885520972640144,
+  "series_id": "random_walk-0-00096"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.007455831386388594,
+  "series_id": "random_walk-0-00097"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012351471160593389,
+  "series_id": "random_walk-0-00098"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.010342334853783004,
+  "series_id": "random_walk-0-00099"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012768570914280098,
+  "series_id": "random_walk-0-00100"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012325923473453088,
+  "series_id": "random_walk-0-00101"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012886564167226206,
+  "series_id": "random_walk-0-00102"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.02131484355101851,
+  "series_id": "random_walk-0-00103"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.03438535182038111,
+  "series_id": "random_walk-0-00104"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.021160200125878124,
+  "series_id": "random_walk-0-00105"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016669030466403136,
+  "series_id": "random_walk-0-00106"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013477721475635616,
+  "series_id": "random_walk-0-00107"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01453232644744647,
+  "series_id": "random_walk-0-00108"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.020810278642669273,
+  "series_id": "random_walk-0-00109"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016008545424701537,
+  "series_id": "random_walk-0-00110"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.015352834671341421,
+  "series_id": "random_walk-0-00111"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01867487411741744,
+  "series_id": "random_walk-0-00112"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013319079664062402,
+  "series_id": "random_walk-0-00113"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01227869482993474,
+  "series_id": "random_walk-0-00114"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01767322890099642,
+  "series_id": "random_walk-0-00115"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016905533729468014,
+  "series_id": "random_walk-0-00116"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.0150486838587403,
+  "series_id": "random_walk-0-00117"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013923071284126952,
+  "series_id": "random_walk-0-00118"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012102543132812015,
+  "series_id": "random_walk-0-00119"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.008078499653313706,
+  "series_id": "random_walk-0-00120"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.014816434688436438,
+  "series_id": "random_walk-0-00121"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01869746757164484,
+  "series_id": "random_walk-0-00122"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.010615538924512728,
+  "series_id": "random_walk-0-00123"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.014448004956690389,
+  "series_id": "random_walk-0-00124"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.02120102590190849,
+  "series_id": "random_walk-0-00125"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.031281125853506,
+  "series_id": "random_walk-0-00126"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.009926655784605335,
+  "series_id": "random_walk-0-00127"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.006807366719893225,
+  "series_id": "random_walk-0-00128"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.009868305708764773,
+  "series_id": "random_walk-0-00129"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01408868855920409,
+  "series_id": "random_walk-0-00130"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.00878886757463005,
+  "series_id": "random_walk-0-00131"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.017048274625941696,
+  "series_id": "random_walk-0-00132"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013400032764169777,
+  "series_id": "random_walk-0-00133"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.011622743020650564,
+  "series_id": "random_walk-0-00134"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.013371267867513654,
+  "series_id": "random_walk-0-00135"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.02263215659934325,
+  "series_id": "random_walk-0-00136"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.010641526650802174,
+  "series_id": "random_walk-0-00137"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012465349690213878,
+  "series_id": "random_walk-0-00138"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.015016433196959524,
+  "series_id": "random_walk-0-00139"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.018658200415617762,
+  "series_id": "random_walk-0-00140"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.02076217225647154,
+  "series_id": "random_walk-0-00141"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.015656804067772756,
+  "series_id": "random_walk-0-00142"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01292477921059573,
+  "series_id": "random_walk-0-00143"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.019013405708479144,
+  "series_id": "random_walk-0-00144"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.02714311136854751,
+  "series_id": "random_walk-0-00145"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.018256783936016166,
+  "series_id": "random_walk-0-00146"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01559941477969125,
+  "series_id": "random_walk-0-00147"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.015473425301650438,
+  "series_id": "random_walk-0-00148"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012288171686871472,
+  "series_id": "random_walk-0-00149"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01322086880256719,
+  "series_id": "random_walk-0-00150"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.02434217584835796,
+  "series_id": "random_walk-0-00151"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.00810115553802279,
+  "series_id": "random_walk-0-00152"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01575711987512848,
+  "series_id": "random_walk-0-00153"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.018289336147698478,
+  "series_id": "random_walk-0-00154"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.018748437911204365,
+  "series_id": "random_walk-0-00155"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012161858723150037,
+  "series_id": "random_walk-0-00156"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01633270844250936,
+  "series_id": "random_walk-0-00157"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01647968968186757,
+  "series_id": "random_walk-0-00158"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.0255969889616201,
+  "series_id": "random_walk-0-00159"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.022282767715303253,
+  "series_id": "random_walk-0-00160"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.027062295522408093,
+  "series_id": "random_walk-0-00161"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012423324502256005,
+  "series_id": "random_walk-0-00162"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.020026328832980687,
+  "series_id": "random_walk-0-00163"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012995178148767158,
+  "series_id": "random_walk-0-00164"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.015784391251573906,
+  "series_id": "random_walk-0-00165"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01569628500755819,
+  "series_id": "random_walk-0-00166"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.010383176098639474,
+  "series_id": "random_walk-0-00167"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016221770443882642,
+  "series_id": "random_walk-0-00168"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.010983943884030206,
+  "series_id": "random_walk-0-00169"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.011837340300968172,
+  "series_id": "random_walk-0-00170"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.011168687790157391,
+  "series_id": "random_walk-0-00171"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01518891643937772,
+  "series_id": "random_walk-0-00172"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.0202405971220056,
+  "series_id": "random_walk-0-00173"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01877931442885716,
+  "series_id": "random_walk-0-00174"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.015370263793783333,
+  "series_id": "random_walk-0-00175"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.00998234436971901,
+  "series_id": "random_walk-0-00176"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.019932274763036474,
+  "series_id": "random_walk-0-00177"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.009135450655543144,
+  "series_id": "random_walk-0-00178"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.018078029768953296,
+  "series_id": "random_walk-0-00179"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.006910179936772159,
+  "series_id": "random_walk-0-00180"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01619969471684268,
+  "series_id": "random_walk-0-00181"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.017185031793463434,
+  "series_id": "random_walk-0-00182"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01449824186352802,
+  "series_id": "random_walk-0-00183"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.009008839588458857,
+  "series_id": "random_walk-0-00184"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01894832407805722,
+  "series_id": "random_walk-0-00185"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.017759518428677738,
+  "series_id": "random_walk-0-00186"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.022302754545313372,
+  "series_id": "random_walk-0-00187"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.009787265387067253,
+  "series_id": "random_walk-0-00188"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.023834468029074775,
+  "series_id": "random_walk-0-00189"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.02307507802957556,
+  "series_id": "random_walk-0-00190"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.012470933124800795,
+  "series_id": "random_walk-0-00191"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.010765223585718733,
+  "series_id": "random_walk-0-00192"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.024825762381259345,
+  "series_id": "random_walk-0-00193"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.01340384102891935,
+  "series_id": "random_walk-0-00194"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.015789791890613646,
+  "series_id": "random_walk-0-00195"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.011523610177025672,
+  "series_id": "random_walk-0-00196"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.016921613159220233,
+  "series_id": "random_walk-0-00197"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.010707708972262076,
+  "series_id": "random_walk-0-00198"
+ },
+ {
+  "kind": "random_walk",
+  "daily_vol": 0.00888180600298352,
+  "series_id": "random_walk-0-00199"
+ }
+]

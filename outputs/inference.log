@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+sp500_stocks: 40687 windows, 499 series, 203435 rows, 664s
+sector_etf: 913 windows, 11 series, 4565 rows, 15s
+country_etf: 2573 windows, 31 series, 12865 rows, 42s
+commodity_etf: 1245 windows, 15 series, 6225 rows, 20s
+bond_etf: 1245 windows, 15 series, 6225 rows, 20s
+broad_etf: 913 windows, 11 series, 4565 rows, 15s
+indices: 1518 windows, 22 series, 7590 rows, 25s
+fx: 1909 windows, 23 series, 9545 rows, 31s
+commodity_futures: 1909 windows, 23 series, 9545 rows, 31s
+crypto: 3540 windows, 49 series, 17700 rows, 58s
+fred_daily: 83 windows, 1 series, 415 rows, 1s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+showcase rows 203060

@@ -1,0 +1,8 @@
+{
+  "model": "timesfm-2.5-200m-pytorch",
+  "model_type": "pretrained",
+  "model_size": "200M",
+  "submit_time": "2025-09-02",
+  "model_link": "https://huggingface.co/google/timesfm-2.5-200m-pytorch",
+  "org": "Google Research"
+}

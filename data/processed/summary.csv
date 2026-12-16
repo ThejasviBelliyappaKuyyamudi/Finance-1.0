@@ -1,0 +1,12 @@
+dataset,source,first,last,n_series,n_rows,missing_rate_in_span,missing_rate_union_calendar,series_with_nonpositive
+sp500_stocks,Yahoo Finance (yfinance),2015-01-02,2026-11-19,503,2989,0.0,0.0,0
+sector_etf,Yahoo Finance (yfinance),2015-01-02,2026-11-19,11,2989,0.0,0.0,0
+country_etf,Yahoo Finance (yfinance),2015-01-02,2026-11-19,31,2989,0.0,0.0,0
+commodity_etf,Yahoo Finance (yfinance),2015-01-02,2026-11-19,15,2989,0.0,0.0,0
+bond_etf,Yahoo Finance (yfinance),2015-01-02,2026-11-19,15,2989,0.0,0.0,0
+broad_etf,Yahoo Finance (yfinance),2015-01-02,2026-11-19,11,2989,0.0,0.0,0
+indices,Yahoo Finance (yfinance),2015-01-02,2026-11-19,22,3098,0.0387,0.0387,0
+fx,Yahoo Finance (yfinance),2015-01-01,2026-11-19,23,3096,0.0009,0.0009,0
+commodity_futures,Yahoo Finance (yfinance),2015-01-02,2026-11-19,24,2990,0.0005,0.0005,1
+crypto,Binance,2017-08-17,2026-11-19,49,3382,0.0,0.0,0
+fred_daily,FRED,2015-01-01,2026-11-19,57,4341,0.0389,0.3069,6

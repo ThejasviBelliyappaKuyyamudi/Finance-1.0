@@ -1,0 +1,31 @@
+\begin{table}[H]\centering\scriptsize
+\begin{tabular}{lrrr}
+\toprule
+Test & $x$ & Latency (s) & Peak GPU memory (MB) \\
+\midrule
+Context length $L$ (batch 64, $H=64$) & 64 & 0.742 & 885 \\
+ & 128 & 0.749 & 885 \\
+ & 192 & 0.752 & 885 \\
+ & 256 & 0.756 & 885 \\
+ & 320 & 0.760 & 885 \\
+ & 384 & 0.764 & 885 \\
+ & 448 & 0.766 & 885 \\
+ & 512 & 0.768 & 885 \\
+\midrule
+Batch size ($L=365$, $H=64$) & 1 & 0.024 & 781 \\
+ & 4 & 0.055 & 785 \\
+ & 16 & 0.195 & 801 \\
+ & 64 & 0.773 & 885 \\
+ & 378 & 4.618 & 1438 \\
+\midrule
+Horizon $H$ (16 series, $L=365$) & 16 & 0.175 & 799 \\
+ & 64 & 0.198 & 801 \\
+ & 256 & 0.267 & 810 \\
+ & 512 & 0.337 & 823 \\
+ & 1024 & 0.510 & 849 \\
+ & 2048 & 0.838 & 901 \\
+\bottomrule
+\end{tabular}
+\caption{Latency (median of 5 runs) and peak GPU memory of EXAONE Finance on a GTX 1650 (4 GB), real contexts.}
+\label{tab:eff}
+\end{table}

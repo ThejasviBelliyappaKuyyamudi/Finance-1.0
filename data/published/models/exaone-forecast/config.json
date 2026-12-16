@@ -1,0 +1,8 @@
+{
+  "model": "exaone-forecast",
+  "model_type": "pretrained",
+  "model_size": "200M",
+  "submit_time": "2026-07-22",
+  "model_link": "",
+  "org": "LG AI Research"
+}

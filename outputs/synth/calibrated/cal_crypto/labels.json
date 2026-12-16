@@ -1,0 +1,1402 @@
+[
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "FILUSDT",
+  "panel": 0,
+  "daily_vol": 0.05836498595880039,
+  "series_id": "cal_crypto-0-00000"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "NEOUSDT",
+  "panel": 0,
+  "daily_vol": 0.055634399880984765,
+  "series_id": "cal_crypto-0-00001"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "HBARUSDT",
+  "panel": 0,
+  "daily_vol": 0.06016222576905674,
+  "series_id": "cal_crypto-0-00002"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "AAVEUSDT",
+  "panel": 0,
+  "daily_vol": 0.056573184517382254,
+  "series_id": "cal_crypto-0-00003"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XRPUSDT",
+  "panel": 0,
+  "daily_vol": 0.05085575268023888,
+  "series_id": "cal_crypto-0-00004"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ZECUSDT",
+  "panel": 0,
+  "daily_vol": 0.058637057498156626,
+  "series_id": "cal_crypto-0-00005"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ALGOUSDT",
+  "panel": 0,
+  "daily_vol": 0.057716413099760173,
+  "series_id": "cal_crypto-0-00006"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ZILUSDT",
+  "panel": 0,
+  "daily_vol": 0.05949575490654307,
+  "series_id": "cal_crypto-0-00007"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "LTCUSDT",
+  "panel": 0,
+  "daily_vol": 0.04766450772552827,
+  "series_id": "cal_crypto-0-00008"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "TRXUSDT",
+  "panel": 0,
+  "daily_vol": 0.04412806867895794,
+  "series_id": "cal_crypto-0-00009"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "AVAXUSDT",
+  "panel": 0,
+  "daily_vol": 0.05886738499417437,
+  "series_id": "cal_crypto-0-00010"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BATUSDT",
+  "panel": 0,
+  "daily_vol": 0.05426906923955386,
+  "series_id": "cal_crypto-0-00011"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "UNIUSDT",
+  "panel": 0,
+  "daily_vol": 0.059695711598292775,
+  "series_id": "cal_crypto-0-00012"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "SNXUSDT",
+  "panel": 0,
+  "daily_vol": 0.06370911213010592,
+  "series_id": "cal_crypto-0-00013"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "APEUSDT",
+  "panel": 0,
+  "daily_vol": 0.05898563074698751,
+  "series_id": "cal_crypto-0-00014"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BNBUSDT",
+  "panel": 0,
+  "daily_vol": 0.04867874862494307,
+  "series_id": "cal_crypto-0-00015"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "FTMUSDT",
+  "panel": 0,
+  "daily_vol": 0.0801014091017535,
+  "series_id": "cal_crypto-0-00016"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "AXSUSDT",
+  "panel": 0,
+  "daily_vol": 0.06791797773873386,
+  "series_id": "cal_crypto-0-00017"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "NEARUSDT",
+  "panel": 0,
+  "daily_vol": 0.06322033522046629,
+  "series_id": "cal_crypto-0-00018"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ENJUSDT",
+  "panel": 0,
+  "daily_vol": 0.06148262865782469,
+  "series_id": "cal_crypto-0-00019"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ADAUSDT",
+  "panel": 0,
+  "daily_vol": 0.05157711975044367,
+  "series_id": "cal_crypto-0-00020"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "EOSUSDT",
+  "panel": 0,
+  "daily_vol": 0.05531066795457272,
+  "series_id": "cal_crypto-0-00021"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "DOTUSDT",
+  "panel": 0,
+  "daily_vol": 0.05229169613581421,
+  "series_id": "cal_crypto-0-00022"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "CHZUSDT",
+  "panel": 0,
+  "daily_vol": 0.06330081653147941,
+  "series_id": "cal_crypto-0-00023"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ICPUSDT",
+  "panel": 0,
+  "daily_vol": 0.056602248508974815,
+  "series_id": "cal_crypto-0-00024"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BCHUSDT",
+  "panel": 0,
+  "daily_vol": 0.05008271522634882,
+  "series_id": "cal_crypto-0-00025"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BTCUSDT",
+  "panel": 0,
+  "daily_vol": 0.03517280095175227,
+  "series_id": "cal_crypto-0-00026"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "DASHUSDT",
+  "panel": 0,
+  "daily_vol": 0.05562698244315636,
+  "series_id": "cal_crypto-0-00027"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XLMUSDT",
+  "panel": 0,
+  "daily_vol": 0.05093716446218644,
+  "series_id": "cal_crypto-0-00028"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ETHUSDT",
+  "panel": 0,
+  "daily_vol": 0.04547989683694546,
+  "series_id": "cal_crypto-0-00029"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XTZUSDT",
+  "panel": 0,
+  "daily_vol": 0.05311223099726212,
+  "series_id": "cal_crypto-0-00030"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ATOMUSDT",
+  "panel": 0,
+  "daily_vol": 0.05534190240646074,
+  "series_id": "cal_crypto-0-00031"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "KAVAUSDT",
+  "panel": 0,
+  "daily_vol": 0.06331327884882708,
+  "series_id": "cal_crypto-0-00032"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "CRVUSDT",
+  "panel": 0,
+  "daily_vol": 0.06980926122549912,
+  "series_id": "cal_crypto-0-00033"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "YFIUSDT",
+  "panel": 0,
+  "daily_vol": 0.0563132714787395,
+  "series_id": "cal_crypto-0-00034"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "THETAUSDT",
+  "panel": 0,
+  "daily_vol": 0.05897358279827994,
+  "series_id": "cal_crypto-0-00035"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "MANAUSDT",
+  "panel": 0,
+  "daily_vol": 0.061634151329746666,
+  "series_id": "cal_crypto-0-00036"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "GRTUSDT",
+  "panel": 0,
+  "daily_vol": 0.06564711338694261,
+  "series_id": "cal_crypto-0-00037"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "SOLUSDT",
+  "panel": 0,
+  "daily_vol": 0.058998800820829415,
+  "series_id": "cal_crypto-0-00038"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "IOTAUSDT",
+  "panel": 0,
+  "daily_vol": 0.05331758876666516,
+  "series_id": "cal_crypto-0-00039"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "DOGEUSDT",
+  "panel": 0,
+  "daily_vol": 0.06521516532930434,
+  "series_id": "cal_crypto-0-00040"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "VETUSDT",
+  "panel": 0,
+  "daily_vol": 0.05696381763833749,
+  "series_id": "cal_crypto-0-00041"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ONTUSDT",
+  "panel": 0,
+  "daily_vol": 0.058192960194914954,
+  "series_id": "cal_crypto-0-00042"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XMRUSDT",
+  "panel": 0,
+  "daily_vol": 0.048376982742764106,
+  "series_id": "cal_crypto-0-00043"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ETCUSDT",
+  "panel": 0,
+  "daily_vol": 0.0512525288285281,
+  "series_id": "cal_crypto-0-00044"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "EGLDUSDT",
+  "panel": 0,
+  "daily_vol": 0.053518859215031585,
+  "series_id": "cal_crypto-0-00045"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "SANDUSDT",
+  "panel": 0,
+  "daily_vol": 0.0668635562049196,
+  "series_id": "cal_crypto-0-00046"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "LINKUSDT",
+  "panel": 0,
+  "daily_vol": 0.05567010444214033,
+  "series_id": "cal_crypto-0-00047"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "COMPUSDT",
+  "panel": 0,
+  "daily_vol": 0.05485920914529013,
+  "series_id": "cal_crypto-0-00048"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XTZUSDT",
+  "panel": 1,
+  "daily_vol": 0.05311223099726212,
+  "series_id": "cal_crypto-0-00049"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "TRXUSDT",
+  "panel": 1,
+  "daily_vol": 0.04412806867895794,
+  "series_id": "cal_crypto-0-00050"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "FILUSDT",
+  "panel": 1,
+  "daily_vol": 0.05836498595880039,
+  "series_id": "cal_crypto-0-00051"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "SANDUSDT",
+  "panel": 1,
+  "daily_vol": 0.0668635562049196,
+  "series_id": "cal_crypto-0-00052"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "CHZUSDT",
+  "panel": 1,
+  "daily_vol": 0.06330081653147941,
+  "series_id": "cal_crypto-0-00053"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BATUSDT",
+  "panel": 1,
+  "daily_vol": 0.05426906923955386,
+  "series_id": "cal_crypto-0-00054"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ICPUSDT",
+  "panel": 1,
+  "daily_vol": 0.056602248508974815,
+  "series_id": "cal_crypto-0-00055"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ENJUSDT",
+  "panel": 1,
+  "daily_vol": 0.06148262865782469,
+  "series_id": "cal_crypto-0-00056"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ALGOUSDT",
+  "panel": 1,
+  "daily_vol": 0.057716413099760173,
+  "series_id": "cal_crypto-0-00057"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ATOMUSDT",
+  "panel": 1,
+  "daily_vol": 0.05534190240646074,
+  "series_id": "cal_crypto-0-00058"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "AAVEUSDT",
+  "panel": 1,
+  "daily_vol": 0.056573184517382254,
+  "series_id": "cal_crypto-0-00059"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "IOTAUSDT",
+  "panel": 1,
+  "daily_vol": 0.05331758876666516,
+  "series_id": "cal_crypto-0-00060"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "DOTUSDT",
+  "panel": 1,
+  "daily_vol": 0.05229169613581421,
+  "series_id": "cal_crypto-0-00061"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "AVAXUSDT",
+  "panel": 1,
+  "daily_vol": 0.05886738499417437,
+  "series_id": "cal_crypto-0-00062"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ZILUSDT",
+  "panel": 1,
+  "daily_vol": 0.05949575490654307,
+  "series_id": "cal_crypto-0-00063"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "EGLDUSDT",
+  "panel": 1,
+  "daily_vol": 0.053518859215031585,
+  "series_id": "cal_crypto-0-00064"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "GRTUSDT",
+  "panel": 1,
+  "daily_vol": 0.06564711338694261,
+  "series_id": "cal_crypto-0-00065"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ZECUSDT",
+  "panel": 1,
+  "daily_vol": 0.058637057498156626,
+  "series_id": "cal_crypto-0-00066"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "COMPUSDT",
+  "panel": 1,
+  "daily_vol": 0.05485920914529013,
+  "series_id": "cal_crypto-0-00067"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "DASHUSDT",
+  "panel": 1,
+  "daily_vol": 0.05562698244315636,
+  "series_id": "cal_crypto-0-00068"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BCHUSDT",
+  "panel": 1,
+  "daily_vol": 0.05008271522634882,
+  "series_id": "cal_crypto-0-00069"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "HBARUSDT",
+  "panel": 1,
+  "daily_vol": 0.06016222576905674,
+  "series_id": "cal_crypto-0-00070"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BTCUSDT",
+  "panel": 1,
+  "daily_vol": 0.03517280095175227,
+  "series_id": "cal_crypto-0-00071"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "LTCUSDT",
+  "panel": 1,
+  "daily_vol": 0.04766450772552827,
+  "series_id": "cal_crypto-0-00072"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "SNXUSDT",
+  "panel": 1,
+  "daily_vol": 0.06370911213010592,
+  "series_id": "cal_crypto-0-00073"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "SOLUSDT",
+  "panel": 1,
+  "daily_vol": 0.058998800820829415,
+  "series_id": "cal_crypto-0-00074"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "NEOUSDT",
+  "panel": 1,
+  "daily_vol": 0.055634399880984765,
+  "series_id": "cal_crypto-0-00075"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "FTMUSDT",
+  "panel": 1,
+  "daily_vol": 0.0801014091017535,
+  "series_id": "cal_crypto-0-00076"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "LINKUSDT",
+  "panel": 1,
+  "daily_vol": 0.05567010444214033,
+  "series_id": "cal_crypto-0-00077"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BNBUSDT",
+  "panel": 1,
+  "daily_vol": 0.04867874862494307,
+  "series_id": "cal_crypto-0-00078"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "VETUSDT",
+  "panel": 1,
+  "daily_vol": 0.05696381763833749,
+  "series_id": "cal_crypto-0-00079"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "MANAUSDT",
+  "panel": 1,
+  "daily_vol": 0.061634151329746666,
+  "series_id": "cal_crypto-0-00080"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ETCUSDT",
+  "panel": 1,
+  "daily_vol": 0.0512525288285281,
+  "series_id": "cal_crypto-0-00081"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XRPUSDT",
+  "panel": 1,
+  "daily_vol": 0.05085575268023888,
+  "series_id": "cal_crypto-0-00082"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "DOGEUSDT",
+  "panel": 1,
+  "daily_vol": 0.06521516532930434,
+  "series_id": "cal_crypto-0-00083"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "APEUSDT",
+  "panel": 1,
+  "daily_vol": 0.05898563074698751,
+  "series_id": "cal_crypto-0-00084"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "YFIUSDT",
+  "panel": 1,
+  "daily_vol": 0.0563132714787395,
+  "series_id": "cal_crypto-0-00085"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "CRVUSDT",
+  "panel": 1,
+  "daily_vol": 0.06980926122549912,
+  "series_id": "cal_crypto-0-00086"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "NEARUSDT",
+  "panel": 1,
+  "daily_vol": 0.06322033522046629,
+  "series_id": "cal_crypto-0-00087"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ADAUSDT",
+  "panel": 1,
+  "daily_vol": 0.05157711975044367,
+  "series_id": "cal_crypto-0-00088"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ONTUSDT",
+  "panel": 1,
+  "daily_vol": 0.058192960194914954,
+  "series_id": "cal_crypto-0-00089"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ETHUSDT",
+  "panel": 1,
+  "daily_vol": 0.04547989683694546,
+  "series_id": "cal_crypto-0-00090"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "THETAUSDT",
+  "panel": 1,
+  "daily_vol": 0.05897358279827994,
+  "series_id": "cal_crypto-0-00091"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "UNIUSDT",
+  "panel": 1,
+  "daily_vol": 0.059695711598292775,
+  "series_id": "cal_crypto-0-00092"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "AXSUSDT",
+  "panel": 1,
+  "daily_vol": 0.06791797773873386,
+  "series_id": "cal_crypto-0-00093"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "KAVAUSDT",
+  "panel": 1,
+  "daily_vol": 0.06331327884882708,
+  "series_id": "cal_crypto-0-00094"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XMRUSDT",
+  "panel": 1,
+  "daily_vol": 0.048376982742764106,
+  "series_id": "cal_crypto-0-00095"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XLMUSDT",
+  "panel": 1,
+  "daily_vol": 0.05093716446218644,
+  "series_id": "cal_crypto-0-00096"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "EOSUSDT",
+  "panel": 1,
+  "daily_vol": 0.05531066795457272,
+  "series_id": "cal_crypto-0-00097"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "EOSUSDT",
+  "panel": 2,
+  "daily_vol": 0.05531066795457272,
+  "series_id": "cal_crypto-0-00098"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "SOLUSDT",
+  "panel": 2,
+  "daily_vol": 0.058998800820829415,
+  "series_id": "cal_crypto-0-00099"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "HBARUSDT",
+  "panel": 2,
+  "daily_vol": 0.06016222576905674,
+  "series_id": "cal_crypto-0-00100"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "CHZUSDT",
+  "panel": 2,
+  "daily_vol": 0.06330081653147941,
+  "series_id": "cal_crypto-0-00101"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "YFIUSDT",
+  "panel": 2,
+  "daily_vol": 0.0563132714787395,
+  "series_id": "cal_crypto-0-00102"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "UNIUSDT",
+  "panel": 2,
+  "daily_vol": 0.059695711598292775,
+  "series_id": "cal_crypto-0-00103"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "SANDUSDT",
+  "panel": 2,
+  "daily_vol": 0.0668635562049196,
+  "series_id": "cal_crypto-0-00104"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "FILUSDT",
+  "panel": 2,
+  "daily_vol": 0.05836498595880039,
+  "series_id": "cal_crypto-0-00105"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "KAVAUSDT",
+  "panel": 2,
+  "daily_vol": 0.06331327884882708,
+  "series_id": "cal_crypto-0-00106"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ONTUSDT",
+  "panel": 2,
+  "daily_vol": 0.058192960194914954,
+  "series_id": "cal_crypto-0-00107"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XLMUSDT",
+  "panel": 2,
+  "daily_vol": 0.05093716446218644,
+  "series_id": "cal_crypto-0-00108"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BNBUSDT",
+  "panel": 2,
+  "daily_vol": 0.04867874862494307,
+  "series_id": "cal_crypto-0-00109"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "LINKUSDT",
+  "panel": 2,
+  "daily_vol": 0.05567010444214033,
+  "series_id": "cal_crypto-0-00110"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ZECUSDT",
+  "panel": 2,
+  "daily_vol": 0.058637057498156626,
+  "series_id": "cal_crypto-0-00111"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ZILUSDT",
+  "panel": 2,
+  "daily_vol": 0.05949575490654307,
+  "series_id": "cal_crypto-0-00112"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "AAVEUSDT",
+  "panel": 2,
+  "daily_vol": 0.056573184517382254,
+  "series_id": "cal_crypto-0-00113"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "VETUSDT",
+  "panel": 2,
+  "daily_vol": 0.05696381763833749,
+  "series_id": "cal_crypto-0-00114"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ICPUSDT",
+  "panel": 2,
+  "daily_vol": 0.056602248508974815,
+  "series_id": "cal_crypto-0-00115"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "NEARUSDT",
+  "panel": 2,
+  "daily_vol": 0.06322033522046629,
+  "series_id": "cal_crypto-0-00116"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "AXSUSDT",
+  "panel": 2,
+  "daily_vol": 0.06791797773873386,
+  "series_id": "cal_crypto-0-00117"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ETCUSDT",
+  "panel": 2,
+  "daily_vol": 0.0512525288285281,
+  "series_id": "cal_crypto-0-00118"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ADAUSDT",
+  "panel": 2,
+  "daily_vol": 0.05157711975044367,
+  "series_id": "cal_crypto-0-00119"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BTCUSDT",
+  "panel": 2,
+  "daily_vol": 0.03517280095175227,
+  "series_id": "cal_crypto-0-00120"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "THETAUSDT",
+  "panel": 2,
+  "daily_vol": 0.05897358279827994,
+  "series_id": "cal_crypto-0-00121"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "APEUSDT",
+  "panel": 2,
+  "daily_vol": 0.05898563074698751,
+  "series_id": "cal_crypto-0-00122"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "DOTUSDT",
+  "panel": 2,
+  "daily_vol": 0.05229169613581421,
+  "series_id": "cal_crypto-0-00123"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BATUSDT",
+  "panel": 2,
+  "daily_vol": 0.05426906923955386,
+  "series_id": "cal_crypto-0-00124"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "CRVUSDT",
+  "panel": 2,
+  "daily_vol": 0.06980926122549912,
+  "series_id": "cal_crypto-0-00125"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "AVAXUSDT",
+  "panel": 2,
+  "daily_vol": 0.05886738499417437,
+  "series_id": "cal_crypto-0-00126"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BCHUSDT",
+  "panel": 2,
+  "daily_vol": 0.05008271522634882,
+  "series_id": "cal_crypto-0-00127"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "DASHUSDT",
+  "panel": 2,
+  "daily_vol": 0.05562698244315636,
+  "series_id": "cal_crypto-0-00128"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "COMPUSDT",
+  "panel": 2,
+  "daily_vol": 0.05485920914529013,
+  "series_id": "cal_crypto-0-00129"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "SNXUSDT",
+  "panel": 2,
+  "daily_vol": 0.06370911213010592,
+  "series_id": "cal_crypto-0-00130"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "NEOUSDT",
+  "panel": 2,
+  "daily_vol": 0.055634399880984765,
+  "series_id": "cal_crypto-0-00131"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XRPUSDT",
+  "panel": 2,
+  "daily_vol": 0.05085575268023888,
+  "series_id": "cal_crypto-0-00132"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "LTCUSDT",
+  "panel": 2,
+  "daily_vol": 0.04766450772552827,
+  "series_id": "cal_crypto-0-00133"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "MANAUSDT",
+  "panel": 2,
+  "daily_vol": 0.061634151329746666,
+  "series_id": "cal_crypto-0-00134"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "TRXUSDT",
+  "panel": 2,
+  "daily_vol": 0.04412806867895794,
+  "series_id": "cal_crypto-0-00135"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ATOMUSDT",
+  "panel": 2,
+  "daily_vol": 0.05534190240646074,
+  "series_id": "cal_crypto-0-00136"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ALGOUSDT",
+  "panel": 2,
+  "daily_vol": 0.057716413099760173,
+  "series_id": "cal_crypto-0-00137"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "FTMUSDT",
+  "panel": 2,
+  "daily_vol": 0.0801014091017535,
+  "series_id": "cal_crypto-0-00138"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "DOGEUSDT",
+  "panel": 2,
+  "daily_vol": 0.06521516532930434,
+  "series_id": "cal_crypto-0-00139"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ENJUSDT",
+  "panel": 2,
+  "daily_vol": 0.06148262865782469,
+  "series_id": "cal_crypto-0-00140"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XMRUSDT",
+  "panel": 2,
+  "daily_vol": 0.048376982742764106,
+  "series_id": "cal_crypto-0-00141"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "IOTAUSDT",
+  "panel": 2,
+  "daily_vol": 0.05331758876666516,
+  "series_id": "cal_crypto-0-00142"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XTZUSDT",
+  "panel": 2,
+  "daily_vol": 0.05311223099726212,
+  "series_id": "cal_crypto-0-00143"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "GRTUSDT",
+  "panel": 2,
+  "daily_vol": 0.06564711338694261,
+  "series_id": "cal_crypto-0-00144"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ETHUSDT",
+  "panel": 2,
+  "daily_vol": 0.04547989683694546,
+  "series_id": "cal_crypto-0-00145"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "EGLDUSDT",
+  "panel": 2,
+  "daily_vol": 0.053518859215031585,
+  "series_id": "cal_crypto-0-00146"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ZECUSDT",
+  "panel": 3,
+  "daily_vol": 0.058637057498156626,
+  "series_id": "cal_crypto-0-00147"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "NEARUSDT",
+  "panel": 3,
+  "daily_vol": 0.06322033522046629,
+  "series_id": "cal_crypto-0-00148"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "AXSUSDT",
+  "panel": 3,
+  "daily_vol": 0.06791797773873386,
+  "series_id": "cal_crypto-0-00149"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "AAVEUSDT",
+  "panel": 3,
+  "daily_vol": 0.056573184517382254,
+  "series_id": "cal_crypto-0-00150"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ICPUSDT",
+  "panel": 3,
+  "daily_vol": 0.056602248508974815,
+  "series_id": "cal_crypto-0-00151"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ALGOUSDT",
+  "panel": 3,
+  "daily_vol": 0.057716413099760173,
+  "series_id": "cal_crypto-0-00152"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "LTCUSDT",
+  "panel": 3,
+  "daily_vol": 0.04766450772552827,
+  "series_id": "cal_crypto-0-00153"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "DASHUSDT",
+  "panel": 3,
+  "daily_vol": 0.05562698244315636,
+  "series_id": "cal_crypto-0-00154"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "MANAUSDT",
+  "panel": 3,
+  "daily_vol": 0.061634151329746666,
+  "series_id": "cal_crypto-0-00155"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "VETUSDT",
+  "panel": 3,
+  "daily_vol": 0.05696381763833749,
+  "series_id": "cal_crypto-0-00156"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ETCUSDT",
+  "panel": 3,
+  "daily_vol": 0.0512525288285281,
+  "series_id": "cal_crypto-0-00157"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "TRXUSDT",
+  "panel": 3,
+  "daily_vol": 0.04412806867895794,
+  "series_id": "cal_crypto-0-00158"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ZILUSDT",
+  "panel": 3,
+  "daily_vol": 0.05949575490654307,
+  "series_id": "cal_crypto-0-00159"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "CHZUSDT",
+  "panel": 3,
+  "daily_vol": 0.06330081653147941,
+  "series_id": "cal_crypto-0-00160"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "FILUSDT",
+  "panel": 3,
+  "daily_vol": 0.05836498595880039,
+  "series_id": "cal_crypto-0-00161"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BATUSDT",
+  "panel": 3,
+  "daily_vol": 0.05426906923955386,
+  "series_id": "cal_crypto-0-00162"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XRPUSDT",
+  "panel": 3,
+  "daily_vol": 0.05085575268023888,
+  "series_id": "cal_crypto-0-00163"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "EOSUSDT",
+  "panel": 3,
+  "daily_vol": 0.05531066795457272,
+  "series_id": "cal_crypto-0-00164"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "NEOUSDT",
+  "panel": 3,
+  "daily_vol": 0.055634399880984765,
+  "series_id": "cal_crypto-0-00165"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "COMPUSDT",
+  "panel": 3,
+  "daily_vol": 0.05485920914529013,
+  "series_id": "cal_crypto-0-00166"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ATOMUSDT",
+  "panel": 3,
+  "daily_vol": 0.05534190240646074,
+  "series_id": "cal_crypto-0-00167"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "HBARUSDT",
+  "panel": 3,
+  "daily_vol": 0.06016222576905674,
+  "series_id": "cal_crypto-0-00168"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XLMUSDT",
+  "panel": 3,
+  "daily_vol": 0.05093716446218644,
+  "series_id": "cal_crypto-0-00169"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XTZUSDT",
+  "panel": 3,
+  "daily_vol": 0.05311223099726212,
+  "series_id": "cal_crypto-0-00170"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "IOTAUSDT",
+  "panel": 3,
+  "daily_vol": 0.05331758876666516,
+  "series_id": "cal_crypto-0-00171"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "AVAXUSDT",
+  "panel": 3,
+  "daily_vol": 0.05886738499417437,
+  "series_id": "cal_crypto-0-00172"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "CRVUSDT",
+  "panel": 3,
+  "daily_vol": 0.06980926122549912,
+  "series_id": "cal_crypto-0-00173"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "XMRUSDT",
+  "panel": 3,
+  "daily_vol": 0.048376982742764106,
+  "series_id": "cal_crypto-0-00174"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "SOLUSDT",
+  "panel": 3,
+  "daily_vol": 0.058998800820829415,
+  "series_id": "cal_crypto-0-00175"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BNBUSDT",
+  "panel": 3,
+  "daily_vol": 0.04867874862494307,
+  "series_id": "cal_crypto-0-00176"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "APEUSDT",
+  "panel": 3,
+  "daily_vol": 0.05898563074698751,
+  "series_id": "cal_crypto-0-00177"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ETHUSDT",
+  "panel": 3,
+  "daily_vol": 0.04547989683694546,
+  "series_id": "cal_crypto-0-00178"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "SNXUSDT",
+  "panel": 3,
+  "daily_vol": 0.06370911213010592,
+  "series_id": "cal_crypto-0-00179"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "EGLDUSDT",
+  "panel": 3,
+  "daily_vol": 0.053518859215031585,
+  "series_id": "cal_crypto-0-00180"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "KAVAUSDT",
+  "panel": 3,
+  "daily_vol": 0.06331327884882708,
+  "series_id": "cal_crypto-0-00181"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "UNIUSDT",
+  "panel": 3,
+  "daily_vol": 0.059695711598292775,
+  "series_id": "cal_crypto-0-00182"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BCHUSDT",
+  "panel": 3,
+  "daily_vol": 0.05008271522634882,
+  "series_id": "cal_crypto-0-00183"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "DOGEUSDT",
+  "panel": 3,
+  "daily_vol": 0.06521516532930434,
+  "series_id": "cal_crypto-0-00184"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "DOTUSDT",
+  "panel": 3,
+  "daily_vol": 0.05229169613581421,
+  "series_id": "cal_crypto-0-00185"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "GRTUSDT",
+  "panel": 3,
+  "daily_vol": 0.06564711338694261,
+  "series_id": "cal_crypto-0-00186"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "BTCUSDT",
+  "panel": 3,
+  "daily_vol": 0.03517280095175227,
+  "series_id": "cal_crypto-0-00187"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "THETAUSDT",
+  "panel": 3,
+  "daily_vol": 0.05897358279827994,
+  "series_id": "cal_crypto-0-00188"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "FTMUSDT",
+  "panel": 3,
+  "daily_vol": 0.0801014091017535,
+  "series_id": "cal_crypto-0-00189"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "YFIUSDT",
+  "panel": 3,
+  "daily_vol": 0.0563132714787395,
+  "series_id": "cal_crypto-0-00190"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ONTUSDT",
+  "panel": 3,
+  "daily_vol": 0.058192960194914954,
+  "series_id": "cal_crypto-0-00191"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ENJUSDT",
+  "panel": 3,
+  "daily_vol": 0.06148262865782469,
+  "series_id": "cal_crypto-0-00192"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ADAUSDT",
+  "panel": 3,
+  "daily_vol": 0.05157711975044367,
+  "series_id": "cal_crypto-0-00193"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "LINKUSDT",
+  "panel": 3,
+  "daily_vol": 0.05567010444214033,
+  "series_id": "cal_crypto-0-00194"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "SANDUSDT",
+  "panel": 3,
+  "daily_vol": 0.0668635562049196,
+  "series_id": "cal_crypto-0-00195"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "UNIUSDT",
+  "panel": 4,
+  "daily_vol": 0.059695711598292775,
+  "series_id": "cal_crypto-0-00196"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "IOTAUSDT",
+  "panel": 4,
+  "daily_vol": 0.05331758876666516,
+  "series_id": "cal_crypto-0-00197"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "ETHUSDT",
+  "panel": 4,
+  "daily_vol": 0.04547989683694546,
+  "series_id": "cal_crypto-0-00198"
+ },
+ {
+  "kind": "cal_crypto",
+  "ticker_profile": "KAVAUSDT",
+  "panel": 4,
+  "daily_vol": 0.06331327884882708,
+  "series_id": "cal_crypto-0-00199"
+ }
+]
